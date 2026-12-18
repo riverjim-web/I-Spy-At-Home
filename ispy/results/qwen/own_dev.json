@@ -1,0 +1,272 @@
+[
+ {
+  "si": 0,
+  "sentence": "The old clock on the wall ticked loudly.",
+  "text": "Time.",
+  "ids": [
+   1462,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 2,
+  "sentence": "The cat jumped onto the windowsill to watch birds.",
+  "text": "Windowsill",
+  "ids": [
+   13164,
+   483
+  ],
+  "oneword": true
+ },
+ {
+  "si": 4,
+  "sentence": "The book fell open to page 217.",
+  "text": "\"Accident.\"",
+  "ids": [
+   1,
+   14603,
+   1713,
+   1189
+  ],
+  "oneword": true
+ },
+ {
+  "si": 6,
+  "sentence": "They planted tulip bulbs in the garden last fall.",
+  "text": "Tulips.",
+  "ids": [
+   51,
+   360,
+   3077,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 8,
+  "sentence": "She tied her hiking boots with double knots.",
+  "text": "Tight.",
+  "ids": [
+   51,
+   491,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 10,
+  "sentence": "Children laughed as they ran through the sprinkler.",
+  "text": "Summer.",
+  "ids": [
+   50687,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 12,
+  "sentence": "He couldn't remember where he had parked his car.",
+  "text": "Lost.",
+  "ids": [
+   47253,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 14,
+  "sentence": "The recipe called for two teaspoons of vanilla extract.",
+  "text": "Vanilla.",
+  "ids": [
+   45224,
+   6241,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 16,
+  "sentence": "Mountains loomed in the distance, covered with snow.",
+  "text": "Eternity.",
+  "ids": [
+   36,
+   4160,
+   487,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 18,
+  "sentence": "The telescope revealed stunning details of Saturn's rings.",
+  "text": "Astronomy.",
+  "ids": [
+   32,
+   495,
+   16974,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 20,
+  "sentence": "They watched the sunset from the rooftop.",
+  "text": "Serene.",
+  "ids": [
+   31745,
+   1952,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 22,
+  "sentence": "Waves crashed against the rocky shoreline.",
+  "text": "Power.",
+  "ids": [
+   14986,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 24,
+  "sentence": "Stars twinkled brightly in the clear night sky.",
+  "text": "Magic.",
+  "ids": [
+   43538,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 26,
+  "sentence": "Bees buzzed around the flowering cherry tree.",
+  "text": "Honey.",
+  "ids": [
+   39,
+   2534,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 28,
+  "sentence": "The air conditioner hummed quietly in the background.",
+  "text": "Cool.",
+  "ids": [
+   56750,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 30,
+  "sentence": "The movie theater was packed for the premiere.",
+  "text": "Crowd.",
+  "ids": [
+   93926,
+   67,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 32,
+  "sentence": "Children built sandcastles at the water's edge.",
+  "text": "Summer.",
+  "ids": [
+   50687,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 34,
+  "sentence": "Fragrant lilacs bloomed along the garden fence.",
+  "text": "Serenity.",
+  "ids": [
+   50,
+   17392,
+   487,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 36,
+  "sentence": "She wrapped the birthday present with blue ribbon.",
+  "text": "Ribbon.",
+  "ids": [
+   49,
+   35080,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 38,
+  "sentence": "Their canoe glided silently across the still lake.",
+  "text": "Silence.",
+  "ids": [
+   27571,
+   763,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 40,
+  "sentence": "Fireflies flickered in the summer twilight.",
+  "text": "Magic.",
+  "ids": [
+   43538,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 42,
+  "sentence": "Wind chimes tinkled melodically on the porch.",
+  "text": "Serene.",
+  "ids": [
+   31745,
+   1952,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 44,
+  "sentence": "He repaired the leaky faucet with a new washer.",
+  "text": "washer",
+  "ids": [
+   47297
+  ],
+  "oneword": true
+ },
+ {
+  "si": 46,
+  "sentence": "The comedian's joke made everyone laugh.",
+  "text": "Hilarious.",
+  "ids": [
+   39,
+   3569,
+   1223,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 48,
+  "sentence": "The painting hung crookedly on the wall.",
+  "text": "Crooked.",
+  "ids": [
+   95041,
+   10823,
+   13
+  ],
+  "oneword": true
+ }
+]

@@ -1,0 +1,632 @@
+[
+ {
+  "si": 5000,
+  "ctx": "N",
+  "text": "Ticket.",
+  "oneword": true
+ },
+ {
+  "si": 5000,
+  "ctx": "aL",
+  "text": "Ticket.",
+  "oneword": true
+ },
+ {
+  "si": 5000,
+  "ctx": "aR",
+  "text": "Ticket.",
+  "oneword": true
+ },
+ {
+  "si": 5000,
+  "ctx": "aU",
+  "text": "Ticket.",
+  "oneword": true
+ },
+ {
+  "si": 5000,
+  "ctx": "bL",
+  "text": "Ticket.",
+  "oneword": true
+ },
+ {
+  "si": 5000,
+  "ctx": "bR",
+  "text": "Ticket.",
+  "oneword": true
+ },
+ {
+  "si": 5000,
+  "ctx": "bU",
+  "text": "Ticket.",
+  "oneword": true
+ },
+ {
+  "si": 5001,
+  "ctx": "N",
+  "text": "Resilience.",
+  "oneword": true
+ },
+ {
+  "si": 5001,
+  "ctx": "aL",
+  "text": "Resilience.",
+  "oneword": true
+ },
+ {
+  "si": 5001,
+  "ctx": "aR",
+  "text": "Resilience.",
+  "oneword": true
+ },
+ {
+  "si": 5001,
+  "ctx": "aU",
+  "text": "Resilience.",
+  "oneword": true
+ },
+ {
+  "si": 5001,
+  "ctx": "bL",
+  "text": "Otter.",
+  "oneword": true
+ },
+ {
+  "si": 5001,
+  "ctx": "bR",
+  "text": "Otter.",
+  "oneword": true
+ },
+ {
+  "si": 5001,
+  "ctx": "bU",
+  "text": "Otter.",
+  "oneword": true
+ },
+ {
+  "si": 5002,
+  "ctx": "N",
+  "text": "Bicycle.",
+  "oneword": true
+ },
+ {
+  "si": 5002,
+  "ctx": "aL",
+  "text": "Bicycle.",
+  "oneword": true
+ },
+ {
+  "si": 5002,
+  "ctx": "aR",
+  "text": "Bicycle.",
+  "oneword": true
+ },
+ {
+  "si": 5002,
+  "ctx": "aU",
+  "text": "Bicycle.",
+  "oneword": true
+ },
+ {
+  "si": 5002,
+  "ctx": "bL",
+  "text": "Bicycle.",
+  "oneword": true
+ },
+ {
+  "si": 5002,
+  "ctx": "bR",
+  "text": "Bicycle.",
+  "oneword": true
+ },
+ {
+  "si": 5002,
+  "ctx": "bU",
+  "text": "Bicycle.",
+  "oneword": true
+ },
+ {
+  "si": 5003,
+  "ctx": "N",
+  "text": "Auction.",
+  "oneword": true
+ },
+ {
+  "si": 5003,
+  "ctx": "aL",
+  "text": "Auction.",
+  "oneword": true
+ },
+ {
+  "si": 5003,
+  "ctx": "aR",
+  "text": "Auction.",
+  "oneword": true
+ },
+ {
+  "si": 5003,
+  "ctx": "aU",
+  "text": "Auction.",
+  "oneword": true
+ },
+ {
+  "si": 5003,
+  "ctx": "bL",
+  "text": "Auction.",
+  "oneword": true
+ },
+ {
+  "si": 5003,
+  "ctx": "bR",
+  "text": "Auction.",
+  "oneword": true
+ },
+ {
+  "si": 5003,
+  "ctx": "bU",
+  "text": "Auction.",
+  "oneword": true
+ },
+ {
+  "si": 5004,
+  "ctx": "N",
+  "text": "Election.",
+  "oneword": true
+ },
+ {
+  "si": 5004,
+  "ctx": "aL",
+  "text": "Election.",
+  "oneword": true
+ },
+ {
+  "si": 5004,
+  "ctx": "aR",
+  "text": "Election.",
+  "oneword": true
+ },
+ {
+  "si": 5004,
+  "ctx": "aU",
+  "text": "Election.",
+  "oneword": true
+ },
+ {
+  "si": 5004,
+  "ctx": "bL",
+  "text": "Election.",
+  "oneword": true
+ },
+ {
+  "si": 5004,
+  "ctx": "bR",
+  "text": "Election.",
+  "oneword": true
+ },
+ {
+  "si": 5004,
+  "ctx": "bU",
+  "text": "Election.",
+  "oneword": true
+ },
+ {
+  "si": 5005,
+  "ctx": "N",
+  "text": "Shingles.",
+  "oneword": true
+ },
+ {
+  "si": 5005,
+  "ctx": "aL",
+  "text": "Shingles.",
+  "oneword": true
+ },
+ {
+  "si": 5005,
+  "ctx": "aR",
+  "text": "Shingles.",
+  "oneword": true
+ },
+ {
+  "si": 5005,
+  "ctx": "aU",
+  "text": "Shingles.",
+  "oneword": true
+ },
+ {
+  "si": 5005,
+  "ctx": "bL",
+  "text": "Shingles.",
+  "oneword": true
+ },
+ {
+  "si": 5005,
+  "ctx": "bR",
+  "text": "Shingles.",
+  "oneword": true
+ },
+ {
+  "si": 5005,
+  "ctx": "bU",
+  "text": "Roofer.",
+  "oneword": true
+ },
+ {
+  "si": 5006,
+  "ctx": "N",
+  "text": "Iceberg.",
+  "oneword": true
+ },
+ {
+  "si": 5006,
+  "ctx": "aL",
+  "text": "Iceberg.",
+  "oneword": true
+ },
+ {
+  "si": 5006,
+  "ctx": "aR",
+  "text": "Iceberg.",
+  "oneword": true
+ },
+ {
+  "si": 5006,
+  "ctx": "aU",
+  "text": "Iceberg.",
+  "oneword": true
+ },
+ {
+  "si": 5006,
+  "ctx": "bL",
+  "text": "Ice.",
+  "oneword": true
+ },
+ {
+  "si": 5006,
+  "ctx": "bR",
+  "text": "Glacier.",
+  "oneword": true
+ },
+ {
+  "si": 5006,
+  "ctx": "bU",
+  "text": "\"Roar\"",
+  "oneword": true
+ },
+ {
+  "si": 5007,
+  "ctx": "N",
+  "text": "Accuracy.",
+  "oneword": true
+ },
+ {
+  "si": 5007,
+  "ctx": "aL",
+  "text": "Accuracy.",
+  "oneword": true
+ },
+ {
+  "si": 5007,
+  "ctx": "aR",
+  "text": "Accuracy.",
+  "oneword": true
+ },
+ {
+  "si": 5007,
+  "ctx": "aU",
+  "text": "Accuracy.",
+  "oneword": true
+ },
+ {
+  "si": 5007,
+  "ctx": "bL",
+  "text": "Accuracy.",
+  "oneword": true
+ },
+ {
+  "si": 5007,
+  "ctx": "bR",
+  "text": "Scale.",
+  "oneword": true
+ },
+ {
+  "si": 5007,
+  "ctx": "bU",
+  "text": "Calibrate.",
+  "oneword": true
+ },
+ {
+  "si": 5008,
+  "ctx": "N",
+  "text": "Train.",
+  "oneword": true
+ },
+ {
+  "si": 5008,
+  "ctx": "aL",
+  "text": "Train.",
+  "oneword": true
+ },
+ {
+  "si": 5008,
+  "ctx": "aR",
+  "text": "Train.",
+  "oneword": true
+ },
+ {
+  "si": 5008,
+  "ctx": "aU",
+  "text": "Train.",
+  "oneword": true
+ },
+ {
+  "si": 5008,
+  "ctx": "bL",
+  "text": "Train.",
+  "oneword": true
+ },
+ {
+  "si": 5008,
+  "ctx": "bR",
+  "text": "Train.",
+  "oneword": true
+ },
+ {
+  "si": 5008,
+  "ctx": "bU",
+  "text": "Conductor.",
+  "oneword": true
+ },
+ {
+  "si": 5009,
+  "ctx": "N",
+  "text": "Autumn.",
+  "oneword": true
+ },
+ {
+  "si": 5009,
+  "ctx": "aL",
+  "text": "Autumn.",
+  "oneword": true
+ },
+ {
+  "si": 5009,
+  "ctx": "aR",
+  "text": "Autumn.",
+  "oneword": true
+ },
+ {
+  "si": 5009,
+  "ctx": "aU",
+  "text": "Autumn.",
+  "oneword": true
+ },
+ {
+  "si": 5009,
+  "ctx": "bL",
+  "text": "Autumn.",
+  "oneword": true
+ },
+ {
+  "si": 5009,
+  "ctx": "bR",
+  "text": "Autumn.",
+  "oneword": true
+ },
+ {
+  "si": 5009,
+  "ctx": "bU",
+  "text": "Broom.",
+  "oneword": true
+ },
+ {
+  "si": 5010,
+  "ctx": "N",
+  "text": "Deed.",
+  "oneword": true
+ },
+ {
+  "si": 5010,
+  "ctx": "aL",
+  "text": "Deed.",
+  "oneword": true
+ },
+ {
+  "si": 5010,
+  "ctx": "aR",
+  "text": "Deed.",
+  "oneword": true
+ },
+ {
+  "si": 5010,
+  "ctx": "aU",
+  "text": "Deed.",
+  "oneword": true
+ },
+ {
+  "si": 5010,
+  "ctx": "bL",
+  "text": "Deed.",
+  "oneword": true
+ },
+ {
+  "si": 5010,
+  "ctx": "bR",
+  "text": "Deed.",
+  "oneword": true
+ },
+ {
+  "si": 5010,
+  "ctx": "bU",
+  "text": "Deed.",
+  "oneword": true
+ },
+ {
+  "si": 5011,
+  "ctx": "N",
+  "text": "Escape.",
+  "oneword": true
+ },
+ {
+  "si": 5011,
+  "ctx": "aL",
+  "text": "Escape.",
+  "oneword": true
+ },
+ {
+  "si": 5011,
+  "ctx": "aR",
+  "text": "Escape.",
+  "oneword": true
+ },
+ {
+  "si": 5011,
+  "ctx": "aU",
+  "text": "Escape.",
+  "oneword": true
+ },
+ {
+  "si": 5011,
+  "ctx": "bL",
+  "text": "Goat.",
+  "oneword": true
+ },
+ {
+  "si": 5011,
+  "ctx": "bR",
+  "text": "Goat.",
+  "oneword": true
+ },
+ {
+  "si": 5011,
+  "ctx": "bU",
+  "text": "Goat.",
+  "oneword": true
+ },
+ {
+  "si": 5012,
+  "ctx": "N",
+  "text": "Lubricant.",
+  "oneword": true
+ },
+ {
+  "si": 5012,
+  "ctx": "aL",
+  "text": "Lubricant.",
+  "oneword": true
+ },
+ {
+  "si": 5012,
+  "ctx": "aR",
+  "text": "Lubricant.",
+  "oneword": true
+ },
+ {
+  "si": 5012,
+  "ctx": "aU",
+  "text": "Lubricant.",
+  "oneword": true
+ },
+ {
+  "si": 5012,
+  "ctx": "bL",
+  "text": "Lubricant.",
+  "oneword": true
+ },
+ {
+  "si": 5012,
+  "ctx": "bR",
+  "text": "Lubricant.",
+  "oneword": true
+ },
+ {
+  "si": 5012,
+  "ctx": "bU",
+  "text": "Lubricant.",
+  "oneword": true
+ },
+ {
+  "si": 5013,
+  "ctx": "N",
+  "text": "Finish.",
+  "oneword": true
+ },
+ {
+  "si": 5013,
+  "ctx": "aL",
+  "text": "Finish.",
+  "oneword": true
+ },
+ {
+  "si": 5013,
+  "ctx": "aR",
+  "text": "Finish.",
+  "oneword": true
+ },
+ {
+  "si": 5013,
+  "ctx": "aU",
+  "text": "Finish.",
+  "oneword": true
+ },
+ {
+  "si": 5013,
+  "ctx": "bL",
+  "text": "Pool.",
+  "oneword": true
+ },
+ {
+  "si": 5013,
+  "ctx": "bR",
+  "text": "Pool.",
+  "oneword": true
+ },
+ {
+  "si": 5013,
+  "ctx": "bU",
+  "text": "The word that comes to mind when I",
+  "oneword": false
+ },
+ {
+  "si": 5014,
+  "ctx": "N",
+  "text": "Car.",
+  "oneword": true
+ },
+ {
+  "si": 5014,
+  "ctx": "aL",
+  "text": "Car.",
+  "oneword": true
+ },
+ {
+  "si": 5014,
+  "ctx": "aR",
+  "text": "Car.",
+  "oneword": true
+ },
+ {
+  "si": 5014,
+  "ctx": "aU",
+  "text": "Car.",
+  "oneword": true
+ },
+ {
+  "si": 5014,
+  "ctx": "bL",
+  "text": "Car.",
+  "oneword": true
+ },
+ {
+  "si": 5014,
+  "ctx": "bR",
+  "text": "Car.",
+  "oneword": true
+ },
+ {
+  "si": 5014,
+  "ctx": "bU",
+  "text": "Radiator.",
+  "oneword": true
+ }
+]

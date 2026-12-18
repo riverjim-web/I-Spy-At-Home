@@ -1,0 +1,130 @@
+{
+ "neighbours": [
+  [
+   "sofas",
+   "couches"
+  ],
+  [
+   "mugs",
+   "cups"
+  ],
+  [
+   "hats",
+   "caps"
+  ],
+  [
+   "plates",
+   "saucers"
+  ],
+  [
+   "guitars",
+   "banjos"
+  ],
+  [
+   "clarinets",
+   "oboes"
+  ],
+  [
+   "buckets",
+   "pails"
+  ],
+  [
+   "shovels",
+   "spades"
+  ],
+  [
+   "stools",
+   "benches"
+  ],
+  [
+   "jars",
+   "bottles"
+  ],
+  [
+   "sweaters",
+   "cardigans"
+  ],
+  [
+   "cabins",
+   "cottages"
+  ]
+ ],
+ "sentences": [
+  "The pharmacist counted tablets onto a small tray.",
+  "A balloon drifted over the parking lot.",
+  "He renewed his passport at the downtown office.",
+  "The projector hummed while the slides loaded.",
+  "She scanned the barcode on the parcel twice.",
+  "The bus driver waved at the crossing guard.",
+  "A beetle crawled across the garage floor.",
+  "He tightened the bolts on the bike rack.",
+  "The radar dish turned slowly on its mast.",
+  "She highlighted three lines in the contract.",
+  "The vet weighed the puppy on a scale.",
+  "A helicopter hovered above the highway at rush hour.",
+  "He taped the box shut and wrote the address.",
+  "The scanner beeped twice and went dark.",
+  "She paid the toll and merged left.",
+  "The lifeguard raised a red flag at noon.",
+  "A squirrel ran along the top of the wall.",
+  "He swapped the batteries in the smoke alarm.",
+  "The examiner collected the answer sheets at noon.",
+  "She refilled the stapler before the meeting.",
+  "The elevator stopped between the fourth and fifth floors.",
+  "A siren faded as the ambulance turned away.",
+  "He checked the tire pressure at the gas station.",
+  "The optician cleaned the lenses with a soft cloth.",
+  "She untangled the charger cable from her bag.",
+  "The crossing gate lowered as the train approached.",
+  "A spider rebuilt its web by the drainpipe.",
+  "He logged the readings in a spreadsheet.",
+  "The courier rang the bell and waited.",
+  "She set the thermostat two degrees lower.",
+  "The botanist pressed a fern between two pages.",
+  "A puddle froze overnight in the alley.",
+  "He mailed the form before the deadline.",
+  "The umpire signaled the runner safe at second.",
+  "She peeled the sticker off the windshield.",
+  "The diver checked her air gauge before descending.",
+  "A drone buzzed over the soccer field.",
+  "He sorted the screws by length into trays.",
+  "The dispatcher repeated the address to the crew.",
+  "She wiped the whiteboard clean after class.",
+  "The trainer timed each sprint with a stopwatch.",
+  "A leaf stuck to the wet pavement.",
+  "He rebooted the router and waited a minute.",
+  "The pilot lowered the landing gear on approach.",
+  "She laminated the badge for the new intern.",
+  "The zookeeper hosed down the elephant enclosure.",
+  "A tugboat pushed the barge toward the lock.",
+  "He signed the receipt and kept the copy.",
+  "The geologist chipped a sample from the cliff.",
+  "She tightened the net before the tennis match."
+ ],
+ "words": [
+  "sofas",
+  "couches",
+  "mugs",
+  "cups",
+  "hats",
+  "caps",
+  "plates",
+  "saucers",
+  "guitars",
+  "banjos",
+  "clarinets",
+  "oboes",
+  "buckets",
+  "pails",
+  "shovels",
+  "spades",
+  "stools",
+  "benches",
+  "jars",
+  "bottles",
+  "sweaters",
+  "cardigans",
+  "cabins",
+  "cottages"
+ ]
+}

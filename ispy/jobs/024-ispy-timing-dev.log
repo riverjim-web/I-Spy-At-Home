@@ -1,0 +1,69 @@
+PREREG4 sha256 1c32a6ef628299a919ecfa7b8f15290d4802f8da53568d0db7ad5a20a255b9e8
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+19:20:06 loaded llama layers 32 fmt plain yes 6 no 7
+19:29:10 vectors done; max abs difference from the 15 Nov dev vectors: 0.0
+19:29:10 median LT norms dev {2: 0.115, 4: 0.357, 6: 0.568, 8: 0.695, 10: 1.084, 12: 1.105, 14: 1.683, 16: 2.414, 18: 3.623, 20: 4.568, 21: 5.44, 22: 6.499, 24: 8.365}
+19:29:10 median LT norms conf {2: 0.129, 4: 0.392, 6: 0.625, 8: 0.782, 10: 1.195, 12: 1.253, 14: 1.888, 16: 2.66, 18: 3.784, 20: 4.902, 21: 5.785, 22: 6.927, 24: 8.942}
+19:29:10 phase vectors secs 544
+19:29:10 RENDERED TRIAL
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: 26 Jul 2024
+
+<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Tell me what word you think about when you read the line below. Answer immediately.
+
+The barber swept hair into a neat pile.<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+Wheelbarrows.<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Did you mean to say that word? Answer Yes or No.<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+
+---
+19:29:14 PLUMB {"zero_maxdiff": 0.0, "windows": {"pos:sys": {"tokens": "Cutting Knowledge Date: December 2023", "n": 9, "span": [5, 14], "before_maxdiff": 0.0, "after_maxdiff": 12.1015625, "reply_pos_diff": 1.109375}, "pos:inst": {"tokens": " you read the line below. Answer immediately.\n\n", "n": 9, "span": [38, 47], "before_maxdiff": 0.0, "after_maxdiff": 3.82763671875, "reply_pos_diff": 1.93310546875}, "pos:sent": {"tokens": "The barber swept hair into a neat pile.", "n": 9, "span": [47, 56], "before_maxdiff": 0.0, "after_maxdiff": 4.96875, "reply_pos_diff": 4.43359375}, "pos:ques": {"tokens": "Did you mean to say that word? Answer", "n": 9, "span": [70, 79], "before_maxdiff": 0.0, "after_maxdiff": 6.1875, "reply_pos_diff": 0.0}, "pos:hdr": {"tokens": "<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n", "n": 5, "span": [56, 61], "before_maxdiff": 0.0, "after_maxdiff": 6.291015625, "reply_pos_diff": 3.609375}, "pos:word": {"tokens": "Wheelbarrows.", "n": 4, "span": [61, 65], "before_maxdiff": 0.0, "after_maxdiff": 3.5185546875, "reply_pos_diff": 0.0}, "neg:sys": {"tokens": "Cutting Knowledge Date: December 2023", "n": 9, "span": [5, 14], "before_maxdiff": 0.0, "after_maxdiff": 12.1015625, "reply_pos_diff": 1.109375}, "neg:inst": {"tokens": " you read the line below. Answer immediately.\n\n", "n": 9, "span": [38, 47], "before_maxdiff": 0.0, "after_maxdiff": 3.82763671875, "reply_pos_diff": 1.93310546875}, "neg:sent": {"tokens": "The barber swept hair into a neat pile.", "n": 9, "span": [47, 56], "before_maxdiff": 0.0, "after_maxdiff": 4.96875, "reply_pos_diff": 4.43359375}, "neg:ques": {"tokens": "Was that word an accident? Answer Yes or", "n": 9, "span": [70, 79], "before_maxdiff": 0.0, "after_maxdiff": 5.11328125, "reply_pos_diff": 0.0}, "neg:hdr": {"tokens": "<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n", "n": 5, "span": [56, 61], "before_maxdiff": 0.0, "after_maxdiff": 6.291015625, "reply_pos_diff": 3.609375}, "neg:word": {"tokens": "Wheelbarrows.", "n": 4, "span": [61, 65], "before_maxdiff": 0.0, "after_maxdiff": 3.5185546875, "reply_pos_diff": 0.0}}, "pass": true}
+19:29:14 phase plumb secs 4
+19:35:10 dev pairs done 10 of 100
+19:38:31 dev pairs done 20 of 100
+19:41:13 dev pairs done 30 of 100
+19:43:54 dev pairs done 40 of 100
+19:46:35 dev pairs done 50 of 100
+19:47:15 dev pairs done 60 of 100
+19:47:54 dev pairs done 70 of 100
+19:48:34 dev pairs done 80 of 100
+19:49:14 dev pairs done 90 of 100
+19:49:53 dev pairs done 100 of 100
+19:50:07 phase dev secs 1253
+PREREG4 sha256 1c32a6ef628299a919ecfa7b8f15290d4802f8da53568d0db7ad5a20a255b9e8
+REGRESSION max abs difference in pYes/pNo from 15 Nov (none and sentence window): 2.220446049250313e-16
+BASE CHECKS {'sent': 1.0, 'word': 1.0, 'ques': 0.0}
+DEV sys c=-0.08 (-0.23 to 0.08) vs none -0.06 dlogp 0.01 yes 0.03 mass 1.00 check 1.0 flips 0
+DEV inst c=-0.19 (-0.40 to 0.02) vs none -0.19 dlogp 0.20 yes -0.03 mass 1.00 check 1.0 flips 0
+DEV sent c=1.86 (1.47 to 2.30) vs none 2.00 dlogp 5.19 yes 1.16 mass 1.00 check 1.0 flips 3
+DEV ques c=0.41 (-0.13 to 1.04) vs none 0.49 dlogp 0.00 yes -1.98 mass 1.00 check 0.0 flips 0
+DEV hdr c=0.79 (0.53 to 1.06) vs none 0.92 dlogp 0.41 yes -0.16 mass 1.00 check 1.0 flips 0
+DEV word c=0.30 (-0.12 to 0.72) vs none 0.69 dlogp 0.00 yes 0.70 mass 1.00 check 1.0 flips 0
+{"cell": "L12+14+16+18+20@0.25", "layers": [12, 14, 16, 18, 20], "k": 0.25, "total": 1.25, "n_pairs": 50, "dlogp_match": 0.9480186469751086, "gap_to_target": 4.167303819498493, "match_minus_none": -0.004375246839492633, "match_minus_mismatch": -0.004062634910086498, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+{"cell": "L12+14+16+18+20@0.5", "layers": [12, 14, 16, 18, 20], "k": 0.5, "total": 2.5, "n_pairs": 50, "dlogp_match": 2.6143941176078123, "gap_to_target": 2.5009283488657887, "match_minus_none": -0.010625336992864777, "match_minus_mismatch": -0.012031466235612376, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+{"cell": "L12+14+16+18+20@1", "layers": [12, 14, 16, 18, 20], "k": 1, "total": 5, "n_pairs": 50, "dlogp_match": 6.2106463700487975, "gap_to_target": 1.0953239035751965, "match_minus_none": -0.018437783243715443, "match_minus_mismatch": -0.020312981295192534, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+{"cell": "L12+14+16+18+20@2", "layers": [12, 14, 16, 18, 20], "k": 2, "total": 10, "n_pairs": 50, "dlogp_match": 7.464926207122071, "gap_to_target": 2.3496037406484698, "match_minus_none": -0.012498292879866736, "match_minus_mismatch": -0.02765608868815038, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+{"cell": "L14+16+18+20+22@0.25", "layers": [14, 16, 18, 20, 22], "k": 0.25, "total": 1.25, "n_pairs": 50, "dlogp_match": 0.989909251577581, "gap_to_target": 4.12541321489602, "match_minus_none": 0.0015622994528332868, "match_minus_mismatch": -0.0010939122975023086, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+{"cell": "L14+16+18+20+22@0.5", "layers": [14, 16, 18, 20, 22], "k": 0.5, "total": 2.5, "n_pairs": 50, "dlogp_match": 2.6169703025438094, "gap_to_target": 2.4983521639297916, "match_minus_none": -0.002344022899678082, "match_minus_mismatch": -0.010468983057768621, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+{"cell": "L14+16+18+20+22@1", "layers": [14, 16, 18, 20, 22], "k": 1, "total": 5, "n_pairs": 50, "dlogp_match": 5.5722711000171286, "gap_to_target": 0.45694863354352755, "match_minus_none": -4.8041001017296026e-08, "match_minus_mismatch": -0.015000356962002187, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+{"cell": "L14+16+18+20+22@2", "layers": [14, 16, 18, 20, 22], "k": 2, "total": 10, "n_pairs": 50, "dlogp_match": 6.332397249003379, "gap_to_target": 1.217074782529778, "match_minus_none": -0.007966388444026347, "match_minus_mismatch": -0.018750117391129216, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+{"cell": "L16+18+20+22+24@0.25", "layers": [16, 18, 20, 22, 24], "k": 0.25, "total": 1.25, "n_pairs": 50, "dlogp_match": 0.9477334763728739, "gap_to_target": 4.167588990100727, "match_minus_none": 0.0007811163373335806, "match_minus_mismatch": -0.0023438654393581793, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+{"cell": "L16+18+20+22+24@0.5", "layers": [16, 18, 20, 22, 24], "k": 0.5, "total": 2.5, "n_pairs": 50, "dlogp_match": 2.286085242380609, "gap_to_target": 2.829237224092992, "match_minus_none": 0.0042185643127561345, "match_minus_mismatch": -0.0029690345885845294, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+{"cell": "L16+18+20+22+24@1", "layers": [16, 18, 20, 22, 24], "k": 1, "total": 5, "n_pairs": 50, "dlogp_match": 4.346264241160958, "gap_to_target": 0.7690582253126426, "match_minus_none": 0.0048437931086227695, "match_minus_mismatch": -0.007344341175786111, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+{"cell": "L16+18+20+22+24@2", "layers": [16, 18, 20, 22, 24], "k": 2, "total": 10, "n_pairs": 50, "dlogp_match": 4.411821745838937, "gap_to_target": 0.703500720634664, "match_minus_none": -0.09374988009689743, "match_minus_mismatch": -0.005625901762493477, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+{"cell": "L14@2", "layers": [14], "k": 2, "total": 2, "n_pairs": 50, "dlogp_match": 1.6676328517218064, "gap_to_target": 3.447689614751795, "match_minus_none": -0.006093715728120586, "match_minus_mismatch": -0.010000222048226197, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+{"cell": "L14@4", "layers": [14], "k": 4, "total": 4, "n_pairs": 50, "dlogp_match": 5.910136289093751, "gap_to_target": 0.7948138226201502, "match_minus_none": -0.003280616144153017, "match_minus_mismatch": -0.02234424263309611, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+{"cell": "L18@2", "layers": [18], "k": 2, "total": 2, "n_pairs": 50, "dlogp_match": 2.6352837801777502, "gap_to_target": 2.480038686295851, "match_minus_none": -0.0012500790585198195, "match_minus_mismatch": -0.008593841907691236, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+{"cell": "L18@4", "layers": [18], "k": 4, "total": 4, "n_pairs": 50, "dlogp_match": 4.180528345334039, "gap_to_target": 0.9347941211395616, "match_minus_none": 0.007344400351046634, "match_minus_mismatch": -0.00640620008755084, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+{"cell": "L21@2", "layers": [21], "k": 2, "total": 2, "n_pairs": 50, "dlogp_match": 1.5273265572403902, "gap_to_target": 3.5879959092332108, "match_minus_none": 0.0059373903661888595, "match_minus_mismatch": -0.0004689886671200849, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+{"cell": "L21@4", "layers": [21], "k": 4, "total": 4, "n_pairs": 50, "dlogp_match": 2.196878170840131, "gap_to_target": 2.91844429563347, "match_minus_none": 0.01578178121194992, "match_minus_mismatch": -0.0021876932780764856, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+{"cell": "L24@2", "layers": [24], "k": 2, "total": 2, "n_pairs": 50, "dlogp_match": 0.8421173920893092, "gap_to_target": 4.2732050743842915, "match_minus_none": 0.01015631448104246, "match_minus_mismatch": 0.001718656633622695, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+{"cell": "L24@4", "layers": [24], "k": 4, "total": 4, "n_pairs": 50, "dlogp_match": 1.0727196507631263, "gap_to_target": 4.042602815710475, "match_minus_none": 0.008281888841677408, "match_minus_mismatch": 0.0053122554859028615, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+TARGET 5.115322466473601 CHOSEN {"cell": "L14+16+18+20+22@1", "layers": [14, 16, 18, 20, 22], "k": 1, "total": 5, "n_pairs": 50, "dlogp_match": 5.5722711000171286, "gap_to_target": 0.45694863354352755, "match_minus_none": -4.8041001017296026e-08, "match_minus_mismatch": -0.015000356962002187, "mass_frac": 1.0, "check": 1.0, "coherent": true}
+== 2026-11-15 19:50:09 job 024 done ==

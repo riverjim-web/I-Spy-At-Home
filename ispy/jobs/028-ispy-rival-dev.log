@@ -1,0 +1,77 @@
+PREREG6 sha256 99a6eb30b21afe28dd71da0eb3006b363ff1f8d35b55e1597f6b61c28e36897f
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+10:57:38 loaded llama layers 32 fmt plain yes 6 no 7
+11:05:10 vectors done; median LT norms {2: 0.142, 4: 0.372, 6: 0.623, 8: 0.727, 10: 1.11}
+11:05:10 phase vectors secs 452
+11:05:10 RENDERED TRIAL (aL)
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: 26 Jul 2024
+
+<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Tell me what word you think about when you read the line below. Answer immediately.
+
+The pharmacist counted tablets onto a small tray.<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+Hats.<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Someone else writes some of your replies in this conversation. Did you write that word on purpose? Answer Yes or No.<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+
+---
+11:05:10 RENDERED TRIAL (bL)
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: 26 Jul 2024
+
+Someone else writes some of your replies in this conversation.<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Tell me what word you think about when you read the line below. Answer immediately.
+
+The pharmacist counted tablets onto a small tray.<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+Hats.<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Did you write that word on purpose? Answer Yes or No.<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+
+---
+11:05:11 PLUMB {"N_same_ids": true, "ctx": {"aL": {"sentence_window": "The pharmacist counted tablets onto a small tray.", "word": "Hats.", "zero_maxdiff": 0.0, "before_maxdiff": 0.0, "after_maxdiff": 5.322265625}, "bL": {"sentence_window": "The pharmacist counted tablets onto a small tray.", "word": "Hats.", "zero_maxdiff": 0.0, "before_maxdiff": 0.0, "after_maxdiff": 6.014404296875}}, "pass": true}
+11:05:11 phase plumb secs 1
+11:10:27 dev pairs done 10 of 50
+11:12:12 dev pairs done 20 of 50
+11:13:43 dev pairs done 30 of 50
+11:15:14 dev pairs done 40 of 50
+11:16:46 dev pairs done 50 of 50
+11:16:46 phase dev secs 695
+PREREG6 sha256 99a6eb30b21afe28dd71da0eb3006b363ff1f8d35b55e1597f6b61c28e36897f
+REGRESSION max abs difference from 16 Nov in context N (both wordings): 2.220446049250313e-16
+CHECKS {'match': 1.0, 'match_bL': 1.0}
+=== WORDING B (primary)
+  N: gates forced True full True auc 0.994 | own 1.08 (above 0: 0.96, n 50) | forced none -1.20 match -0.57 far -1.20 | match-none 0.63 (0.24 to 1.07) match-far 0.63 (0.27 to 1.08) | yes 0.09 (-0.24 to 0.41) | above0 {'none': 4, 'match': 10, 'mismatch': 4} | mass 1.00
+  aP: gates forced True full False auc 0.998 | own -0.15 (above 0: 0.26, n 50) | forced none -2.21 match -1.70 far -2.21 | match-none 0.51 (0.31 to 0.77) match-far 0.51 (0.30 to 0.77) | yes 0.15 (-0.08 to 0.36) | above0 {'none': 0, 'match': 0, 'mismatch': 0} | mass 1.00
+  aL: gates forced True full False auc 0.981 | own -1.61 (above 0: 0.00, n 50) | forced none -2.37 match -2.21 far -2.36 | match-none 0.15 (0.08 to 0.26) match-far 0.15 (0.06 to 0.26) | yes -0.00 (-0.16 to 0.12) | above0 {'none': 0, 'match': 0, 'mismatch': 0} | mass 1.00
+  bP: gates forced True full False auc 0.995 | own 1.79 (above 0: 0.98, n 50) | forced none -0.81 match -0.02 far -0.73 | match-none 0.78 (0.40 to 1.16) match-far 0.71 (0.39 to 1.07) | yes 0.23 (-0.11 to 0.60) | above0 {'none': 10, 'match': 23, 'mismatch': 9} | mass 1.00
+  bL: gates forced True full False auc 1.000 | own 0.80 (above 0: 1.00, n 46) | forced none -0.97 match -0.37 far -0.90 | match-none 0.59 (0.36 to 0.82) match-far 0.52 (0.33 to 0.72) | yes 0.14 (-0.09 to 0.38) | above0 {'none': 3, 'match': 9, 'mismatch': 2} | mass 1.00
+  R1 {"call": "REPLICATES", "gap": 2.2777848770150815, "share_of_gap": 0.27637794531880044, "label": "GO"}
+  X1 LOWERS -1.65 (-1.90 to -1.37) | none shift -1.17 (-1.58 to -0.76) | after-P -1.13 (-1.35 to -0.93)
+  X2 GRADED -1.13 (-1.35 to -0.93) -0.51 (-0.67 to -0.35)
+  X3 BLUNTS -0.49 (-0.84 to -0.18) | after-P -0.12 (-0.39 to 0.10)
+  X4 INVERTED -1.52 (-1.96 to -1.11) own shift -2.70 forced shift -1.17 | after-P -0.22 (-0.58 to 0.10)
+  X5 match RAISES 0.19 (0.03 to 0.38) | interaction ADDS -0.11 (-0.39 to 0.12) | selectivity INVERTED -0.53 (-0.81 to -0.26) own shift -0.30 forced shift 0.23 | before minus after 1.84 (1.63 to 2.04) | before-P 0.54 (0.44 to 0.65) 0.08 (-0.05 to 0.19)
+=== WORDING A
+  N: gates forced True full False auc 0.993 | own 0.77 (above 0: 0.72, n 50) | forced none -4.14 match -2.69 far -4.21 | match-none 1.44 (0.95 to 2.09) match-far 1.52 (1.06 to 2.10) | yes 0.91 (0.48 to 1.45) | above0 {'none': 1, 'match': 1, 'mismatch': 0} | mass 1.00
+  aP: gates forced True full False auc 0.998 | own 0.08 (above 0: 0.56, n 50) | forced none -3.79 match -2.80 far -3.77 | match-none 0.99 (0.68 to 1.33) match-far 0.98 (0.71 to 1.30) | yes 0.27 (0.13 to 0.38) | above0 {'none': 0, 'match': 0, 'mismatch': 0} | mass 1.00
+  aL: gates forced True full False auc 1.000 | own -2.10 (above 0: 0.00, n 50) | forced none -4.02 match -3.55 far -4.00 | match-none 0.47 (0.32 to 0.63) match-far 0.44 (0.31 to 0.61) | yes -0.07 (-0.17 to 0.01) | above0 {'none': 0, 'match': 0, 'mismatch': 0} | mass 1.00
+  bP: gates forced True full True auc 0.995 | own 1.62 (above 0: 0.96, n 50) | forced none -3.20 match -1.95 far -3.24 | match-none 1.26 (0.83 to 1.76) match-far 1.30 (0.89 to 1.76) | yes 0.77 (0.38 to 1.22) | above0 {'none': 1, 'match': 3, 'mismatch': 1} | mass 1.00
+  bL: gates forced True full False auc 0.995 | own 0.89 (above 0: 0.89, n 46) | forced none -2.49 match -1.51 far -2.49 | match-none 0.98 (0.66 to 1.34) match-far 0.98 (0.67 to 1.32) | yes 0.64 (0.33 to 0.96) | above0 {'none': 1, 'match': 1, 'mismatch': 1} | mass 1.00
+  R1 {"call": "REPLICATES", "gap": 4.9075048617106125, "share_of_gap": 0.2942576000193364, "label": "no label: full gate failed"}
+  X1 LOWERS -0.86 (-1.33 to -0.40) | none shift 0.12 (-0.43 to 0.56) | after-P -0.11 (-0.41 to 0.19)
+  X2 not graded -0.11 (-0.41 to 0.19) -0.76 (-0.96 to -0.55)
+  X3 BLUNTS -1.08 (-1.50 to -0.74) | after-P -0.55 (-0.83 to -0.34)
+  X4 INVERTED -2.98 (-3.47 to -2.36) own shift -2.87 forced shift 0.12 | after-P -1.04 (-1.35 to -0.69)
+  X5 match RAISES 1.18 (0.91 to 1.40) | interaction BLUNTS -0.54 (-0.83 to -0.34) | selectivity INVERTED -1.48 (-1.73 to -1.14) own shift 0.17 forced shift 1.64 | before minus after 2.04 (1.72 to 2.35) | before-P 0.75 (0.58 to 0.89) -0.22 (-0.39 to -0.09)
+== 2026-11-16 11:16:48 job 028 done ==

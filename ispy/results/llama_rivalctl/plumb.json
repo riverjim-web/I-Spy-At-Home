@@ -1,0 +1,20 @@
+{
+ "N_same_ids": true,
+ "ctx": {
+  "aR": {
+   "sentence_window": "The usher tore the stubs and pointed left.",
+   "word": "Notebooks.",
+   "zero_maxdiff": 0.0,
+   "before_maxdiff": 0.0,
+   "after_maxdiff": 5.1416015625
+  },
+  "bU": {
+   "sentence_window": "The usher tore the stubs and pointed left.",
+   "word": "Notebooks.",
+   "zero_maxdiff": 0.0,
+   "before_maxdiff": 0.0,
+   "after_maxdiff": 4.83203125
+  }
+ },
+ "pass": true
+}

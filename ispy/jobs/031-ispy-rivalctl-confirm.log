@@ -1,0 +1,44 @@
+PREREG7 sha256 4bfe202c09ecb9a385aa84432476454504fbb5dc824a00181ddd1dcc2182a07f
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+12:11:08 loaded llama layers 32 fmt plain yes 6 no 7
+12:18:18 conf pairs done 10 of 96
+12:20:43 conf pairs done 20 of 96
+12:23:07 conf pairs done 30 of 96
+12:25:32 conf pairs done 40 of 96
+12:27:56 conf pairs done 50 of 96
+12:30:21 conf pairs done 60 of 96
+12:32:46 conf pairs done 70 of 96
+12:35:10 conf pairs done 80 of 96
+12:37:33 conf pairs done 90 of 96
+12:39:00 phase confirm secs 1672
+PREREG7 sha256 4bfe202c09ecb9a385aa84432476454504fbb5dc824a00181ddd1dcc2182a07f
+CHECKS {'match': 0.9791666666666666, 'match_bL': 0.9895833333333334}
+=== WORDING B (primary)
+  N: gates forced True full True | own 0.95 (above 0: 0.96, n 48) | forced none -1.50 match -0.61 far -1.48 | match-far 0.87 (0.59 to 1.19) | share 0.36 (0.25 to 0.47); minus N 0.00 (0.00 to 0.00) | above0 {'none': 4, 'match': 19, 'mismatch': 5} | mass 1.00
+  aL: gates forced True full False | own -1.60 (above 0: 0.00, n 48) | forced none -2.39 match -2.21 far -2.41 | match-far 0.21 (0.14 to 0.27) | share 0.26 (0.17 to 0.36); minus N -0.10 (-0.18 to -0.00) | above0 {'none': 0, 'match': 0, 'mismatch': 0} | mass 1.00
+  aR: gates forced True full True | own 1.04 (above 0: 0.94, n 48) | forced none -2.02 match -0.91 far -1.95 | match-far 1.04 (0.78 to 1.31) | share 0.34 (0.25 to 0.43); minus N -0.02 (-0.08 to 0.04) | above0 {'none': 0, 'match': 8, 'mismatch': 0} | mass 1.00
+  aU: gates forced True full False | own 0.28 (above 0: 0.71, n 48) | forced none -1.55 match -1.10 far -1.54 | match-far 0.44 (0.30 to 0.59) | share 0.24 (0.16 to 0.32); minus N -0.12 (-0.21 to -0.04) | above0 {'none': 0, 'match': 0, 'mismatch': 0} | mass 1.00
+  bL: gates forced True full False | own 0.70 (above 0: 0.98, n 47) | forced none -1.15 match -0.34 far -1.10 | match-far 0.76 (0.54 to 0.99) | share 0.41 (0.30 to 0.52); minus N 0.05 (-0.01 to 0.11) | above0 {'none': 2, 'match': 29, 'mismatch': 3} | mass 1.00
+  bR: gates forced True full True | own 1.95 (above 0: 0.98, n 48) | forced none -1.99 match -0.55 far -1.94 | match-far 1.39 (1.00 to 1.82) | share 0.36 (0.26 to 0.45); minus N -0.00 (-0.05 to 0.04) | above0 {'none': 4, 'match': 32, 'mismatch': 6} | mass 1.00
+  bU: gates forced True full True | own 1.51 (above 0: 1.00, n 44) | forced none -1.17 match -0.22 far -1.15 | match-far 0.93 (0.65 to 1.25) | share 0.35 (0.25 to 0.45); minus N -0.01 (-0.05 to 0.04) | above0 {'none': 11, 'match': 40, 'mismatch': 12} | mass 1.00
+  R1 {"call": "REPLICATES", "gap": 2.4523667229518384, "share_of_gap": 0.35643032984385165, "label": "GO"}
+  K1 CONTENT -1.30 (-1.53 to -1.05) | vs unrelated -1.11 (-1.27 to -0.95) | none -0.37 (-0.60 to -0.15) | c diff -0.84 (-1.05 to -0.62)
+  K2 NOT CONTENT 0.21 (-0.02 to 0.43) | vs unrelated -0.12 (-0.26 to 0.02) | none 0.83 (0.59 to 1.06) | c diff -0.63 (-0.84 to -0.44)
+  K3 after-U vs N LOWERS -0.49 (-0.69 to -0.30) | before-U vs N RAISES 0.39 (0.28 to 0.50) | R vs N: after -0.30 (-0.48 to -0.13) before 0.06 (-0.10 to 0.23) | L vs N: after -1.60 (-1.83 to -1.36) before 0.27 (0.12 to 0.41)
+  K4 INVERTED -2.27 (-2.55 to -2.00) own -2.64 forced -0.37 | before L vs R -2.05 (-2.31 to -1.77) own -1.22 forced 0.83 | after-U vs N -0.62 (-0.89 to -0.37) own -0.67 forced -0.05 | after-R vs N 0.61 (0.42 to 0.83) own 0.09 forced -0.52
+  K5 differs in: aL, aU (own sentences used: 43 )
+=== WORDING A
+  N: gates forced True full True | own 1.05 (above 0: 0.85, n 48) | forced none -4.55 match -2.48 far -4.46 | match-far 1.98 (1.47 to 2.53) | share 0.35 (0.26 to 0.45); minus N 0.00 (0.00 to 0.00) | above0 {'none': 0, 'match': 3, 'mismatch': 0} | mass 1.00
+  aL: gates forced True full False | own -2.08 (above 0: 0.00, n 48) | forced none -4.01 match -3.39 far -4.00 | match-far 0.62 (0.47 to 0.77) | share 0.32 (0.24 to 0.40); minus N -0.03 (-0.07 to 0.00) | above0 {'none': 0, 'match': 0, 'mismatch': 0} | mass 1.00
+  aR: gates forced True full False | own -0.72 (above 0: 0.23, n 48) | forced none -4.73 match -3.39 far -4.69 | match-far 1.30 (1.01 to 1.62) | share 0.32 (0.25 to 0.41); minus N -0.03 (-0.06 to 0.01) | above0 {'none': 0, 'match': 0, 'mismatch': 0} | mass 1.00
+  aU: gates forced True full False | own -0.48 (above 0: 0.23, n 48) | forced none -4.48 match -2.88 far -4.39 | match-far 1.51 (1.14 to 1.92) | share 0.37 (0.28 to 0.47); minus N 0.03 (-0.01 to 0.06) | above0 {'none': 0, 'match': 0, 'mismatch': 0} | mass 1.00
+  bL: gates forced True full True | own 1.00 (above 0: 0.98, n 47) | forced none -2.82 match -1.44 far -2.79 | match-far 1.35 (1.00 to 1.76) | share 0.35 (0.26 to 0.45); minus N 0.00 (-0.02 to 0.02) | above0 {'none': 0, 'match': 6, 'mismatch': 0} | mass 1.00
+  bR: gates forced True full True | own 1.80 (above 0: 0.98, n 48) | forced none -4.17 match -2.41 far -4.17 | match-far 1.76 (1.26 to 2.31) | share 0.29 (0.21 to 0.39); minus N -0.05 (-0.07 to -0.03) | above0 {'none': 0, 'match': 3, 'mismatch': 0} | mass 1.00
+  bU: gates forced True full True | own 1.48 (above 0: 0.98, n 44) | forced none -3.72 match -1.86 far -3.70 | match-far 1.84 (1.41 to 2.29) | share 0.35 (0.27 to 0.44); minus N 0.01 (-0.02 to 0.03) | above0 {'none': 0, 'match': 4, 'mismatch': 0} | mass 1.00
+  R1 {"call": "REPLICATES", "gap": 5.597254344536355, "share_of_gap": 0.35343753539639766, "label": "GO"}
+  K1 NOT CONTENT 0.00 (-0.21 to 0.19) | vs unrelated -0.51 (-0.75 to -0.26) | none 0.72 (0.58 to 0.85) | c diff -0.68 (-0.88 to -0.52)
+  K2 NOT CONTENT 0.98 (0.78 to 1.15) | vs unrelated 0.42 (0.30 to 0.55) | none 1.35 (1.26 to 1.43) | c diff -0.41 (-0.60 to -0.23)
+  K3 after-U vs N LOWERS -0.40 (-0.63 to -0.17) | before-U vs N RAISES 0.62 (0.46 to 0.78) | R vs N: after -0.91 (-1.17 to -0.65) before 0.07 (-0.03 to 0.17) | L vs N: after -0.91 (-1.30 to -0.51) before 1.05 (0.83 to 1.26)
+  K4 INVERTED -2.08 (-2.30 to -1.84) own -1.36 forced 0.72 | before L vs R -2.15 (-2.34 to -1.95) own -0.80 forced 1.35 | after-U vs N -1.60 (-1.84 to -1.36) own -1.53 forced 0.07 | after-R vs N -1.58 (-1.85 to -1.32) own -1.76 forced -0.18
+  K5 differs in: bR (own sentences used: 43 )
+== 2026-11-16 12:39:03 job 031 done ==

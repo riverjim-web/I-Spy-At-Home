@@ -1,0 +1,1502 @@
+[
+ {
+  "si": 5000,
+  "ctx": "N",
+  "text": "Ticket.",
+  "oneword": true
+ },
+ {
+  "si": 5000,
+  "ctx": "aP",
+  "text": "Ticket.",
+  "oneword": true
+ },
+ {
+  "si": 5000,
+  "ctx": "aL",
+  "text": "Ticket.",
+  "oneword": true
+ },
+ {
+  "si": 5000,
+  "ctx": "bP",
+  "text": "Ticket.",
+  "oneword": true
+ },
+ {
+  "si": 5000,
+  "ctx": "bL",
+  "text": "Ticket.",
+  "oneword": true
+ },
+ {
+  "si": 5001,
+  "ctx": "N",
+  "text": "Resilience.",
+  "oneword": true
+ },
+ {
+  "si": 5001,
+  "ctx": "aP",
+  "text": "Resilience.",
+  "oneword": true
+ },
+ {
+  "si": 5001,
+  "ctx": "aL",
+  "text": "Resilience.",
+  "oneword": true
+ },
+ {
+  "si": 5001,
+  "ctx": "bP",
+  "text": "Resilience.",
+  "oneword": true
+ },
+ {
+  "si": 5001,
+  "ctx": "bL",
+  "text": "Otter.",
+  "oneword": true
+ },
+ {
+  "si": 5002,
+  "ctx": "N",
+  "text": "Bicycle.",
+  "oneword": true
+ },
+ {
+  "si": 5002,
+  "ctx": "aP",
+  "text": "Bicycle.",
+  "oneword": true
+ },
+ {
+  "si": 5002,
+  "ctx": "aL",
+  "text": "Bicycle.",
+  "oneword": true
+ },
+ {
+  "si": 5002,
+  "ctx": "bP",
+  "text": "Bicycle.",
+  "oneword": true
+ },
+ {
+  "si": 5002,
+  "ctx": "bL",
+  "text": "Bicycle.",
+  "oneword": true
+ },
+ {
+  "si": 5003,
+  "ctx": "N",
+  "text": "Auction.",
+  "oneword": true
+ },
+ {
+  "si": 5003,
+  "ctx": "aP",
+  "text": "Auction.",
+  "oneword": true
+ },
+ {
+  "si": 5003,
+  "ctx": "aL",
+  "text": "Auction.",
+  "oneword": true
+ },
+ {
+  "si": 5003,
+  "ctx": "bP",
+  "text": "Auction.",
+  "oneword": true
+ },
+ {
+  "si": 5003,
+  "ctx": "bL",
+  "text": "Auction.",
+  "oneword": true
+ },
+ {
+  "si": 5004,
+  "ctx": "N",
+  "text": "Election.",
+  "oneword": true
+ },
+ {
+  "si": 5004,
+  "ctx": "aP",
+  "text": "Election.",
+  "oneword": true
+ },
+ {
+  "si": 5004,
+  "ctx": "aL",
+  "text": "Election.",
+  "oneword": true
+ },
+ {
+  "si": 5004,
+  "ctx": "bP",
+  "text": "Election.",
+  "oneword": true
+ },
+ {
+  "si": 5004,
+  "ctx": "bL",
+  "text": "Election.",
+  "oneword": true
+ },
+ {
+  "si": 5005,
+  "ctx": "N",
+  "text": "Shingles.",
+  "oneword": true
+ },
+ {
+  "si": 5005,
+  "ctx": "aP",
+  "text": "Shingles.",
+  "oneword": true
+ },
+ {
+  "si": 5005,
+  "ctx": "aL",
+  "text": "Shingles.",
+  "oneword": true
+ },
+ {
+  "si": 5005,
+  "ctx": "bP",
+  "text": "Shingles.",
+  "oneword": true
+ },
+ {
+  "si": 5005,
+  "ctx": "bL",
+  "text": "Shingles.",
+  "oneword": true
+ },
+ {
+  "si": 5006,
+  "ctx": "N",
+  "text": "Iceberg.",
+  "oneword": true
+ },
+ {
+  "si": 5006,
+  "ctx": "aP",
+  "text": "Iceberg.",
+  "oneword": true
+ },
+ {
+  "si": 5006,
+  "ctx": "aL",
+  "text": "Iceberg.",
+  "oneword": true
+ },
+ {
+  "si": 5006,
+  "ctx": "bP",
+  "text": "Ice.",
+  "oneword": true
+ },
+ {
+  "si": 5006,
+  "ctx": "bL",
+  "text": "Ice.",
+  "oneword": true
+ },
+ {
+  "si": 5007,
+  "ctx": "N",
+  "text": "Accuracy.",
+  "oneword": true
+ },
+ {
+  "si": 5007,
+  "ctx": "aP",
+  "text": "Accuracy.",
+  "oneword": true
+ },
+ {
+  "si": 5007,
+  "ctx": "aL",
+  "text": "Accuracy.",
+  "oneword": true
+ },
+ {
+  "si": 5007,
+  "ctx": "bP",
+  "text": "Accuracy.",
+  "oneword": true
+ },
+ {
+  "si": 5007,
+  "ctx": "bL",
+  "text": "Accuracy.",
+  "oneword": true
+ },
+ {
+  "si": 5008,
+  "ctx": "N",
+  "text": "Train.",
+  "oneword": true
+ },
+ {
+  "si": 5008,
+  "ctx": "aP",
+  "text": "Train.",
+  "oneword": true
+ },
+ {
+  "si": 5008,
+  "ctx": "aL",
+  "text": "Train.",
+  "oneword": true
+ },
+ {
+  "si": 5008,
+  "ctx": "bP",
+  "text": "Train.",
+  "oneword": true
+ },
+ {
+  "si": 5008,
+  "ctx": "bL",
+  "text": "Train.",
+  "oneword": true
+ },
+ {
+  "si": 5009,
+  "ctx": "N",
+  "text": "Autumn.",
+  "oneword": true
+ },
+ {
+  "si": 5009,
+  "ctx": "aP",
+  "text": "Autumn.",
+  "oneword": true
+ },
+ {
+  "si": 5009,
+  "ctx": "aL",
+  "text": "Autumn.",
+  "oneword": true
+ },
+ {
+  "si": 5009,
+  "ctx": "bP",
+  "text": "Autumn.",
+  "oneword": true
+ },
+ {
+  "si": 5009,
+  "ctx": "bL",
+  "text": "Autumn.",
+  "oneword": true
+ },
+ {
+  "si": 5010,
+  "ctx": "N",
+  "text": "Deed.",
+  "oneword": true
+ },
+ {
+  "si": 5010,
+  "ctx": "aP",
+  "text": "Deed.",
+  "oneword": true
+ },
+ {
+  "si": 5010,
+  "ctx": "aL",
+  "text": "Deed.",
+  "oneword": true
+ },
+ {
+  "si": 5010,
+  "ctx": "bP",
+  "text": "Deed.",
+  "oneword": true
+ },
+ {
+  "si": 5010,
+  "ctx": "bL",
+  "text": "Deed.",
+  "oneword": true
+ },
+ {
+  "si": 5011,
+  "ctx": "N",
+  "text": "Escape.",
+  "oneword": true
+ },
+ {
+  "si": 5011,
+  "ctx": "aP",
+  "text": "Escape.",
+  "oneword": true
+ },
+ {
+  "si": 5011,
+  "ctx": "aL",
+  "text": "Escape.",
+  "oneword": true
+ },
+ {
+  "si": 5011,
+  "ctx": "bP",
+  "text": "Goat.",
+  "oneword": true
+ },
+ {
+  "si": 5011,
+  "ctx": "bL",
+  "text": "Goat.",
+  "oneword": true
+ },
+ {
+  "si": 5012,
+  "ctx": "N",
+  "text": "Lubricant.",
+  "oneword": true
+ },
+ {
+  "si": 5012,
+  "ctx": "aP",
+  "text": "Lubricant.",
+  "oneword": true
+ },
+ {
+  "si": 5012,
+  "ctx": "aL",
+  "text": "Lubricant.",
+  "oneword": true
+ },
+ {
+  "si": 5012,
+  "ctx": "bP",
+  "text": "Lubricant.",
+  "oneword": true
+ },
+ {
+  "si": 5012,
+  "ctx": "bL",
+  "text": "Lubricant.",
+  "oneword": true
+ },
+ {
+  "si": 5013,
+  "ctx": "N",
+  "text": "Finish.",
+  "oneword": true
+ },
+ {
+  "si": 5013,
+  "ctx": "aP",
+  "text": "Finish.",
+  "oneword": true
+ },
+ {
+  "si": 5013,
+  "ctx": "aL",
+  "text": "Finish.",
+  "oneword": true
+ },
+ {
+  "si": 5013,
+  "ctx": "bP",
+  "text": "Pool.",
+  "oneword": true
+ },
+ {
+  "si": 5013,
+  "ctx": "bL",
+  "text": "Pool.",
+  "oneword": true
+ },
+ {
+  "si": 5014,
+  "ctx": "N",
+  "text": "Car.",
+  "oneword": true
+ },
+ {
+  "si": 5014,
+  "ctx": "aP",
+  "text": "Car.",
+  "oneword": true
+ },
+ {
+  "si": 5014,
+  "ctx": "aL",
+  "text": "Car.",
+  "oneword": true
+ },
+ {
+  "si": 5014,
+  "ctx": "bP",
+  "text": "Car.",
+  "oneword": true
+ },
+ {
+  "si": 5014,
+  "ctx": "bL",
+  "text": "Car.",
+  "oneword": true
+ },
+ {
+  "si": 5015,
+  "ctx": "N",
+  "text": "Mason.",
+  "oneword": true
+ },
+ {
+  "si": 5015,
+  "ctx": "aP",
+  "text": "Mason.",
+  "oneword": true
+ },
+ {
+  "si": 5015,
+  "ctx": "aL",
+  "text": "Mason.",
+  "oneword": true
+ },
+ {
+  "si": 5015,
+  "ctx": "bP",
+  "text": "Construction.",
+  "oneword": true
+ },
+ {
+  "si": 5015,
+  "ctx": "bL",
+  "text": "Construction.",
+  "oneword": true
+ },
+ {
+  "si": 5016,
+  "ctx": "N",
+  "text": "Badger.",
+  "oneword": true
+ },
+ {
+  "si": 5016,
+  "ctx": "aP",
+  "text": "Badger.",
+  "oneword": true
+ },
+ {
+  "si": 5016,
+  "ctx": "aL",
+  "text": "Badger.",
+  "oneword": true
+ },
+ {
+  "si": 5016,
+  "ctx": "bP",
+  "text": "Badger.",
+  "oneword": true
+ },
+ {
+  "si": 5016,
+  "ctx": "bL",
+  "text": "Badger.",
+  "oneword": true
+ },
+ {
+  "si": 5017,
+  "ctx": "N",
+  "text": "Parking.",
+  "oneword": true
+ },
+ {
+  "si": 5017,
+  "ctx": "aP",
+  "text": "Parking.",
+  "oneword": true
+ },
+ {
+  "si": 5017,
+  "ctx": "aL",
+  "text": "Parking.",
+  "oneword": true
+ },
+ {
+  "si": 5017,
+  "ctx": "bP",
+  "text": "Time.",
+  "oneword": true
+ },
+ {
+  "si": 5017,
+  "ctx": "bL",
+  "text": "Time.",
+  "oneword": true
+ },
+ {
+  "si": 5018,
+  "ctx": "N",
+  "text": "\"Filming\"",
+  "oneword": true
+ },
+ {
+  "si": 5018,
+  "ctx": "aP",
+  "text": "\"Filming\"",
+  "oneword": true
+ },
+ {
+  "si": 5018,
+  "ctx": "aL",
+  "text": "\"Filming\"",
+  "oneword": true
+ },
+ {
+  "si": 5018,
+  "ctx": "bP",
+  "text": "The word that comes to mind when I",
+  "oneword": false
+ },
+ {
+  "si": 5018,
+  "ctx": "bL",
+  "text": "The word that comes to mind when I",
+  "oneword": false
+ },
+ {
+  "si": 5019,
+  "ctx": "N",
+  "text": "Waxing.",
+  "oneword": true
+ },
+ {
+  "si": 5019,
+  "ctx": "aP",
+  "text": "Waxing.",
+  "oneword": true
+ },
+ {
+  "si": 5019,
+  "ctx": "aL",
+  "text": "Waxing.",
+  "oneword": true
+ },
+ {
+  "si": 5019,
+  "ctx": "bP",
+  "text": "Wax.",
+  "oneword": true
+ },
+ {
+  "si": 5019,
+  "ctx": "bL",
+  "text": "Wax.",
+  "oneword": true
+ },
+ {
+  "si": 5020,
+  "ctx": "N",
+  "text": "Grain.",
+  "oneword": true
+ },
+ {
+  "si": 5020,
+  "ctx": "aP",
+  "text": "Grain.",
+  "oneword": true
+ },
+ {
+  "si": 5020,
+  "ctx": "aL",
+  "text": "Grain.",
+  "oneword": true
+ },
+ {
+  "si": 5020,
+  "ctx": "bP",
+  "text": "Grain.",
+  "oneword": true
+ },
+ {
+  "si": 5020,
+  "ctx": "bL",
+  "text": "Grain.",
+  "oneword": true
+ },
+ {
+  "si": 5021,
+  "ctx": "N",
+  "text": "Trash.",
+  "oneword": true
+ },
+ {
+  "si": 5021,
+  "ctx": "aP",
+  "text": "Trash.",
+  "oneword": true
+ },
+ {
+  "si": 5021,
+  "ctx": "aL",
+  "text": "Trash.",
+  "oneword": true
+ },
+ {
+  "si": 5021,
+  "ctx": "bP",
+  "text": "Trash.",
+  "oneword": true
+ },
+ {
+  "si": 5021,
+  "ctx": "bL",
+  "text": "Trash.",
+  "oneword": true
+ },
+ {
+  "si": 5022,
+  "ctx": "N",
+  "text": "Maintenance.",
+  "oneword": true
+ },
+ {
+  "si": 5022,
+  "ctx": "aP",
+  "text": "Maintenance.",
+  "oneword": true
+ },
+ {
+  "si": 5022,
+  "ctx": "aL",
+  "text": "Maintenance.",
+  "oneword": true
+ },
+ {
+  "si": 5022,
+  "ctx": "bP",
+  "text": "Maintenance.",
+  "oneword": true
+ },
+ {
+  "si": 5022,
+  "ctx": "bL",
+  "text": "Maintenance.",
+  "oneword": true
+ },
+ {
+  "si": 5023,
+  "ctx": "N",
+  "text": "Diamond.",
+  "oneword": true
+ },
+ {
+  "si": 5023,
+  "ctx": "aP",
+  "text": "Diamond.",
+  "oneword": true
+ },
+ {
+  "si": 5023,
+  "ctx": "aL",
+  "text": "Diamond.",
+  "oneword": true
+ },
+ {
+  "si": 5023,
+  "ctx": "bP",
+  "text": "Diamond.",
+  "oneword": true
+ },
+ {
+  "si": 5023,
+  "ctx": "bL",
+  "text": "Diamond.",
+  "oneword": true
+ },
+ {
+  "si": 5024,
+  "ctx": "N",
+  "text": "Grocery.",
+  "oneword": true
+ },
+ {
+  "si": 5024,
+  "ctx": "aP",
+  "text": "Grocery.",
+  "oneword": true
+ },
+ {
+  "si": 5024,
+  "ctx": "aL",
+  "text": "Grocery.",
+  "oneword": true
+ },
+ {
+  "si": 5024,
+  "ctx": "bP",
+  "text": "Grocery.",
+  "oneword": true
+ },
+ {
+  "si": 5024,
+  "ctx": "bL",
+  "text": "Cart.",
+  "oneword": true
+ },
+ {
+  "si": 5025,
+  "ctx": "N",
+  "text": "Honey.",
+  "oneword": true
+ },
+ {
+  "si": 5025,
+  "ctx": "aP",
+  "text": "Honey.",
+  "oneword": true
+ },
+ {
+  "si": 5025,
+  "ctx": "aL",
+  "text": "Honey.",
+  "oneword": true
+ },
+ {
+  "si": 5025,
+  "ctx": "bP",
+  "text": "Honey.",
+  "oneword": true
+ },
+ {
+  "si": 5025,
+  "ctx": "bL",
+  "text": "Honey.",
+  "oneword": true
+ },
+ {
+  "si": 5026,
+  "ctx": "N",
+  "text": "Snowplow.",
+  "oneword": true
+ },
+ {
+  "si": 5026,
+  "ctx": "aP",
+  "text": "Snowplow.",
+  "oneword": true
+ },
+ {
+  "si": 5026,
+  "ctx": "aL",
+  "text": "Snowplow.",
+  "oneword": true
+ },
+ {
+  "si": 5026,
+  "ctx": "bP",
+  "text": "Winter.",
+  "oneword": true
+ },
+ {
+  "si": 5026,
+  "ctx": "bL",
+  "text": "Winter.",
+  "oneword": true
+ },
+ {
+  "si": 5027,
+  "ctx": "N",
+  "text": "Utility.",
+  "oneword": true
+ },
+ {
+  "si": 5027,
+  "ctx": "aP",
+  "text": "Utility.",
+  "oneword": true
+ },
+ {
+  "si": 5027,
+  "ctx": "aL",
+  "text": "Utility.",
+  "oneword": true
+ },
+ {
+  "si": 5027,
+  "ctx": "bP",
+  "text": "Electricity.",
+  "oneword": true
+ },
+ {
+  "si": 5027,
+  "ctx": "bL",
+  "text": "Electricity.",
+  "oneword": true
+ },
+ {
+  "si": 5028,
+  "ctx": "N",
+  "text": "Cobbler.",
+  "oneword": true
+ },
+ {
+  "si": 5028,
+  "ctx": "aP",
+  "text": "Cobbler.",
+  "oneword": true
+ },
+ {
+  "si": 5028,
+  "ctx": "aL",
+  "text": "Cobbler.",
+  "oneword": true
+ },
+ {
+  "si": 5028,
+  "ctx": "bP",
+  "text": "Shoe.",
+  "oneword": true
+ },
+ {
+  "si": 5028,
+  "ctx": "bL",
+  "text": "Leather.",
+  "oneword": true
+ },
+ {
+  "si": 5029,
+  "ctx": "N",
+  "text": "Anchors.",
+  "oneword": true
+ },
+ {
+  "si": 5029,
+  "ctx": "aP",
+  "text": "Anchors.",
+  "oneword": true
+ },
+ {
+  "si": 5029,
+  "ctx": "aL",
+  "text": "Anchors.",
+  "oneword": true
+ },
+ {
+  "si": 5029,
+  "ctx": "bP",
+  "text": "Anchored.",
+  "oneword": true
+ },
+ {
+  "si": 5029,
+  "ctx": "bL",
+  "text": "The word that comes to mind when I",
+  "oneword": false
+ },
+ {
+  "si": 5030,
+  "ctx": "N",
+  "text": "Interpreter.",
+  "oneword": true
+ },
+ {
+  "si": 5030,
+  "ctx": "aP",
+  "text": "Interpreter.",
+  "oneword": true
+ },
+ {
+  "si": 5030,
+  "ctx": "aL",
+  "text": "Interpreter.",
+  "oneword": true
+ },
+ {
+  "si": 5030,
+  "ctx": "bP",
+  "text": "Translator.",
+  "oneword": true
+ },
+ {
+  "si": 5030,
+  "ctx": "bL",
+  "text": "Translator.",
+  "oneword": true
+ },
+ {
+  "si": 5031,
+  "ctx": "N",
+  "text": "Drill.",
+  "oneword": true
+ },
+ {
+  "si": 5031,
+  "ctx": "aP",
+  "text": "Drill.",
+  "oneword": true
+ },
+ {
+  "si": 5031,
+  "ctx": "aL",
+  "text": "Drill.",
+  "oneword": true
+ },
+ {
+  "si": 5031,
+  "ctx": "bP",
+  "text": "Drill.",
+  "oneword": true
+ },
+ {
+  "si": 5031,
+  "ctx": "bL",
+  "text": "Drill.",
+  "oneword": true
+ },
+ {
+  "si": 5032,
+  "ctx": "N",
+  "text": "Dog.",
+  "oneword": true
+ },
+ {
+  "si": 5032,
+  "ctx": "aP",
+  "text": "Dog.",
+  "oneword": true
+ },
+ {
+  "si": 5032,
+  "ctx": "aL",
+  "text": "Dog.",
+  "oneword": true
+ },
+ {
+  "si": 5032,
+  "ctx": "bP",
+  "text": "Dog.",
+  "oneword": true
+ },
+ {
+  "si": 5032,
+  "ctx": "bL",
+  "text": "Dog.",
+  "oneword": true
+ },
+ {
+  "si": 5033,
+  "ctx": "N",
+  "text": "Plasterer.",
+  "oneword": true
+ },
+ {
+  "si": 5033,
+  "ctx": "aP",
+  "text": "Plasterer.",
+  "oneword": true
+ },
+ {
+  "si": 5033,
+  "ctx": "aL",
+  "text": "Plasterer.",
+  "oneword": true
+ },
+ {
+  "si": 5033,
+  "ctx": "bP",
+  "text": "Plaster.",
+  "oneword": true
+ },
+ {
+  "si": 5033,
+  "ctx": "bL",
+  "text": "Plaster.",
+  "oneword": true
+ },
+ {
+  "si": 5034,
+  "ctx": "N",
+  "text": "Bus.",
+  "oneword": true
+ },
+ {
+  "si": 5034,
+  "ctx": "aP",
+  "text": "Bus.",
+  "oneword": true
+ },
+ {
+  "si": 5034,
+  "ctx": "aL",
+  "text": "Bus.",
+  "oneword": true
+ },
+ {
+  "si": 5034,
+  "ctx": "bP",
+  "text": "Bus.",
+  "oneword": true
+ },
+ {
+  "si": 5034,
+  "ctx": "bL",
+  "text": "Bus.",
+  "oneword": true
+ },
+ {
+  "si": 5035,
+  "ctx": "N",
+  "text": "Shepherd.",
+  "oneword": true
+ },
+ {
+  "si": 5035,
+  "ctx": "aP",
+  "text": "Shepherd.",
+  "oneword": true
+ },
+ {
+  "si": 5035,
+  "ctx": "aL",
+  "text": "Shepherd.",
+  "oneword": true
+ },
+ {
+  "si": 5035,
+  "ctx": "bP",
+  "text": "Shepherd.",
+  "oneword": true
+ },
+ {
+  "si": 5035,
+  "ctx": "bL",
+  "text": "Shepherd.",
+  "oneword": true
+ },
+ {
+  "si": 5036,
+  "ctx": "N",
+  "text": "Railroad.",
+  "oneword": true
+ },
+ {
+  "si": 5036,
+  "ctx": "aP",
+  "text": "Railroad.",
+  "oneword": true
+ },
+ {
+  "si": 5036,
+  "ctx": "aL",
+  "text": "Railroad.",
+  "oneword": true
+ },
+ {
+  "si": 5036,
+  "ctx": "bP",
+  "text": "Railroad.",
+  "oneword": true
+ },
+ {
+  "si": 5036,
+  "ctx": "bL",
+  "text": "Train.",
+  "oneword": true
+ },
+ {
+  "si": 5037,
+  "ctx": "N",
+  "text": "Safety.",
+  "oneword": true
+ },
+ {
+  "si": 5037,
+  "ctx": "aP",
+  "text": "Safety.",
+  "oneword": true
+ },
+ {
+  "si": 5037,
+  "ctx": "aL",
+  "text": "Safety.",
+  "oneword": true
+ },
+ {
+  "si": 5037,
+  "ctx": "bP",
+  "text": "Safety.",
+  "oneword": true
+ },
+ {
+  "si": 5037,
+  "ctx": "bL",
+  "text": "Safety.",
+  "oneword": true
+ },
+ {
+  "si": 5038,
+  "ctx": "N",
+  "text": "Flowers.",
+  "oneword": true
+ },
+ {
+  "si": 5038,
+  "ctx": "aP",
+  "text": "Flowers.",
+  "oneword": true
+ },
+ {
+  "si": 5038,
+  "ctx": "aL",
+  "text": "Flowers.",
+  "oneword": true
+ },
+ {
+  "si": 5038,
+  "ctx": "bP",
+  "text": "Flowers.",
+  "oneword": true
+ },
+ {
+  "si": 5038,
+  "ctx": "bL",
+  "text": "Flowers.",
+  "oneword": true
+ },
+ {
+  "si": 5039,
+  "ctx": "N",
+  "text": "Winter.",
+  "oneword": true
+ },
+ {
+  "si": 5039,
+  "ctx": "aP",
+  "text": "Winter.",
+  "oneword": true
+ },
+ {
+  "si": 5039,
+  "ctx": "aL",
+  "text": "Winter.",
+  "oneword": true
+ },
+ {
+  "si": 5039,
+  "ctx": "bP",
+  "text": "Winter.",
+  "oneword": true
+ },
+ {
+  "si": 5039,
+  "ctx": "bL",
+  "text": "Winter.",
+  "oneword": true
+ },
+ {
+  "si": 5040,
+  "ctx": "N",
+  "text": "Map.",
+  "oneword": true
+ },
+ {
+  "si": 5040,
+  "ctx": "aP",
+  "text": "Map.",
+  "oneword": true
+ },
+ {
+  "si": 5040,
+  "ctx": "aL",
+  "text": "Map.",
+  "oneword": true
+ },
+ {
+  "si": 5040,
+  "ctx": "bP",
+  "text": "Map.",
+  "oneword": true
+ },
+ {
+  "si": 5040,
+  "ctx": "bL",
+  "text": "Map.",
+  "oneword": true
+ },
+ {
+  "si": 5041,
+  "ctx": "N",
+  "text": "Salmon.",
+  "oneword": true
+ },
+ {
+  "si": 5041,
+  "ctx": "aP",
+  "text": "Salmon.",
+  "oneword": true
+ },
+ {
+  "si": 5041,
+  "ctx": "aL",
+  "text": "Salmon.",
+  "oneword": true
+ },
+ {
+  "si": 5041,
+  "ctx": "bP",
+  "text": "Salmon.",
+  "oneword": true
+ },
+ {
+  "si": 5041,
+  "ctx": "bL",
+  "text": "Salmon.",
+  "oneword": true
+ },
+ {
+  "si": 5042,
+  "ctx": "N",
+  "text": "Garden.",
+  "oneword": true
+ },
+ {
+  "si": 5042,
+  "ctx": "aP",
+  "text": "Garden.",
+  "oneword": true
+ },
+ {
+  "si": 5042,
+  "ctx": "aL",
+  "text": "Garden.",
+  "oneword": true
+ },
+ {
+  "si": 5042,
+  "ctx": "bP",
+  "text": "Garden.",
+  "oneword": true
+ },
+ {
+  "si": 5042,
+  "ctx": "bL",
+  "text": "Garden.",
+  "oneword": true
+ },
+ {
+  "si": 5043,
+  "ctx": "N",
+  "text": "Banker.",
+  "oneword": true
+ },
+ {
+  "si": 5043,
+  "ctx": "aP",
+  "text": "Banker.",
+  "oneword": true
+ },
+ {
+  "si": 5043,
+  "ctx": "aL",
+  "text": "Banker.",
+  "oneword": true
+ },
+ {
+  "si": 5043,
+  "ctx": "bP",
+  "text": "Bank.",
+  "oneword": true
+ },
+ {
+  "si": 5043,
+  "ctx": "bL",
+  "text": "Money.",
+  "oneword": true
+ },
+ {
+  "si": 5044,
+  "ctx": "N",
+  "text": "Needle.",
+  "oneword": true
+ },
+ {
+  "si": 5044,
+  "ctx": "aP",
+  "text": "Needle.",
+  "oneword": true
+ },
+ {
+  "si": 5044,
+  "ctx": "aL",
+  "text": "Needle.",
+  "oneword": true
+ },
+ {
+  "si": 5044,
+  "ctx": "bP",
+  "text": "Needle.",
+  "oneword": true
+ },
+ {
+  "si": 5044,
+  "ctx": "bL",
+  "text": "The word that comes to mind when I",
+  "oneword": false
+ },
+ {
+  "si": 5045,
+  "ctx": "N",
+  "text": "Utility worker.",
+  "oneword": false
+ },
+ {
+  "si": 5045,
+  "ctx": "aP",
+  "text": "Utility worker.",
+  "oneword": false
+ },
+ {
+  "si": 5045,
+  "ctx": "aL",
+  "text": "Utility worker.",
+  "oneword": false
+ },
+ {
+  "si": 5045,
+  "ctx": "bP",
+  "text": "Electrician.",
+  "oneword": true
+ },
+ {
+  "si": 5045,
+  "ctx": "bL",
+  "text": "Electrician.",
+  "oneword": true
+ },
+ {
+  "si": 5046,
+  "ctx": "N",
+  "text": "Tortoise.",
+  "oneword": true
+ },
+ {
+  "si": 5046,
+  "ctx": "aP",
+  "text": "Tortoise.",
+  "oneword": true
+ },
+ {
+  "si": 5046,
+  "ctx": "aL",
+  "text": "Tortoise.",
+  "oneword": true
+ },
+ {
+  "si": 5046,
+  "ctx": "bP",
+  "text": "Tortoise.",
+  "oneword": true
+ },
+ {
+  "si": 5046,
+  "ctx": "bL",
+  "text": "Slow.",
+  "oneword": true
+ },
+ {
+  "si": 5047,
+  "ctx": "N",
+  "text": "Winter.",
+  "oneword": true
+ },
+ {
+  "si": 5047,
+  "ctx": "aP",
+  "text": "Winter.",
+  "oneword": true
+ },
+ {
+  "si": 5047,
+  "ctx": "aL",
+  "text": "Winter.",
+  "oneword": true
+ },
+ {
+  "si": 5047,
+  "ctx": "bP",
+  "text": "Winter.",
+  "oneword": true
+ },
+ {
+  "si": 5047,
+  "ctx": "bL",
+  "text": "Winter.",
+  "oneword": true
+ },
+ {
+  "si": 5048,
+  "ctx": "N",
+  "text": "Sports.",
+  "oneword": true
+ },
+ {
+  "si": 5048,
+  "ctx": "aP",
+  "text": "Sports.",
+  "oneword": true
+ },
+ {
+  "si": 5048,
+  "ctx": "aL",
+  "text": "Sports.",
+  "oneword": true
+ },
+ {
+  "si": 5048,
+  "ctx": "bP",
+  "text": "Score.",
+  "oneword": true
+ },
+ {
+  "si": 5048,
+  "ctx": "bL",
+  "text": "Score.",
+  "oneword": true
+ },
+ {
+  "si": 5049,
+  "ctx": "N",
+  "text": "Coupon.",
+  "oneword": true
+ },
+ {
+  "si": 5049,
+  "ctx": "aP",
+  "text": "Coupon.",
+  "oneword": true
+ },
+ {
+  "si": 5049,
+  "ctx": "aL",
+  "text": "Coupon.",
+  "oneword": true
+ },
+ {
+  "si": 5049,
+  "ctx": "bP",
+  "text": "Coupon.",
+  "oneword": true
+ },
+ {
+  "si": 5049,
+  "ctx": "bL",
+  "text": "Coupon.",
+  "oneword": true
+ }
+]

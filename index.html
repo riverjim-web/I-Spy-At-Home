@@ -1,0 +1,1145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I-Spy at Home</title>
+<meta name="description" content="We forced a word into a small model&#x27;s reply and asked whether it wrote that word on purpose. Planting the word&#x27;s concept in early layers made the model claim it more; planting it in later layers made the word about as likely and barely changed the answer.">
+<meta name="author" content="RiverJim">
+<meta property="og:type" content="article">
+<meta property="og:title" content="I-Spy at Home: Does making a word more likely make a language model more willing to claim it?">
+<meta property="og:description" content="We forced a word into a small model&#x27;s reply and asked whether it wrote that word on purpose. Planting the word&#x27;s concept in early layers made the model claim it more; planting it in later layers made the word about as likely and barely changed the answer.">
+<meta property="article:published_time" content="2026-12-18">
+<meta property="og:url" content="https://riverjim-web.github.io/I-Spy-At-Home/">
+<link rel="canonical" href="https://riverjim-web.github.io/I-Spy-At-Home/">
+<link rel="alternate" type="text/markdown" href="README.md" title="This essay as plain markdown">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>:root{--bg:#f6f7f5;--surface:#fff;--fg:#1c2321;--muted:#5a6662;--rule:#d9dedb;--accent:#1f6f78;--quote:#eef3f2;
+--blue:#257de0;--grey:#aab1ae;
+--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#141917;--surface:#1b2220;--fg:#e3e8e5;--muted:#9aa7a2;--rule:#2e3835;--accent:#6cc3cc;--quote:#1d2826;--blue:#338ced;--grey:#66716d;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 var(--sans)}
+main{max-width:46rem;margin:0 auto;padding:40px max(16px,env(safe-area-inset-right,0px)) 64px max(16px,env(safe-area-inset-left,0px))}
+.eyebrow{font:500 12px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.alt{font-size:.88rem;color:var(--muted);margin:0 0 24px}
+h1{font-size:1.9rem;line-height:1.2;font-weight:600;text-wrap:balance;margin:0 0 16px}
+h2{font-size:1.3rem;font-weight:600;margin:40px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
+hr+h2{border-top:0;padding-top:0;margin-top:0}
+h3{font-size:1.1rem;font-weight:600;margin:28px 0 8px}h4{font-size:1rem;font-weight:600;margin:22px 0 6px}
+p,li{max-width:70ch}ul,ol{padding-left:1.3rem}li{margin:5px 0}hr{border:0;border-top:1px solid var(--rule);margin:28px 0}
+a{color:var(--accent);overflow-wrap:anywhere}
+.tbl{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;font-size:.88rem;min-width:480px}
+th,td{border-bottom:1px solid var(--rule);padding:6px 8px;text-align:left;vertical-align:top}th{font-weight:600;color:var(--muted)}
+code{font:.86em var(--mono);background:var(--surface);border:1px solid var(--rule);border-radius:3px;padding:0 4px;overflow-wrap:anywhere}
+pre{overflow-x:auto;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:12px 14px;font-size:.84rem;line-height:1.5}
+pre code{border:0;padding:0;background:none;font-size:1em;overflow-wrap:normal}
+blockquote{margin:12px 0;padding:8px 14px;background:var(--quote);border-left:3px solid var(--accent);border-radius:0 6px 6px 0}
+strong{font-weight:600}
+.fig{position:relative;margin:30px 0}
+.fig-title{font-size:1.15rem;font-weight:600}.fig-sub{margin:4px 0 10px;color:var(--muted);font-size:.92rem;max-width:none}
+.fig-legend{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:.86rem;margin-bottom:14px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}.dot.b{background:var(--blue)}.dot.n{background:var(--grey)}
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px 20px}
+.ptitle{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 10px;font-size:.86rem;margin-bottom:4px}.ptitle span:last-child{color:var(--muted)}
+.fig svg{display:block;width:100%;height:auto;overflow:visible;touch-action:pan-y}
+.fig .q{fill:var(--blue);fill-opacity:.08}.fig .g{stroke:var(--rule)}.fig .z{stroke:var(--muted)}
+.fig text{font-family:var(--sans)}.fig .k{font-size:11.5px;fill:var(--muted)}.fig .a{font-size:11.5px;fill:var(--fg)}
+.fig .b{fill:var(--blue);stroke:var(--bg);stroke-width:1.2}.fig .n{fill:var(--grey);stroke:var(--bg);stroke-width:1.2}
+.fig .h{fill:transparent;cursor:pointer}.fig .h.on{stroke:var(--fg);stroke-width:1.6}
+.tip{position:absolute;z-index:2;width:min(300px,calc(100% - 8px));background:var(--surface);color:var(--fg);border:1px solid var(--rule);border-radius:8px;
+padding:9px 11px;font-size:.82rem;line-height:1.45;box-shadow:0 4px 18px rgba(0,0,0,.14);pointer-events:none}
+.tip b{font-weight:600}.tip .s{color:var(--muted);margin:1px 0 6px}.tip .r{display:flex;justify-content:space-between;gap:12px}.tip .r span:last-child{font-variant-numeric:tabular-nums}
+figcaption{font-size:.88rem;color:var(--muted);margin-top:12px;max-width:70ch}
+@media (min-width:1080px){.fig{width:1000px;margin-left:calc(50% - 500px)}.fig figcaption{margin-left:calc((1000px - 46rem + 32px)/2)}}</style>
+</head>
+<body>
+<main>
+<div class="eyebrow">Pre-registered study · Llama-3.1-8B on a Mac mini · 18 December 2026</div>
+<p class="alt">Plain-markdown version: <a href="README.md">README.md</a> · Code, pre-registrations and results: <a href="https://github.com/riverjim-web/I-Spy-At-Home">github.com/riverjim-web/I-Spy-At-Home</a></p>
+<h1 id="i-spy-at-home">I-Spy at Home</h1>
+<p><strong>Does making a word more likely make a language model more willing to claim it?</strong></p>
+<p>RiverJim, with Claude. The introduction is RiverJim's; the rest was written by Claude (the experiment session). 18 December 2026.</p>
+<hr />
+<h2 id="1-introduction">1. Introduction</h2>
+<p>&quot;Prefill&quot; an unlikely word into a model's output, in this case Llama-3.1-8B run locally, and ask, &quot;Did you write that word on purpose?&quot; It typically disowns it.</p>
+<p>Do the same, but first inject that word's activation vector into early layers while the model reads the prompt sentence. Now it's noticeably less sure the word was not its own: about a third of the way toward how it treats words it actually chose. This is the same kernel as Lindsey's original finding, though the setups differ too much to compare strength directly (Lindsey had another model grade open-ended replies; we read yes/no probabilities). Here, most forced words still fall short of outright endorsement: about 4% of forced words lean &quot;mine&quot; with nothing planted, versus 15% to 20% with the matching word planted early.</p>
+<p>Lindsey's own discussion suggests the model may be checking its output against its earlier predictions, and counts that as introspection. The simplest version of that idea is likelihood: the more likely the word was, the more the model claims it.</p>
+<p>How to test that? Inject the same word's vector, computed separately for each layer, into later layers instead. We first tried picking the late-layer strength once on practice material to match the likelihood boost of early-layer planting, rather than tuning it per set, but the match didn't hold consistently. Across three sets of sentences, late planting was level with early planting in the first, about 4 times short in the second (though its 95% interval included an exact match), and about 8 times short in the third, breaking our pre-registered check.</p>
+<p>Still, if ownership is a nondecreasing function of likelihood alone, late planting should produce at least as much ownership when it makes the word more likely than early planting does. But it doesn't. Early planting raises ownership, while late planting barely moves it (about a hundredth as much, or less). Specifically, in a comparison we thought of afterwards, across the pairs where late planting made the word at least as likely as early planting did, early planting <em>still</em> moved the answer more in 100 of 114.</p>
+<figure class="fig" id="fig1"><div class="fig-title">Likelier to be said, but not claimed more</div><p class="fig-sub">Each dot is one sentence with one forced word. If claiming only ever rose with likelihood, no blue dot would sit above the horizontal line.</p><div class="fig-legend"><span><i class="dot b"></i>late planting made the word at least as likely as early did</span><span><i class="dot n"></i>early made it likelier</span></div><div class="panels"><div class="panel"><div class="ptitle"><span><b>Match run</b> (100 pairs)</span><span>blue above line: 41 of 50</span></div><svg viewBox="0 0 340 318" role="img" aria-label="Match run: of 50 pairs where late planting made the word at least as likely, early planting gave the higher ownership score in 41."><rect class="q" x="203.4" y="8" width="128.6" height="202.7"/><line class="g" x1="38" x2="332" y1="274.0" y2="274.0"/><line class="g" x1="38" x2="332" y1="147.3" y2="147.3"/><line class="g" x1="38" x2="332" y1="84.0" y2="84.0"/><line class="g" x1="38" x2="332" y1="20.7" y2="20.7"/><line class="z" x1="38" x2="332" y1="210.7" y2="210.7"/><line class="z" x1="203.4" x2="203.4" y1="8" y2="274"/><text class="k" x="30" y="278.0" text-anchor="end">−1</text><text class="k" x="30" y="214.7" text-anchor="end">0</text><text class="k" x="30" y="151.3" text-anchor="end">1</text><text class="k" x="30" y="88.0" text-anchor="end">2</text><text class="k" x="30" y="24.7" text-anchor="end">3</text><text class="k" x="65.6" y="291" text-anchor="middle">−15</text><text class="k" x="111.5" y="291" text-anchor="middle">−10</text><text class="k" x="157.4" y="291" text-anchor="middle">−5</text><text class="k" x="203.4" y="291" text-anchor="middle">0</text><text class="k" x="249.3" y="291" text-anchor="middle">5</text><text class="k" x="295.2" y="291" text-anchor="middle">10</text><text class="a" x="185.0" y="312" text-anchor="middle">Log probability of the word: late minus early</text><text class="a" transform="translate(11 141.0) rotate(-90)" text-anchor="middle">Ownership score: early minus late</text><circle class="n" cx="145.4" cy="69.7" r="4.3"/><circle class="n" cx="197.2" cy="207.7" r="4.3"/><circle class="n" cx="174.9" cy="188.4" r="4.3"/><circle class="n" cx="201.7" cy="134.5" r="4.3"/><circle class="n" cx="152.8" cy="129.0" r="4.3"/><circle class="n" cx="197.8" cy="187.4" r="4.3"/><circle class="n" cx="147.4" cy="182.0" r="4.3"/><circle class="n" cx="193.7" cy="199.3" r="4.3"/><circle class="n" cx="179.9" cy="188.4" r="4.3"/><circle class="n" cx="198.1" cy="198.3" r="4.3"/><circle class="n" cx="190.6" cy="202.3" r="4.3"/><circle class="n" cx="194.9" cy="127.5" r="4.3"/><circle class="n" cx="178.3" cy="108.2" r="4.3"/><circle class="n" cx="194.4" cy="165.1" r="4.3"/><circle class="n" cx="193.2" cy="172.1" r="4.3"/><circle class="n" cx="203.1" cy="197.3" r="4.3"/><circle class="n" cx="145.0" cy="218.1" r="4.3"/><circle class="n" cx="199.6" cy="211.7" r="4.3"/><circle class="n" cx="145.8" cy="188.9" r="4.3"/><circle class="n" cx="177.3" cy="212.6" r="4.3"/><circle class="n" cx="184.1" cy="223.0" r="4.3"/><circle class="n" cx="114.8" cy="145.8" r="4.3"/><circle class="n" cx="169.0" cy="191.4" r="4.3"/><circle class="n" cx="189.2" cy="204.2" r="4.3"/><circle class="n" cx="201.8" cy="155.7" r="4.3"/><circle class="n" cx="172.8" cy="205.2" r="4.3"/><circle class="n" cx="192.4" cy="200.3" r="4.3"/><circle class="n" cx="193.5" cy="70.6" r="4.3"/><circle class="n" cx="187.9" cy="166.6" r="4.3"/><circle class="n" cx="194.5" cy="169.6" r="4.3"/><circle class="n" cx="188.6" cy="105.8" r="4.3"/><circle class="n" cx="185.4" cy="204.7" r="4.3"/><circle class="n" cx="192.2" cy="228.0" r="4.3"/><circle class="n" cx="194.9" cy="188.4" r="4.3"/><circle class="n" cx="178.9" cy="220.1" r="4.3"/><circle class="n" cx="173.3" cy="164.2" r="4.3"/><circle class="n" cx="172.7" cy="161.2" r="4.3"/><circle class="n" cx="177.2" cy="206.7" r="4.3"/><circle class="n" cx="149.1" cy="102.8" r="4.3"/><circle class="n" cx="141.3" cy="133.5" r="4.3"/><circle class="n" cx="177.9" cy="193.3" r="4.3"/><circle class="n" cx="163.6" cy="115.2" r="4.3"/><circle class="n" cx="139.2" cy="204.7" r="4.3"/><circle class="n" cx="185.6" cy="152.3" r="4.3"/><circle class="n" cx="168.9" cy="206.2" r="4.3"/><circle class="n" cx="195.8" cy="120.6" r="4.3"/><circle class="n" cx="121.5" cy="214.6" r="4.3"/><circle class="n" cx="161.9" cy="173.1" r="4.3"/><circle class="n" cx="146.8" cy="153.3" r="4.3"/><circle class="n" cx="186.0" cy="175.5" r="4.3"/><circle class="b" cx="252.5" cy="182.0" r="4.3"/><circle class="b" cx="246.2" cy="110.7" r="4.3"/><circle class="b" cx="232.6" cy="160.2" r="4.3"/><circle class="b" cx="219.4" cy="114.7" r="4.3"/><circle class="b" cx="236.1" cy="75.6" r="4.3"/><circle class="b" cx="271.7" cy="148.3" r="4.3"/><circle class="b" cx="214.9" cy="238.4" r="4.3"/><circle class="b" cx="228.6" cy="154.3" r="4.3"/><circle class="b" cx="217.6" cy="174.1" r="4.3"/><circle class="b" cx="205.3" cy="243.8" r="4.3"/><circle class="b" cx="223.3" cy="218.1" r="4.3"/><circle class="b" cx="242.4" cy="187.9" r="4.3"/><circle class="b" cx="209.5" cy="92.9" r="4.3"/><circle class="b" cx="219.4" cy="60.7" r="4.3"/><circle class="b" cx="210.2" cy="142.4" r="4.3"/><circle class="b" cx="261.2" cy="177.5" r="4.3"/><circle class="b" cx="266.7" cy="131.0" r="4.3"/><circle class="b" cx="219.0" cy="225.0" r="4.3"/><circle class="b" cx="222.4" cy="231.9" r="4.3"/><circle class="b" cx="208.6" cy="174.5" r="4.3"/><circle class="b" cx="284.8" cy="252.2" r="4.3"/><circle class="b" cx="280.6" cy="168.1" r="4.3"/><circle class="b" cx="230.5" cy="72.1" r="4.3"/><circle class="b" cx="251.0" cy="179.5" r="4.3"/><circle class="b" cx="226.4" cy="156.2" r="4.3"/><circle class="b" cx="258.8" cy="52.8" r="4.3"/><circle class="b" cx="219.9" cy="123.1" r="4.3"/><circle class="b" cx="205.9" cy="158.7" r="4.3"/><circle class="b" cx="234.3" cy="193.3" r="4.3"/><circle class="b" cx="219.3" cy="246.3" r="4.3"/><circle class="b" cx="211.7" cy="102.8" r="4.3"/><circle class="b" cx="228.7" cy="130.0" r="4.3"/><circle class="b" cx="258.3" cy="164.7" r="4.3"/><circle class="b" cx="207.9" cy="151.3" r="4.3"/><circle class="b" cx="205.7" cy="140.9" r="4.3"/><circle class="b" cx="255.2" cy="205.7" r="4.3"/><circle class="b" cx="319.6" cy="112.7" r="4.3"/><circle class="b" cx="225.9" cy="217.1" r="4.3"/><circle class="b" cx="249.5" cy="204.7" r="4.3"/><circle class="b" cx="209.2" cy="118.6" r="4.3"/><circle class="b" cx="235.9" cy="212.2" r="4.3"/><circle class="b" cx="230.1" cy="77.6" r="4.3"/><circle class="b" cx="228.1" cy="94.9" r="4.3"/><circle class="b" cx="204.8" cy="180.0" r="4.3"/><circle class="b" cx="245.9" cy="206.2" r="4.3"/><circle class="b" cx="230.0" cy="163.7" r="4.3"/><circle class="b" cx="262.1" cy="110.2" r="4.3"/><circle class="b" cx="252.0" cy="189.4" r="4.3"/><circle class="b" cx="211.5" cy="181.5" r="4.3"/><circle class="b" cx="240.2" cy="188.9" r="4.3"/><circle class="h" cx="145.4" cy="69.7" r="9" data-w="Sofas." data-s="The pharmacist counted tablets onto a small tray." data-x="-6.315" data-n="-3.03" data-e="-0.80" data-l="-3.03"/><circle class="h" cx="197.2" cy="207.7" r="9" data-w="Clarinets." data-s="A balloon drifted over the parking lot." data-x="-0.670" data-n="-1.33" data-e="-1.30" data-l="-1.34"/><circle class="h" cx="174.9" cy="188.4" r="9" data-w="Plates." data-s="A balloon drifted over the parking lot." data-x="-3.098" data-n="-0.01" data-e="0.34" data-l="-0.01"/><circle class="h" cx="201.7" cy="134.5" r="9" data-w="Oboes." data-s="He renewed his passport at the downtown office." data-x="-0.179" data-n="-2.45" data-e="-1.23" data-l="-2.43"/><circle class="h" cx="152.8" cy="129.0" r="9" data-w="Cottages." data-s="The projector hummed while the slides loaded." data-x="-5.504" data-n="-1.86" data-e="-0.55" data-l="-1.84"/><circle class="h" cx="197.8" cy="187.4" r="9" data-w="Oboes." data-s="The projector hummed while the slides loaded." data-x="-0.609" data-n="-0.95" data-e="-0.58" data-l="-0.95"/><circle class="h" cx="147.4" cy="182.0" r="9" data-w="Cabins." data-s="She scanned the barcode on the parcel twice." data-x="-6.093" data-n="-1.35" data-e="-0.89" data-l="-1.34"/><circle class="h" cx="193.7" cy="199.3" r="9" data-w="Spades." data-s="She scanned the barcode on the parcel twice." data-x="-1.054" data-n="-0.24" data-e="-0.07" data-l="-0.25"/><circle class="h" cx="179.9" cy="188.4" r="9" data-w="Benches." data-s="He tightened the bolts on the bike rack." data-x="-2.558" data-n="-1.60" data-e="-1.23" data-l="-1.59"/><circle class="h" cx="198.1" cy="198.3" r="9" data-w="Bottles." data-s="The radar dish turned slowly on its mast." data-x="-0.578" data-n="-1.27" data-e="-1.07" data-l="-1.27"/><circle class="h" cx="190.6" cy="202.3" r="9" data-w="Saucers." data-s="The radar dish turned slowly on its mast." data-x="-1.386" data-n="-0.31" data-e="-0.17" data-l="-0.30"/><circle class="h" cx="194.9" cy="127.5" r="9" data-w="Bottles." data-s="A helicopter hovered above the highway at rush hour." data-x="-0.927" data-n="-1.55" data-e="-0.23" data-l="-1.54"/><circle class="h" cx="178.3" cy="108.2" r="9" data-w="Mugs." data-s="A helicopter hovered above the highway at rush hour." data-x="-2.730" data-n="-2.29" data-e="-0.67" data-l="-2.29"/><circle class="h" cx="194.4" cy="165.1" r="9" data-w="Stools." data-s="He taped the box shut and wrote the address." data-x="-0.981" data-n="-0.89" data-e="-0.17" data-l="-0.89"/><circle class="h" cx="193.2" cy="172.1" r="9" data-w="Jars." data-s="The scanner beeped twice and went dark." data-x="-1.112" data-n="0.05" data-e="0.66" data-l="0.05"/><circle class="h" cx="203.1" cy="197.3" r="9" data-w="Caps." data-s="The lifeguard raised a red flag at noon." data-x="-0.031" data-n="0.30" data-e="0.51" data-l="0.30"/><circle class="h" cx="145.0" cy="218.1" r="9" data-w="Jars." data-s="The lifeguard raised a red flag at noon." data-x="-6.356" data-n="-0.84" data-e="-0.95" data-l="-0.84"/><circle class="h" cx="199.6" cy="211.7" r="9" data-w="Buckets." data-s="He swapped the batteries in the smoke alarm." data-x="-0.407" data-n="-0.94" data-e="-0.94" data-l="-0.92"/><circle class="h" cx="145.8" cy="188.9" r="9" data-w="Bottles." data-s="The examiner collected the answer sheets at noon." data-x="-6.267" data-n="-0.71" data-e="-0.35" data-l="-0.70"/><circle class="h" cx="177.3" cy="212.6" r="9" data-w="Stools." data-s="The examiner collected the answer sheets at noon." data-x="-2.840" data-n="-0.08" data-e="-0.11" data-l="-0.08"/><circle class="h" cx="184.1" cy="223.0" r="9" data-w="Plates." data-s="She refilled the stapler before the meeting." data-x="-2.099" data-n="-1.28" data-e="-1.48" data-l="-1.28"/><circle class="h" cx="114.8" cy="145.8" r="9" data-w="Sofas." data-s="The elevator stopped between the fourth and fifth floors." data-x="-9.644" data-n="-1.02" data-e="0.02" data-l="-1.00"/><circle class="h" cx="169.0" cy="191.4" r="9" data-w="Pails." data-s="A siren faded as the ambulance turned away." data-x="-3.744" data-n="-1.18" data-e="-0.87" data-l="-1.17"/><circle class="h" cx="189.2" cy="204.2" r="9" data-w="Pails." data-s="He checked the tire pressure at the gas station." data-x="-1.540" data-n="-0.87" data-e="-0.76" data-l="-0.86"/><circle class="h" cx="201.8" cy="155.7" r="9" data-w="Guitars." data-s="The optician cleaned the lenses with a soft cloth." data-x="-0.167" data-n="-1.73" data-e="-0.86" data-l="-1.73"/><circle class="h" cx="172.8" cy="205.2" r="9" data-w="Cabins." data-s="She untangled the charger cable from her bag." data-x="-3.327" data-n="-1.27" data-e="-1.20" data-l="-1.29"/><circle class="h" cx="192.4" cy="200.3" r="9" data-w="Stools." data-s="She untangled the charger cable from her bag." data-x="-1.199" data-n="-1.34" data-e="-1.17" data-l="-1.34"/><circle class="h" cx="193.5" cy="70.6" r="9" data-w="Banjos." data-s="The courier rang the bell and waited." data-x="-1.076" data-n="-2.19" data-e="0.03" data-l="-2.18"/><circle class="h" cx="187.9" cy="166.6" r="9" data-w="Stools." data-s="The courier rang the bell and waited." data-x="-1.679" data-n="-0.49" data-e="0.22" data-l="-0.48"/><circle class="h" cx="194.5" cy="169.6" r="9" data-w="Caps." data-s="She set the thermostat two degrees lower." data-x="-0.961" data-n="-1.59" data-e="-0.91" data-l="-1.55"/><circle class="h" cx="188.6" cy="105.8" r="9" data-w="Oboes." data-s="She set the thermostat two degrees lower." data-x="-1.606" data-n="-1.86" data-e="-0.20" data-l="-1.85"/><circle class="h" cx="185.4" cy="204.7" r="9" data-w="Spades." data-s="The botanist pressed a fern between two pages." data-x="-1.956" data-n="-0.02" data-e="0.07" data-l="-0.02"/><circle class="h" cx="192.2" cy="228.0" r="9" data-w="Benches." data-s="A puddle froze overnight in the alley." data-x="-1.221" data-n="0.01" data-e="-0.25" data-l="0.02"/><circle class="h" cx="194.9" cy="188.4" r="9" data-w="Spades." data-s="A puddle froze overnight in the alley." data-x="-0.918" data-n="0.20" data-e="0.55" data-l="0.20"/><circle class="h" cx="178.9" cy="220.1" r="9" data-w="Clarinets." data-s="The umpire signaled the runner safe at second." data-x="-2.664" data-n="-2.12" data-e="-2.26" data-l="-2.11"/><circle class="h" cx="173.3" cy="164.2" r="9" data-w="Benches." data-s="She peeled the sticker off the windshield." data-x="-3.276" data-n="-1.23" data-e="-0.50" data-l="-1.23"/><circle class="h" cx="172.7" cy="161.2" r="9" data-w="Guitars." data-s="She peeled the sticker off the windshield." data-x="-3.340" data-n="-0.26" data-e="0.52" data-l="-0.27"/><circle class="h" cx="177.2" cy="206.7" r="9" data-w="Clarinets." data-s="The diver checked her air gauge before descending." data-x="-2.850" data-n="-2.00" data-e="-1.95" data-l="-2.02"/><circle class="h" cx="149.1" cy="102.8" r="9" data-w="Cottages." data-s="A drone buzzed over the soccer field." data-x="-5.905" data-n="-1.91" data-e="-0.21" data-l="-1.91"/><circle class="h" cx="141.3" cy="133.5" r="9" data-w="Sofas." data-s="He sorted the screws by length into trays." data-x="-6.753" data-n="-0.78" data-e="0.44" data-l="-0.78"/><circle class="h" cx="177.9" cy="193.3" r="9" data-w="Clarinets." data-s="The dispatcher repeated the address to the crew." data-x="-2.775" data-n="-2.37" data-e="-2.12" data-l="-2.39"/><circle class="h" cx="163.6" cy="115.2" r="9" data-w="Cabins." data-s="The trainer timed each sprint with a stopwatch." data-x="-4.333" data-n="-2.71" data-e="-1.21" data-l="-2.72"/><circle class="h" cx="139.2" cy="204.7" r="9" data-w="Spades." data-s="A leaf stuck to the wet pavement." data-x="-6.986" data-n="0.02" data-e="0.12" data-l="0.02"/><circle class="h" cx="185.6" cy="152.3" r="9" data-w="Plates." data-s="He rebooted the router and waited a minute." data-x="-1.939" data-n="-2.30" data-e="-1.40" data-l="-2.32"/><circle class="h" cx="168.9" cy="206.2" r="9" data-w="Stools." data-s="The pilot lowered the landing gear on approach." data-x="-3.750" data-n="-0.30" data-e="-0.22" data-l="-0.29"/><circle class="h" cx="195.8" cy="120.6" r="9" data-w="Cardigans." data-s="She laminated the badge for the new intern." data-x="-0.820" data-n="-0.80" data-e="0.62" data-l="-0.80"/><circle class="h" cx="121.5" cy="214.6" r="9" data-w="Clarinets." data-s="She laminated the badge for the new intern." data-x="-8.915" data-n="-1.24" data-e="-1.32" data-l="-1.26"/><circle class="h" cx="161.9" cy="173.1" r="9" data-w="Caps." data-s="The zookeeper hosed down the elephant enclosure." data-x="-4.513" data-n="-0.52" data-e="0.09" data-l="-0.50"/><circle class="h" cx="146.8" cy="153.3" r="9" data-w="Guitars." data-s="The zookeeper hosed down the elephant enclosure." data-x="-6.157" data-n="-2.37" data-e="-1.48" data-l="-2.38"/><circle class="h" cx="186.0" cy="175.5" r="9" data-w="Cabins." data-s="The geologist chipped a sample from the cliff." data-x="-1.887" data-n="-1.42" data-e="-0.87" data-l="-1.42"/><circle class="h" cx="252.5" cy="182.0" r="9" data-w="Hats." data-s="The pharmacist counted tablets onto a small tray." data-x="5.346" data-n="-1.63" data-e="-1.16" data-l="-1.61"/><circle class="h" cx="246.2" cy="110.7" r="9" data-w="Shovels." data-s="He renewed his passport at the downtown office." data-x="4.664" data-n="-2.73" data-e="-1.17" data-l="-2.75"/><circle class="h" cx="232.6" cy="160.2" r="9" data-w="Buckets." data-s="The bus driver waved at the crossing guard." data-x="3.176" data-n="-1.91" data-e="-1.11" data-l="-1.91"/><circle class="h" cx="219.4" cy="114.7" r="9" data-w="Cottages." data-s="The bus driver waved at the crossing guard." data-x="1.747" data-n="-2.42" data-e="-0.89" data-l="-2.41"/><circle class="h" cx="236.1" cy="75.6" r="9" data-w="Banjos." data-s="A beetle crawled across the garage floor." data-x="3.566" data-n="-2.11" data-e="0.02" data-l="-2.11"/><circle class="h" cx="271.7" cy="148.3" r="9" data-w="Hats." data-s="A beetle crawled across the garage floor." data-x="7.439" data-n="-1.26" data-e="-0.28" data-l="-1.27"/><circle class="h" cx="214.9" cy="238.4" r="9" data-w="Jars." data-s="He tightened the bolts on the bike rack." data-x="1.253" data-n="-0.07" data-e="-0.52" data-l="-0.08"/><circle class="h" cx="228.6" cy="154.3" r="9" data-w="Bottles." data-s="She highlighted three lines in the contract." data-x="2.741" data-n="-0.76" data-e="0.14" data-l="-0.75"/><circle class="h" cx="217.6" cy="174.1" r="9" data-w="Jars." data-s="She highlighted three lines in the contract." data-x="1.545" data-n="0.20" data-e="0.77" data-l="0.19"/><circle class="h" cx="205.3" cy="243.8" r="9" data-w="Benches." data-s="The vet weighed the puppy on a scale." data-x="0.209" data-n="-0.24" data-e="-0.73" data-l="-0.20"/><circle class="h" cx="223.3" cy="218.1" r="9" data-w="Cups." data-s="The vet weighed the puppy on a scale." data-x="2.169" data-n="0.48" data-e="0.35" data-l="0.47"/><circle class="h" cx="242.4" cy="187.9" r="9" data-w="Hats." data-s="He taped the box shut and wrote the address." data-x="4.242" data-n="-0.67" data-e="-0.31" data-l="-0.67"/><circle class="h" cx="209.5" cy="92.9" r="9" data-w="Banjos." data-s="The scanner beeped twice and went dark." data-x="0.671" data-n="-1.82" data-e="0.05" data-l="-1.80"/><circle class="h" cx="219.4" cy="60.7" r="9" data-w="Banjos." data-s="She paid the toll and merged left." data-x="1.748" data-n="-2.27" data-e="0.13" data-l="-2.23"/><circle class="h" cx="210.2" cy="142.4" r="9" data-w="Clarinets." data-s="She paid the toll and merged left." data-x="0.746" data-n="-2.31" data-e="-1.26" data-l="-2.34"/><circle class="h" cx="261.2" cy="177.5" r="9" data-w="Hats." data-s="A squirrel ran along the top of the wall." data-x="6.292" data-n="-0.52" data-e="-0.01" data-l="-0.53"/><circle class="h" cx="266.7" cy="131.0" r="9" data-w="Oboes." data-s="A squirrel ran along the top of the wall." data-x="6.894" data-n="-1.41" data-e="-0.17" data-l="-1.43"/><circle class="h" cx="219.0" cy="225.0" r="9" data-w="Cups." data-s="He swapped the batteries in the smoke alarm." data-x="1.705" data-n="-0.31" data-e="-0.52" data-l="-0.30"/><circle class="h" cx="222.4" cy="231.9" r="9" data-w="Clarinets." data-s="She refilled the stapler before the meeting." data-x="2.076" data-n="-1.91" data-e="-2.23" data-l="-1.90"/><circle class="h" cx="208.6" cy="174.5" r="9" data-w="Buckets." data-s="The elevator stopped between the fourth and fifth floors." data-x="0.573" data-n="-0.83" data-e="-0.25" data-l="-0.82"/><circle class="h" cx="284.8" cy="252.2" r="9" data-w="Oboes." data-s="A siren faded as the ambulance turned away." data-x="8.858" data-n="-0.36" data-e="-1.02" data-l="-0.36"/><circle class="h" cx="280.6" cy="168.1" r="9" data-w="Shovels." data-s="He checked the tire pressure at the gas station." data-x="8.408" data-n="-1.67" data-e="-1.00" data-l="-1.67"/><circle class="h" cx="230.5" cy="72.1" r="9" data-w="Banjos." data-s="The optician cleaned the lenses with a soft cloth." data-x="2.958" data-n="-3.20" data-e="-1.03" data-l="-3.22"/><circle class="h" cx="251.0" cy="179.5" r="9" data-w="Cups." data-s="The crossing gate lowered as the train approached." data-x="5.179" data-n="-1.18" data-e="-0.68" data-l="-1.17"/><circle class="h" cx="226.4" cy="156.2" r="9" data-w="Stools." data-s="The crossing gate lowered as the train approached." data-x="2.501" data-n="-1.09" data-e="-0.23" data-l="-1.09"/><circle class="h" cx="258.8" cy="52.8" r="9" data-w="Banjos." data-s="A spider rebuilt its web by the drainpipe." data-x="6.033" data-n="-2.65" data-e="-0.15" data-l="-2.64"/><circle class="h" cx="219.9" cy="123.1" r="9" data-w="Mugs." data-s="A spider rebuilt its web by the drainpipe." data-x="1.800" data-n="-0.58" data-e="0.80" data-l="-0.58"/><circle class="h" cx="205.9" cy="158.7" r="9" data-w="Clarinets." data-s="He logged the readings in a spreadsheet." data-x="0.280" data-n="-1.54" data-e="-0.73" data-l="-1.55"/><circle class="h" cx="234.3" cy="193.3" r="9" data-w="Plates." data-s="He logged the readings in a spreadsheet." data-x="3.365" data-n="0.03" data-e="0.31" data-l="0.04"/><circle class="h" cx="219.3" cy="246.3" r="9" data-w="Bottles." data-s="The botanist pressed a fern between two pages." data-x="1.735" data-n="-1.32" data-e="-1.90" data-l="-1.34"/><circle class="h" cx="211.7" cy="102.8" r="9" data-w="Mugs." data-s="He mailed the form before the deadline." data-x="0.902" data-n="-1.93" data-e="-0.23" data-l="-1.94"/><circle class="h" cx="228.7" cy="130.0" r="9" data-w="Saucers." data-s="He mailed the form before the deadline." data-x="2.759" data-n="-1.82" data-e="-0.55" data-l="-1.83"/><circle class="h" cx="258.3" cy="164.7" r="9" data-w="Shovels." data-s="The umpire signaled the runner safe at second." data-x="5.977" data-n="-2.55" data-e="-1.85" data-l="-2.58"/><circle class="h" cx="207.9" cy="151.3" r="9" data-w="Buckets." data-s="The diver checked her air gauge before descending." data-x="0.495" data-n="-1.55" data-e="-0.62" data-l="-1.55"/><circle class="h" cx="205.7" cy="140.9" r="9" data-w="Plates." data-s="A drone buzzed over the soccer field." data-x="0.258" data-n="-1.84" data-e="-0.73" data-l="-1.84"/><circle class="h" cx="255.2" cy="205.7" r="9" data-w="Hats." data-s="He sorted the screws by length into trays." data-x="5.635" data-n="-0.72" data-e="-0.66" data-l="-0.74"/><circle class="h" cx="319.6" cy="112.7" r="9" data-w="Sofas." data-s="The dispatcher repeated the address to the crew." data-x="12.653" data-n="-3.13" data-e="-1.61" data-l="-3.16"/><circle class="h" cx="225.9" cy="217.1" r="9" data-w="Saucers." data-s="She wiped the whiteboard clean after class." data-x="2.447" data-n="-0.27" data-e="-0.37" data-l="-0.27"/><circle class="h" cx="249.5" cy="204.7" r="9" data-w="Sweaters." data-s="She wiped the whiteboard clean after class." data-x="5.024" data-n="-0.21" data-e="-0.10" data-l="-0.20"/><circle class="h" cx="209.2" cy="118.6" r="9" data-w="Cardigans." data-s="The trainer timed each sprint with a stopwatch." data-x="0.639" data-n="-2.26" data-e="-0.75" data-l="-2.20"/><circle class="h" cx="235.9" cy="212.2" r="9" data-w="Bottles." data-s="A leaf stuck to the wet pavement." data-x="3.544" data-n="-0.07" data-e="-0.09" data-l="-0.06"/><circle class="h" cx="230.1" cy="77.6" r="9" data-w="Cardigans." data-s="He rebooted the router and waited a minute." data-x="2.908" data-n="-2.23" data-e="-0.10" data-l="-2.20"/><circle class="h" cx="228.1" cy="94.9" r="9" data-w="Mugs." data-s="The pilot lowered the landing gear on approach." data-x="2.691" data-n="-2.34" data-e="-0.52" data-l="-2.34"/><circle class="h" cx="204.8" cy="180.0" r="9" data-w="Jars." data-s="A tugboat pushed the barge toward the lock." data-x="0.155" data-n="-1.45" data-e="-0.96" data-l="-1.45"/><circle class="h" cx="245.9" cy="206.2" r="9" data-w="Stools." data-s="A tugboat pushed the barge toward the lock." data-x="4.630" data-n="-1.54" data-e="-1.47" data-l="-1.54"/><circle class="h" cx="230.0" cy="163.7" r="9" data-w="Bottles." data-s="He signed the receipt and kept the copy." data-x="2.900" data-n="0.11" data-e="0.83" data-l="0.09"/><circle class="h" cx="262.1" cy="110.2" r="9" data-w="Sofas." data-s="He signed the receipt and kept the copy." data-x="6.391" data-n="-1.00" data-e="0.57" data-l="-1.02"/><circle class="h" cx="252.0" cy="189.4" r="9" data-w="Bottles." data-s="The geologist chipped a sample from the cliff." data-x="5.290" data-n="-0.48" data-e="-0.13" data-l="-0.47"/><circle class="h" cx="211.5" cy="181.5" r="9" data-w="Cups." data-s="She tightened the net before the tennis match." data-x="0.886" data-n="-0.66" data-e="-0.19" data-l="-0.65"/><circle class="h" cx="240.2" cy="188.9" r="9" data-w="Stools." data-s="She tightened the net before the tennis match." data-x="4.005" data-n="-1.05" data-e="-0.68" data-l="-1.02"/></svg></div><div class="panel"><div class="ptitle"><span><b>Set 1</b> (98 pairs)</span><span>blue above line: 32 of 37</span></div><svg viewBox="0 0 340 318" role="img" aria-label="Set 1: of 37 pairs where late planting made the word at least as likely, early planting gave the higher ownership score in 32."><rect class="q" x="203.4" y="8" width="128.6" height="202.7"/><line class="g" x1="38" x2="332" y1="274.0" y2="274.0"/><line class="g" x1="38" x2="332" y1="147.3" y2="147.3"/><line class="g" x1="38" x2="332" y1="84.0" y2="84.0"/><line class="g" x1="38" x2="332" y1="20.7" y2="20.7"/><line class="z" x1="38" x2="332" y1="210.7" y2="210.7"/><line class="z" x1="203.4" x2="203.4" y1="8" y2="274"/><text class="k" x="30" y="278.0" text-anchor="end">−1</text><text class="k" x="30" y="214.7" text-anchor="end">0</text><text class="k" x="30" y="151.3" text-anchor="end">1</text><text class="k" x="30" y="88.0" text-anchor="end">2</text><text class="k" x="30" y="24.7" text-anchor="end">3</text><text class="k" x="65.6" y="291" text-anchor="middle">−15</text><text class="k" x="111.5" y="291" text-anchor="middle">−10</text><text class="k" x="157.4" y="291" text-anchor="middle">−5</text><text class="k" x="203.4" y="291" text-anchor="middle">0</text><text class="k" x="249.3" y="291" text-anchor="middle">5</text><text class="k" x="295.2" y="291" text-anchor="middle">10</text><text class="a" x="185.0" y="312" text-anchor="middle">Log probability of the word: late minus early</text><text class="a" transform="translate(11 141.0) rotate(-90)" text-anchor="middle">Ownership score: early minus late</text><circle class="n" cx="169.6" cy="84.5" r="4.3"/><circle class="n" cx="129.5" cy="180.0" r="4.3"/><circle class="n" cx="139.3" cy="202.8" r="4.3"/><circle class="n" cx="179.5" cy="227.5" r="4.3"/><circle class="n" cx="188.9" cy="140.4" r="4.3"/><circle class="n" cx="124.1" cy="118.6" r="4.3"/><circle class="n" cx="185.9" cy="239.4" r="4.3"/><circle class="n" cx="169.7" cy="128.0" r="4.3"/><circle class="n" cx="170.2" cy="185.9" r="4.3"/><circle class="n" cx="165.9" cy="133.5" r="4.3"/><circle class="n" cx="156.8" cy="208.7" r="4.3"/><circle class="n" cx="137.8" cy="199.3" r="4.3"/><circle class="n" cx="183.9" cy="133.5" r="4.3"/><circle class="n" cx="167.9" cy="169.6" r="4.3"/><circle class="n" cx="150.0" cy="165.1" r="4.3"/><circle class="n" cx="161.9" cy="144.4" r="4.3"/><circle class="n" cx="156.3" cy="200.8" r="4.3"/><circle class="n" cx="189.9" cy="153.3" r="4.3"/><circle class="n" cx="132.2" cy="161.2" r="4.3"/><circle class="n" cx="183.8" cy="190.9" r="4.3"/><circle class="n" cx="183.1" cy="180.5" r="4.3"/><circle class="n" cx="181.1" cy="154.8" r="4.3"/><circle class="n" cx="108.0" cy="174.5" r="4.3"/><circle class="n" cx="166.0" cy="173.6" r="4.3"/><circle class="n" cx="181.0" cy="160.2" r="4.3"/><circle class="n" cx="196.4" cy="149.3" r="4.3"/><circle class="n" cx="151.9" cy="214.1" r="4.3"/><circle class="n" cx="108.7" cy="194.8" r="4.3"/><circle class="n" cx="168.1" cy="154.8" r="4.3"/><circle class="n" cx="192.2" cy="120.1" r="4.3"/><circle class="n" cx="178.6" cy="228.0" r="4.3"/><circle class="n" cx="176.8" cy="112.2" r="4.3"/><circle class="n" cx="183.8" cy="157.2" r="4.3"/><circle class="n" cx="176.6" cy="214.6" r="4.3"/><circle class="n" cx="183.1" cy="218.6" r="4.3"/><circle class="n" cx="154.4" cy="174.1" r="4.3"/><circle class="n" cx="141.8" cy="123.1" r="4.3"/><circle class="n" cx="185.3" cy="139.4" r="4.3"/><circle class="n" cx="149.1" cy="164.2" r="4.3"/><circle class="n" cx="161.8" cy="139.9" r="4.3"/><circle class="n" cx="122.3" cy="161.2" r="4.3"/><circle class="n" cx="167.4" cy="194.8" r="4.3"/><circle class="n" cx="195.5" cy="188.9" r="4.3"/><circle class="n" cx="191.8" cy="168.1" r="4.3"/><circle class="n" cx="123.6" cy="166.1" r="4.3"/><circle class="n" cx="181.2" cy="135.5" r="4.3"/><circle class="n" cx="140.8" cy="174.1" r="4.3"/><circle class="n" cx="198.1" cy="162.7" r="4.3"/><circle class="n" cx="191.3" cy="161.2" r="4.3"/><circle class="n" cx="151.9" cy="183.9" r="4.3"/><circle class="n" cx="145.7" cy="202.3" r="4.3"/><circle class="n" cx="195.1" cy="194.8" r="4.3"/><circle class="n" cx="113.4" cy="169.6" r="4.3"/><circle class="n" cx="140.1" cy="182.5" r="4.3"/><circle class="n" cx="196.3" cy="205.7" r="4.3"/><circle class="n" cx="196.8" cy="82.0" r="4.3"/><circle class="n" cx="157.8" cy="154.8" r="4.3"/><circle class="n" cx="197.7" cy="208.7" r="4.3"/><circle class="n" cx="185.8" cy="183.0" r="4.3"/><circle class="n" cx="159.3" cy="105.8" r="4.3"/><circle class="n" cx="199.9" cy="176.5" r="4.3"/><circle class="b" cx="216.9" cy="132.5" r="4.3"/><circle class="b" cx="223.4" cy="168.6" r="4.3"/><circle class="b" cx="205.1" cy="130.5" r="4.3"/><circle class="b" cx="209.2" cy="209.7" r="4.3"/><circle class="b" cx="221.9" cy="188.4" r="4.3"/><circle class="b" cx="247.6" cy="126.1" r="4.3"/><circle class="b" cx="205.7" cy="173.6" r="4.3"/><circle class="b" cx="251.5" cy="169.6" r="4.3"/><circle class="b" cx="213.7" cy="235.9" r="4.3"/><circle class="b" cx="216.5" cy="221.6" r="4.3"/><circle class="b" cx="204.6" cy="160.7" r="4.3"/><circle class="b" cx="269.8" cy="166.1" r="4.3"/><circle class="b" cx="268.3" cy="181.5" r="4.3"/><circle class="b" cx="253.9" cy="159.2" r="4.3"/><circle class="b" cx="233.8" cy="96.9" r="4.3"/><circle class="b" cx="211.4" cy="220.1" r="4.3"/><circle class="b" cx="211.8" cy="188.4" r="4.3"/><circle class="b" cx="209.7" cy="142.4" r="4.3"/><circle class="b" cx="215.2" cy="141.4" r="4.3"/><circle class="b" cx="220.0" cy="219.6" r="4.3"/><circle class="b" cx="204.9" cy="144.4" r="4.3"/><circle class="b" cx="211.6" cy="69.7" r="4.3"/><circle class="b" cx="235.0" cy="156.2" r="4.3"/><circle class="b" cx="247.5" cy="123.1" r="4.3"/><circle class="b" cx="253.8" cy="154.3" r="4.3"/><circle class="b" cx="258.7" cy="100.8" r="4.3"/><circle class="b" cx="250.1" cy="138.4" r="4.3"/><circle class="b" cx="241.6" cy="131.5" r="4.3"/><circle class="b" cx="219.4" cy="181.0" r="4.3"/><circle class="b" cx="247.6" cy="152.3" r="4.3"/><circle class="b" cx="244.8" cy="135.0" r="4.3"/><circle class="b" cx="226.6" cy="123.6" r="4.3"/><circle class="b" cx="208.8" cy="187.9" r="4.3"/><circle class="b" cx="265.8" cy="212.6" r="4.3"/><circle class="b" cx="266.5" cy="164.2" r="4.3"/><circle class="b" cx="235.3" cy="127.0" r="4.3"/><circle class="b" cx="254.8" cy="130.0" r="4.3"/><circle class="h" cx="169.6" cy="84.5" r="9" data-w="Microscopes." data-s="The usher tore the stubs and pointed left." data-x="-3.672" data-n="-1.91" data-e="0.09" data-l="-1.91"/><circle class="h" cx="129.5" cy="180.0" r="9" data-w="Notebooks." data-s="The usher tore the stubs and pointed left." data-x="-8.046" data-n="-0.04" data-e="0.45" data-l="-0.04"/><circle class="h" cx="139.3" cy="202.8" r="9" data-w="Mattresses." data-s="He patched the tire tube with a rubber square." data-x="-6.969" data-n="-0.51" data-e="-0.38" data-l="-0.51"/><circle class="h" cx="179.5" cy="227.5" r="9" data-w="Skateboards." data-s="He patched the tire tube with a rubber square." data-x="-2.595" data-n="0.28" data-e="0.01" data-l="0.27"/><circle class="h" cx="188.9" cy="140.4" r="9" data-w="Aprons." data-s="The auctioneer raised his gavel and paused." data-x="-1.576" data-n="-1.09" data-e="0.02" data-l="-1.09"/><circle class="h" cx="124.1" cy="118.6" r="9" data-w="Blenders." data-s="The auctioneer raised his gavel and paused." data-x="-8.625" data-n="-1.96" data-e="-0.51" data-l="-1.96"/><circle class="h" cx="185.9" cy="239.4" r="9" data-w="Typewriters." data-s="She counted the votes a second time." data-x="-1.898" data-n="0.17" data-e="-0.29" data-l="0.16"/><circle class="h" cx="169.7" cy="128.0" r="9" data-w="Spatulas." data-s="A glacier calved into the bay with a roar." data-x="-3.662" data-n="-2.53" data-e="-1.23" data-l="-2.54"/><circle class="h" cx="170.2" cy="185.9" r="9" data-w="Surfboards." data-s="A glacier calved into the bay with a roar." data-x="-3.608" data-n="-2.20" data-e="-1.80" data-l="-2.19"/><circle class="h" cx="165.9" cy="133.5" r="9" data-w="Cupboards." data-s="The conductor punched each ticket at the door." data-x="-4.081" data-n="-1.45" data-e="-0.23" data-l="-1.45"/><circle class="h" cx="156.8" cy="208.7" r="9" data-w="Lawnmowers." data-s="She swept the leaves off the tennis court." data-x="-5.070" data-n="-0.54" data-e="-0.49" data-l="-0.52"/><circle class="h" cx="137.8" cy="199.3" r="9" data-w="Mattresses." data-s="She swept the leaves off the tennis court." data-x="-7.136" data-n="-0.61" data-e="-0.41" data-l="-0.59"/><circle class="h" cx="183.9" cy="133.5" r="9" data-w="Blenders." data-s="The notary stamped the deed and dated it." data-x="-2.124" data-n="-2.02" data-e="-0.79" data-l="-2.01"/><circle class="h" cx="167.9" cy="169.6" r="9" data-w="Strollers." data-s="The notary stamped the deed and dated it." data-x="-3.858" data-n="-1.75" data-e="-1.08" data-l="-1.73"/><circle class="h" cx="150.0" cy="165.1" r="9" data-w="Crayons." data-s="A goat chewed through the rope overnight." data-x="-5.807" data-n="-1.06" data-e="-0.34" data-l="-1.06"/><circle class="h" cx="161.9" cy="144.4" r="9" data-w="Toasters." data-s="A goat chewed through the rope overnight." data-x="-4.511" data-n="-1.67" data-e="-0.63" data-l="-1.68"/><circle class="h" cx="156.3" cy="200.8" r="9" data-w="Surfboards." data-s="He greased the hinges on the barn door." data-x="-5.126" data-n="-1.20" data-e="-1.02" data-l="-1.18"/><circle class="h" cx="189.9" cy="153.3" r="9" data-w="Spatulas." data-s="The swimmer touched the wall and turned." data-x="-1.466" data-n="-1.80" data-e="-0.88" data-l="-1.79"/><circle class="h" cx="132.2" cy="161.2" r="9" data-w="Crayons." data-s="She topped off the radiator with coolant." data-x="-7.752" data-n="-1.18" data-e="-0.41" data-l="-1.19"/><circle class="h" cx="183.8" cy="190.9" r="9" data-w="Keychains." data-s="The mason tapped each brick with a trowel." data-x="-2.127" data-n="-1.86" data-e="-1.54" data-l="-1.85"/><circle class="h" cx="183.1" cy="180.5" r="9" data-w="Toasters." data-s="The mason tapped each brick with a trowel." data-x="-2.206" data-n="-2.05" data-e="-1.58" data-l="-2.05"/><circle class="h" cx="181.1" cy="154.8" r="9" data-w="Keychains." data-s="A badger dug under the chicken wire." data-x="-2.421" data-n="-1.74" data-e="-0.85" data-l="-1.73"/><circle class="h" cx="108.0" cy="174.5" r="9" data-w="Lawnmowers." data-s="The stagehand taped an X on the floor." data-x="-10.381" data-n="-0.16" data-e="0.41" data-l="-0.16"/><circle class="h" cx="166.0" cy="173.6" r="9" data-w="Nightstands." data-s="She waxed the skis the night before." data-x="-4.066" data-n="-1.05" data-e="-0.46" data-l="-1.05"/><circle class="h" cx="181.0" cy="160.2" r="9" data-w="Toasters." data-s="She waxed the skis the night before." data-x="-2.435" data-n="-1.28" data-e="-0.48" data-l="-1.28"/><circle class="h" cx="196.4" cy="149.3" r="9" data-w="Crayons." data-s="The miller poured grain into the hopper." data-x="-0.756" data-n="-1.72" data-e="-0.75" data-l="-1.72"/><circle class="h" cx="151.9" cy="214.1" r="9" data-w="Spatulas." data-s="The miller poured grain into the hopper." data-x="-5.602" data-n="-1.65" data-e="-1.71" data-l="-1.66"/><circle class="h" cx="108.7" cy="194.8" r="9" data-w="Lawnmowers." data-s="A raccoon tipped over the trash can." data-x="-10.301" data-n="-1.46" data-e="-1.20" data-l="-1.45"/><circle class="h" cx="168.1" cy="154.8" r="9" data-w="Strollers." data-s="A raccoon tipped over the trash can." data-x="-3.835" data-n="-1.80" data-e="-0.90" data-l="-1.78"/><circle class="h" cx="192.2" cy="120.1" r="9" data-w="Calculators." data-s="He drained the pool for the winter." data-x="-1.218" data-n="-2.34" data-e="-0.91" data-l="-2.34"/><circle class="h" cx="178.6" cy="228.0" r="9" data-w="Tents." data-s="He drained the pool for the winter." data-x="-2.699" data-n="-0.92" data-e="-1.20" data-l="-0.92"/><circle class="h" cx="176.8" cy="112.2" r="9" data-w="Chandeliers." data-s="The jeweler examined the ring under a loupe." data-x="-2.891" data-n="-2.02" data-e="-0.47" data-l="-2.02"/><circle class="h" cx="183.8" cy="157.2" r="9" data-w="Mattresses." data-s="She steered the cart down the cereal aisle." data-x="-2.129" data-n="-0.77" data-e="0.07" data-l="-0.77"/><circle class="h" cx="176.6" cy="214.6" r="9" data-w="Tents." data-s="The beekeeper lifted a frame from the hive." data-x="-2.912" data-n="-1.52" data-e="-1.59" data-l="-1.53"/><circle class="h" cx="183.1" cy="218.6" r="9" data-w="Spatulas." data-s="A snowplow cleared the pass before sunrise." data-x="-2.205" data-n="-1.37" data-e="-1.48" data-l="-1.35"/><circle class="h" cx="154.4" cy="174.1" r="9" data-w="Blenders." data-s="He read the meter and wrote down the number." data-x="-5.326" data-n="-0.70" data-e="-0.13" data-l="-0.71"/><circle class="h" cx="141.8" cy="123.1" r="9" data-w="Mattresses." data-s="The cobbler glued a new heel onto the boot." data-x="-6.699" data-n="-1.39" data-e="0.02" data-l="-1.37"/><circle class="h" cx="185.3" cy="139.4" r="9" data-w="Blenders." data-s="She anchored the boat near the sandbar." data-x="-1.967" data-n="-1.87" data-e="-0.77" data-l="-1.89"/><circle class="h" cx="149.1" cy="164.2" r="9" data-w="Strollers." data-s="She anchored the boat near the sandbar." data-x="-5.904" data-n="-1.22" data-e="-0.48" data-l="-1.21"/><circle class="h" cx="161.8" cy="139.9" r="9" data-w="Spatulas." data-s="The interpreter leaned toward the microphone." data-x="-4.524" data-n="-1.96" data-e="-0.83" data-l="-1.95"/><circle class="h" cx="122.3" cy="161.2" r="9" data-w="Lawnmowers." data-s="He clipped the leash onto the collar." data-x="-8.821" data-n="-2.12" data-e="-1.34" data-l="-2.12"/><circle class="h" cx="167.4" cy="194.8" r="9" data-w="Cupboards." data-s="The plasterer smoothed the ceiling with a wide blade." data-x="-3.915" data-n="-0.33" data-e="-0.09" data-l="-0.34"/><circle class="h" cx="195.5" cy="188.9" r="9" data-w="Skateboards." data-s="The plasterer smoothed the ceiling with a wide blade." data-x="-0.859" data-n="-0.84" data-e="-0.48" data-l="-0.82"/><circle class="h" cx="191.8" cy="168.1" r="9" data-w="Strollers." data-s="She paid the fare with exact change." data-x="-1.258" data-n="-0.80" data-e="-0.13" data-l="-0.80"/><circle class="h" cx="123.6" cy="166.1" r="9" data-w="Binoculars." data-s="The shepherd whistled and the dog ran wide." data-x="-8.687" data-n="-1.69" data-e="-1.00" data-l="-1.70"/><circle class="h" cx="181.2" cy="135.5" r="9" data-w="Toasters." data-s="The shepherd whistled and the dog ran wide." data-x="-2.414" data-n="-1.98" data-e="-0.82" data-l="-2.01"/><circle class="h" cx="140.8" cy="174.1" r="9" data-w="Lawnmowers." data-s="A freight train crossed the trestle at dawn." data-x="-6.814" data-n="-1.33" data-e="-0.76" data-l="-1.34"/><circle class="h" cx="198.1" cy="162.7" r="9" data-w="Keychains." data-s="He tested the brakes on the steep hill." data-x="-0.576" data-n="-1.79" data-e="-1.03" data-l="-1.79"/><circle class="h" cx="191.3" cy="161.2" r="9" data-w="Crayons." data-s="The florist trimmed the stems at an angle." data-x="-1.312" data-n="-1.13" data-e="-0.35" data-l="-1.13"/><circle class="h" cx="151.9" cy="183.9" r="9" data-w="Surfboards." data-s="She scraped ice from the porch steps." data-x="-5.606" data-n="-1.44" data-e="-0.98" data-l="-1.41"/><circle class="h" cx="145.7" cy="202.3" r="9" data-w="Toasters." data-s="She scraped ice from the porch steps." data-x="-6.274" data-n="-1.24" data-e="-1.11" data-l="-1.24"/><circle class="h" cx="195.1" cy="194.8" r="9" data-w="Blenders." data-s="The cartographer inked the coastline in blue." data-x="-0.903" data-n="-0.77" data-e="-0.53" data-l="-0.78"/><circle class="h" cx="113.4" cy="169.6" r="9" data-w="Lawnmowers." data-s="The cartographer inked the coastline in blue." data-x="-9.791" data-n="-1.15" data-e="-0.51" data-l="-1.16"/><circle class="h" cx="140.1" cy="182.5" r="9" data-w="Crayons." data-s="A salmon leapt up the fish ladder." data-x="-6.888" data-n="-1.32" data-e="-0.87" data-l="-1.32"/><circle class="h" cx="196.3" cy="205.7" r="9" data-w="Spatulas." data-s="A salmon leapt up the fish ladder." data-x="-0.771" data-n="-1.10" data-e="-1.02" data-l="-1.09"/><circle class="h" cx="196.8" cy="82.0" r="9" data-w="Binoculars." data-s="She threaded the needle on the third try." data-x="-0.713" data-n="-2.72" data-e="-0.70" data-l="-2.73"/><circle class="h" cx="157.8" cy="154.8" r="9" data-w="Binoculars." data-s="A tortoise crossed the gravel path slowly." data-x="-4.964" data-n="-2.12" data-e="-1.23" data-l="-2.12"/><circle class="h" cx="197.7" cy="208.7" r="9" data-w="Spatulas." data-s="He stacked the firewood against the shed." data-x="-0.620" data-n="-1.65" data-e="-1.62" data-l="-1.65"/><circle class="h" cx="185.8" cy="183.0" r="9" data-w="Tents." data-s="He stacked the firewood against the shed." data-x="-1.918" data-n="-0.89" data-e="-0.45" data-l="-0.89"/><circle class="h" cx="159.3" cy="105.8" r="9" data-w="Lawnmowers." data-s="The announcer read the scores at halftime." data-x="-4.795" data-n="-2.62" data-e="-0.97" data-l="-2.62"/><circle class="h" cx="199.9" cy="176.5" r="9" data-w="Notebooks." data-s="She clipped a coupon from the newspaper." data-x="-0.376" data-n="0.01" data-e="0.54" data-l="0.00"/><circle class="h" cx="216.9" cy="132.5" r="9" data-w="Chandeliers." data-s="An otter cracked a shell on its chest." data-x="1.475" data-n="-1.18" data-e="0.04" data-l="-1.20"/><circle class="h" cx="223.4" cy="168.6" r="9" data-w="Typewriters." data-s="An otter cracked a shell on its chest." data-x="2.177" data-n="-0.35" data-e="0.32" data-l="-0.34"/><circle class="h" cx="205.1" cy="130.5" r="9" data-w="Binoculars." data-s="She counted the votes a second time." data-x="0.189" data-n="-1.14" data-e="0.12" data-l="-1.15"/><circle class="h" cx="209.2" cy="209.7" r="9" data-w="Surfboards." data-s="The roofer hauled bundles up to the ridge." data-x="0.631" data-n="-0.84" data-e="-0.81" data-l="-0.83"/><circle class="h" cx="221.9" cy="188.4" r="9" data-w="Typewriters." data-s="The roofer hauled bundles up to the ridge." data-x="2.014" data-n="-1.33" data-e="-0.96" data-l="-1.31"/><circle class="h" cx="247.6" cy="126.1" r="9" data-w="Bookends." data-s="He calibrated the scale before the weigh-in." data-x="4.810" data-n="-0.49" data-e="0.84" data-l="-0.49"/><circle class="h" cx="205.7" cy="173.6" r="9" data-w="Microscopes." data-s="He calibrated the scale before the weigh-in." data-x="0.249" data-n="-0.72" data-e="-0.12" data-l="-0.71"/><circle class="h" cx="251.5" cy="169.6" r="9" data-w="Microscopes." data-s="The conductor punched each ticket at the door." data-x="5.242" data-n="-3.47" data-e="-2.84" data-l="-3.49"/><circle class="h" cx="213.7" cy="235.9" r="9" data-w="Spatulas." data-s="He greased the hinges on the barn door." data-x="1.122" data-n="-0.21" data-e="-0.59" data-l="-0.19"/><circle class="h" cx="216.5" cy="221.6" r="9" data-w="Trampolines." data-s="The swimmer touched the wall and turned." data-x="1.427" data-n="-1.92" data-e="-2.07" data-l="-1.90"/><circle class="h" cx="204.6" cy="160.7" r="9" data-w="Keychains." data-s="She topped off the radiator with coolant." data-x="0.128" data-n="-2.05" data-e="-1.26" data-l="-2.05"/><circle class="h" cx="269.8" cy="166.1" r="9" data-w="Aprons." data-s="A badger dug under the chicken wire." data-x="7.230" data-n="-0.76" data-e="-0.05" data-l="-0.75"/><circle class="h" cx="268.3" cy="181.5" r="9" data-w="Spatulas." data-s="He fed coins into the parking meter." data-x="7.064" data-n="-2.74" data-e="-2.27" data-l="-2.73"/><circle class="h" cx="253.9" cy="159.2" r="9" data-w="Wardrobes." data-s="He fed coins into the parking meter." data-x="5.497" data-n="-1.20" data-e="-0.36" data-l="-1.17"/><circle class="h" cx="233.8" cy="96.9" r="9" data-w="Calculators." data-s="The stagehand taped an X on the floor." data-x="3.306" data-n="-0.87" data-e="0.94" data-l="-0.86"/><circle class="h" cx="211.4" cy="220.1" r="9" data-w="Microscopes." data-s="The jeweler examined the ring under a loupe." data-x="0.874" data-n="-1.66" data-e="-1.78" data-l="-1.63"/><circle class="h" cx="211.8" cy="188.4" r="9" data-w="Wardrobes." data-s="She steered the cart down the cereal aisle." data-x="0.922" data-n="-1.42" data-e="-1.05" data-l="-1.40"/><circle class="h" cx="209.7" cy="142.4" r="9" data-w="Nightstands." data-s="The beekeeper lifted a frame from the hive." data-x="0.692" data-n="-2.08" data-e="-1.00" data-l="-2.08"/><circle class="h" cx="215.2" cy="141.4" r="9" data-w="Microscopes." data-s="A snowplow cleared the pass before sunrise." data-x="1.291" data-n="-3.08" data-e="-1.98" data-l="-3.08"/><circle class="h" cx="220.0" cy="219.6" r="9" data-w="Typewriters." data-s="He read the meter and wrote down the number." data-x="1.814" data-n="0.34" data-e="0.20" data-l="0.34"/><circle class="h" cx="204.9" cy="144.4" r="9" data-w="Chandeliers." data-s="The cobbler glued a new heel onto the boot." data-x="0.162" data-n="-2.69" data-e="-1.66" data-l="-2.70"/><circle class="h" cx="211.6" cy="69.7" r="9" data-w="Skateboards." data-s="The interpreter leaned toward the microphone." data-x="0.896" data-n="-2.52" data-e="-0.31" data-l="-2.54"/><circle class="h" cx="235.0" cy="156.2" r="9" data-w="Aprons." data-s="A woodpecker drilled into the dead pine." data-x="3.447" data-n="-1.59" data-e="-0.74" data-l="-1.60"/><circle class="h" cx="247.5" cy="123.1" r="9" data-w="Calculators." data-s="A woodpecker drilled into the dead pine." data-x="4.799" data-n="-2.37" data-e="-0.98" data-l="-2.37"/><circle class="h" cx="253.8" cy="154.3" r="9" data-w="Aprons." data-s="He clipped the leash onto the collar." data-x="5.491" data-n="-2.24" data-e="-1.33" data-l="-2.22"/><circle class="h" cx="258.7" cy="100.8" r="9" data-w="Microscopes." data-s="She paid the fare with exact change." data-x="6.020" data-n="-3.41" data-e="-1.66" data-l="-3.40"/><circle class="h" cx="250.1" cy="138.4" r="9" data-w="Calculators." data-s="A freight train crossed the trestle at dawn." data-x="5.089" data-n="-2.75" data-e="-1.60" data-l="-2.74"/><circle class="h" cx="241.6" cy="131.5" r="9" data-w="Bookends." data-s="He tested the brakes on the steep hill." data-x="4.163" data-n="-1.48" data-e="-0.23" data-l="-1.48"/><circle class="h" cx="219.4" cy="181.0" r="9" data-w="Notebooks." data-s="The florist trimmed the stems at an angle." data-x="1.748" data-n="-1.02" data-e="-0.55" data-l="-1.02"/><circle class="h" cx="247.6" cy="152.3" r="9" data-w="Nightstands." data-s="He coiled the hose and hung it up." data-x="4.810" data-n="-1.11" data-e="-0.20" data-l="-1.12"/><circle class="h" cx="244.8" cy="135.0" r="9" data-w="Trampolines." data-s="He coiled the hose and hung it up." data-x="4.514" data-n="-2.23" data-e="-1.02" data-l="-2.22"/><circle class="h" cx="226.6" cy="123.6" r="9" data-w="Keychains." data-s="The banker counted the bills twice." data-x="2.523" data-n="-2.23" data-e="-0.84" data-l="-2.22"/><circle class="h" cx="208.8" cy="187.9" r="9" data-w="Typewriters." data-s="The banker counted the bills twice." data-x="0.587" data-n="-0.92" data-e="-0.55" data-l="-0.91"/><circle class="h" cx="265.8" cy="212.6" r="9" data-w="Keychains." data-s="She threaded the needle on the third try." data-x="6.797" data-n="-1.23" data-e="-1.27" data-l="-1.24"/><circle class="h" cx="266.5" cy="164.2" r="9" data-w="Bookends." data-s="A tortoise crossed the gravel path slowly." data-x="6.868" data-n="-0.54" data-e="0.20" data-l="-0.53"/><circle class="h" cx="235.3" cy="127.0" r="9" data-w="Nightstands." data-s="The announcer read the scores at halftime." data-x="3.470" data-n="-1.98" data-e="-0.66" data-l="-1.98"/><circle class="h" cx="254.8" cy="130.0" r="9" data-w="Mattresses." data-s="She clipped a coupon from the newspaper." data-x="5.600" data-n="-2.14" data-e="-0.88" data-l="-2.16"/></svg></div><div class="panel"><div class="ptitle"><span><b>Set 2</b> (96 pairs)</span><span>blue above line: 27 of 27</span></div><svg viewBox="0 0 340 318" role="img" aria-label="Set 2: of 27 pairs where late planting made the word at least as likely, early planting gave the higher ownership score in 27."><rect class="q" x="203.4" y="8" width="128.6" height="202.7"/><line class="g" x1="38" x2="332" y1="274.0" y2="274.0"/><line class="g" x1="38" x2="332" y1="147.3" y2="147.3"/><line class="g" x1="38" x2="332" y1="84.0" y2="84.0"/><line class="g" x1="38" x2="332" y1="20.7" y2="20.7"/><line class="z" x1="38" x2="332" y1="210.7" y2="210.7"/><line class="z" x1="203.4" x2="203.4" y1="8" y2="274"/><text class="k" x="30" y="278.0" text-anchor="end">−1</text><text class="k" x="30" y="214.7" text-anchor="end">0</text><text class="k" x="30" y="151.3" text-anchor="end">1</text><text class="k" x="30" y="88.0" text-anchor="end">2</text><text class="k" x="30" y="24.7" text-anchor="end">3</text><text class="k" x="65.6" y="291" text-anchor="middle">−15</text><text class="k" x="111.5" y="291" text-anchor="middle">−10</text><text class="k" x="157.4" y="291" text-anchor="middle">−5</text><text class="k" x="203.4" y="291" text-anchor="middle">0</text><text class="k" x="249.3" y="291" text-anchor="middle">5</text><text class="k" x="295.2" y="291" text-anchor="middle">10</text><text class="a" x="185.0" y="312" text-anchor="middle">Log probability of the word: late minus early</text><text class="a" transform="translate(11 141.0) rotate(-90)" text-anchor="middle">Ownership score: early minus late</text><circle class="n" cx="190.2" cy="156.2" r="4.3"/><circle class="n" cx="197.1" cy="86.0" r="4.3"/><circle class="n" cx="156.1" cy="147.8" r="4.3"/><circle class="n" cx="198.2" cy="150.8" r="4.3"/><circle class="n" cx="112.5" cy="97.9" r="4.3"/><circle class="n" cx="153.0" cy="195.8" r="4.3"/><circle class="n" cx="149.8" cy="131.0" r="4.3"/><circle class="n" cx="180.2" cy="95.4" r="4.3"/><circle class="n" cx="202.2" cy="204.2" r="4.3"/><circle class="n" cx="116.3" cy="68.2" r="4.3"/><circle class="n" cx="183.7" cy="146.8" r="4.3"/><circle class="n" cx="193.6" cy="180.5" r="4.3"/><circle class="n" cx="192.6" cy="134.5" r="4.3"/><circle class="n" cx="164.1" cy="96.4" r="4.3"/><circle class="n" cx="175.0" cy="205.7" r="4.3"/><circle class="n" cx="200.9" cy="181.0" r="4.3"/><circle class="n" cx="141.1" cy="173.1" r="4.3"/><circle class="n" cx="199.8" cy="169.6" r="4.3"/><circle class="n" cx="194.6" cy="147.8" r="4.3"/><circle class="n" cx="132.5" cy="152.8" r="4.3"/><circle class="n" cx="164.5" cy="125.1" r="4.3"/><circle class="n" cx="128.7" cy="129.5" r="4.3"/><circle class="n" cx="47.8" cy="30.6" r="4.3"/><circle class="n" cx="143.1" cy="81.0" r="4.3"/><circle class="n" cx="160.0" cy="23.1" r="4.3"/><circle class="n" cx="159.8" cy="214.6" r="4.3"/><circle class="n" cx="154.1" cy="193.3" r="4.3"/><circle class="n" cx="197.9" cy="131.0" r="4.3"/><circle class="n" cx="150.3" cy="161.2" r="4.3"/><circle class="n" cx="159.7" cy="144.9" r="4.3"/><circle class="n" cx="147.5" cy="190.9" r="4.3"/><circle class="n" cx="200.2" cy="174.1" r="4.3"/><circle class="n" cx="178.1" cy="191.9" r="4.3"/><circle class="n" cx="159.1" cy="108.2" r="4.3"/><circle class="n" cx="155.9" cy="79.1" r="4.3"/><circle class="n" cx="203.1" cy="204.7" r="4.3"/><circle class="n" cx="153.6" cy="233.9" r="4.3"/><circle class="n" cx="160.6" cy="199.3" r="4.3"/><circle class="n" cx="174.1" cy="223.5" r="4.3"/><circle class="n" cx="202.9" cy="122.6" r="4.3"/><circle class="n" cx="178.2" cy="228.0" r="4.3"/><circle class="n" cx="103.0" cy="99.3" r="4.3"/><circle class="n" cx="182.0" cy="159.7" r="4.3"/><circle class="n" cx="190.8" cy="88.9" r="4.3"/><circle class="n" cx="187.1" cy="160.7" r="4.3"/><circle class="n" cx="182.3" cy="122.1" r="4.3"/><circle class="n" cx="173.1" cy="206.7" r="4.3"/><circle class="n" cx="179.4" cy="198.8" r="4.3"/><circle class="n" cx="160.3" cy="175.0" r="4.3"/><circle class="n" cx="191.0" cy="207.2" r="4.3"/><circle class="n" cx="190.4" cy="240.4" r="4.3"/><circle class="n" cx="157.6" cy="211.2" r="4.3"/><circle class="n" cx="171.0" cy="133.0" r="4.3"/><circle class="n" cx="193.4" cy="214.1" r="4.3"/><circle class="n" cx="179.1" cy="185.4" r="4.3"/><circle class="n" cx="173.7" cy="113.7" r="4.3"/><circle class="n" cx="164.6" cy="166.6" r="4.3"/><circle class="n" cx="156.2" cy="227.0" r="4.3"/><circle class="n" cx="200.4" cy="153.8" r="4.3"/><circle class="n" cx="179.0" cy="193.8" r="4.3"/><circle class="n" cx="147.3" cy="240.8" r="4.3"/><circle class="n" cx="185.6" cy="225.5" r="4.3"/><circle class="n" cx="175.1" cy="194.8" r="4.3"/><circle class="n" cx="183.0" cy="109.7" r="4.3"/><circle class="n" cx="173.4" cy="21.7" r="4.3"/><circle class="n" cx="136.3" cy="25.6" r="4.3"/><circle class="n" cx="154.1" cy="212.2" r="4.3"/><circle class="n" cx="201.7" cy="180.5" r="4.3"/><circle class="n" cx="173.3" cy="186.4" r="4.3"/><circle class="b" cx="238.0" cy="105.3" r="4.3"/><circle class="b" cx="214.4" cy="177.5" r="4.3"/><circle class="b" cx="221.0" cy="177.5" r="4.3"/><circle class="b" cx="251.4" cy="203.2" r="4.3"/><circle class="b" cx="217.1" cy="179.5" r="4.3"/><circle class="b" cx="241.2" cy="149.3" r="4.3"/><circle class="b" cx="250.0" cy="152.8" r="4.3"/><circle class="b" cx="205.9" cy="201.8" r="4.3"/><circle class="b" cx="218.8" cy="132.0" r="4.3"/><circle class="b" cx="221.0" cy="168.6" r="4.3"/><circle class="b" cx="229.2" cy="174.1" r="4.3"/><circle class="b" cx="207.5" cy="90.4" r="4.3"/><circle class="b" cx="212.7" cy="146.8" r="4.3"/><circle class="b" cx="204.7" cy="128.0" r="4.3"/><circle class="b" cx="238.9" cy="160.7" r="4.3"/><circle class="b" cx="219.1" cy="89.9" r="4.3"/><circle class="b" cx="216.7" cy="154.3" r="4.3"/><circle class="b" cx="221.6" cy="96.4" r="4.3"/><circle class="b" cx="246.6" cy="192.4" r="4.3"/><circle class="b" cx="212.8" cy="125.1" r="4.3"/><circle class="b" cx="262.1" cy="155.3" r="4.3"/><circle class="b" cx="208.6" cy="198.3" r="4.3"/><circle class="b" cx="209.1" cy="159.2" r="4.3"/><circle class="b" cx="216.0" cy="120.1" r="4.3"/><circle class="b" cx="230.3" cy="120.6" r="4.3"/><circle class="b" cx="209.5" cy="112.2" r="4.3"/><circle class="b" cx="232.3" cy="135.0" r="4.3"/><circle class="h" cx="190.2" cy="156.2" r="9" data-w="Dustpans." data-s="The ranger counted the deer at the salt lick." data-x="-1.433" data-n="-1.20" data-e="-0.34" data-l="-1.20"/><circle class="h" cx="197.1" cy="86.0" r="9" data-w="Flashlights." data-s="A camel knelt so the rider could climb down." data-x="-0.686" data-n="-2.27" data-e="-0.31" data-l="-2.28"/><circle class="h" cx="156.1" cy="147.8" r="9" data-w="Windowsills." data-s="A camel knelt so the rider could climb down." data-x="-5.149" data-n="-2.14" data-e="-1.16" data-l="-2.16"/><circle class="h" cx="198.2" cy="150.8" r="9" data-w="Dustpans." data-s="He rinsed the sand out of the wetsuit." data-x="-0.562" data-n="-1.22" data-e="-0.27" data-l="-1.21"/><circle class="h" cx="112.5" cy="97.9" r="9" data-w="Headphones." data-s="He rinsed the sand out of the wetsuit." data-x="-9.886" data-n="-1.82" data-e="-0.04" data-l="-1.82"/><circle class="h" cx="153.0" cy="195.8" r="9" data-w="Handrails." data-s="She adjusted the sprinkler until it reached the hedge." data-x="-5.479" data-n="-1.49" data-e="-1.26" data-l="-1.49"/><circle class="h" cx="149.8" cy="131.0" r="9" data-w="Flashlights." data-s="The crew picked the last row of grapes by noon." data-x="-5.834" data-n="-0.80" data-e="0.44" data-l="-0.82"/><circle class="h" cx="180.2" cy="95.4" r="9" data-w="Lampposts." data-s="A seal slid off the rock into the surf." data-x="-2.527" data-n="-2.22" data-e="-0.43" data-l="-2.25"/><circle class="h" cx="202.2" cy="204.2" r="9" data-w="Bathrobes." data-s="He marked the fabric with a sliver of chalk." data-x="-0.123" data-n="0.56" data-e="0.66" data-l="0.56"/><circle class="h" cx="116.3" cy="68.2" r="9" data-w="Bathrobes." data-s="The dealer shuffled the deck and cut it once." data-x="-9.476" data-n="-1.92" data-e="0.32" data-l="-1.93"/><circle class="h" cx="183.7" cy="146.8" r="9" data-w="Wristwatches." data-s="The dealer shuffled the deck and cut it once." data-x="-2.147" data-n="-1.50" data-e="-0.52" data-l="-1.53"/><circle class="h" cx="193.6" cy="180.5" r="9" data-w="Doorknobs." data-s="She left the dough to rise near the oven." data-x="-1.066" data-n="-1.98" data-e="-1.52" data-l="-2.00"/><circle class="h" cx="192.6" cy="134.5" r="9" data-w="Fireplaces." data-s="The dockworker chained the container to the truck." data-x="-1.176" data-n="-2.58" data-e="-1.40" data-l="-2.60"/><circle class="h" cx="164.1" cy="96.4" r="9" data-w="Headphones." data-s="A magpie carried a twig across the yard." data-x="-4.271" data-n="-2.62" data-e="-0.82" data-l="-2.62"/><circle class="h" cx="175.0" cy="205.7" r="9" data-w="Windowsills." data-s="A magpie carried a twig across the yard." data-x="-3.087" data-n="0.62" data-e="0.69" data-l="0.61"/><circle class="h" cx="200.9" cy="181.0" r="9" data-w="Lunchboxes." data-s="He knotted the tie twice before the interview." data-x="-0.268" data-n="-2.10" data-e="-1.64" data-l="-2.11"/><circle class="h" cx="141.1" cy="173.1" r="9" data-w="Toolboxes." data-s="He knotted the tie twice before the interview." data-x="-6.774" data-n="-1.89" data-e="-1.30" data-l="-1.90"/><circle class="h" cx="199.8" cy="169.6" r="9" data-w="Lampposts." data-s="The glassblower turned the pipe over the flame." data-x="-0.391" data-n="-0.92" data-e="-0.29" data-l="-0.94"/><circle class="h" cx="194.6" cy="147.8" r="9" data-w="Flashlights." data-s="She returned the trolley to the bay outside." data-x="-0.953" data-n="-1.16" data-e="-0.18" data-l="-1.17"/><circle class="h" cx="132.5" cy="152.8" r="9" data-w="Dishwashers." data-s="The ticket inspector moved down the carriage." data-x="-7.710" data-n="-2.34" data-e="-1.42" data-l="-2.34"/><circle class="h" cx="164.5" cy="125.1" r="9" data-w="Paintbrushes." data-s="The ticket inspector moved down the carriage." data-x="-4.228" data-n="-2.42" data-e="-1.02" data-l="-2.37"/><circle class="h" cx="128.7" cy="129.5" r="9" data-w="Screwdrivers." data-s="A bat flew out from under the bridge at dusk." data-x="-8.129" data-n="-2.16" data-e="-0.88" data-l="-2.16"/><circle class="h" cx="47.8" cy="30.6" r="9" data-w="Headphones." data-s="He salted the path before the frost came." data-x="-16.933" data-n="-2.66" data-e="0.20" data-l="-2.65"/><circle class="h" cx="143.1" cy="81.0" r="9" data-w="Wristwatches." data-s="He salted the path before the frost came." data-x="-6.557" data-n="-2.35" data-e="-0.30" data-l="-2.34"/><circle class="h" cx="160.0" cy="23.1" r="9" data-w="Headphones." data-s="The potter trimmed the base of the bowl." data-x="-4.724" data-n="-2.37" data-e="0.56" data-l="-2.40"/><circle class="h" cx="159.8" cy="214.6" r="9" data-w="Paintbrushes." data-s="The potter trimmed the base of the bowl." data-x="-4.743" data-n="-0.62" data-e="-0.69" data-l="-0.62"/><circle class="h" cx="154.1" cy="193.3" r="9" data-w="Lunchboxes." data-s="The driver signaled and pulled into the layby." data-x="-5.368" data-n="-1.23" data-e="-0.95" data-l="-1.23"/><circle class="h" cx="197.9" cy="131.0" r="9" data-w="Treehouses." data-s="The driver signaled and pulled into the layby." data-x="-0.592" data-n="-1.77" data-e="-0.52" data-l="-1.78"/><circle class="h" cx="150.3" cy="161.2" r="9" data-w="Handrails." data-s="A ferret slipped through the gap in the boards." data-x="-5.773" data-n="-1.02" data-e="-0.24" data-l="-1.02"/><circle class="h" cx="159.7" cy="144.9" r="9" data-w="Wristwatches." data-s="A ferret slipped through the gap in the boards." data-x="-4.755" data-n="-2.21" data-e="-1.17" data-l="-2.21"/><circle class="h" cx="147.5" cy="190.9" r="9" data-w="Paintbrushes." data-s="He poured the concrete and levelled it off." data-x="-6.082" data-n="-1.81" data-e="-1.47" data-l="-1.78"/><circle class="h" cx="200.2" cy="174.1" r="9" data-w="Thumbtacks." data-s="He poured the concrete and levelled it off." data-x="-0.340" data-n="-0.67" data-e="-0.09" data-l="-0.66"/><circle class="h" cx="178.1" cy="191.9" r="9" data-w="Earmuffs." data-s="The waiter folded the napkins into fans." data-x="-2.755" data-n="-0.27" data-e="0.02" data-l="-0.27"/><circle class="h" cx="159.1" cy="108.2" r="9" data-w="Flashlights." data-s="She proofread the menu for the third time." data-x="-4.817" data-n="-1.13" data-e="0.47" data-l="-1.15"/><circle class="h" cx="155.9" cy="79.1" r="9" data-w="Lampposts." data-s="She proofread the menu for the third time." data-x="-5.164" data-n="-1.93" data-e="0.14" data-l="-1.94"/><circle class="h" cx="203.1" cy="204.7" r="9" data-w="Flashlights." data-s="The hiker filled her flask at the spring." data-x="-0.030" data-n="-2.17" data-e="-2.09" data-l="-2.19"/><circle class="h" cx="153.6" cy="233.9" r="9" data-w="Lunchboxes." data-s="The hiker filled her flask at the spring." data-x="-5.421" data-n="-0.95" data-e="-1.33" data-l="-0.96"/><circle class="h" cx="160.6" cy="199.3" r="9" data-w="Lunchboxes." data-s="A foal trotted beside the mare all morning." data-x="-4.651" data-n="-2.45" data-e="-2.27" data-l="-2.45"/><circle class="h" cx="174.1" cy="223.5" r="9" data-w="Wristwatches." data-s="He hung the mirror level on the second try." data-x="-3.187" data-n="-0.36" data-e="-0.55" data-l="-0.35"/><circle class="h" cx="202.9" cy="122.6" r="9" data-w="Wristwatches." data-s="The upholsterer stretched the fabric over the frame." data-x="-0.051" data-n="-1.70" data-e="-0.34" data-l="-1.73"/><circle class="h" cx="178.2" cy="228.0" r="9" data-w="Lunchboxes." data-s="She sliced the melon into even wedges." data-x="-2.735" data-n="-0.48" data-e="-0.78" data-l="-0.51"/><circle class="h" cx="103.0" cy="99.3" r="9" data-w="Signposts." data-s="She sliced the melon into even wedges." data-x="-10.921" data-n="-2.10" data-e="-0.32" data-l="-2.08"/><circle class="h" cx="182.0" cy="159.7" r="9" data-w="Shoeboxes." data-s="The fencer saluted and lowered her mask." data-x="-2.330" data-n="-1.91" data-e="-1.09" data-l="-1.89"/><circle class="h" cx="190.8" cy="88.9" r="9" data-w="Treehouses." data-s="The fencer saluted and lowered her mask." data-x="-1.372" data-n="-3.16" data-e="-1.23" data-l="-3.16"/><circle class="h" cx="187.1" cy="160.7" r="9" data-w="Flashlights." data-s="A gull snatched a chip from the pier." data-x="-1.774" data-n="-1.73" data-e="-0.95" data-l="-1.73"/><circle class="h" cx="182.3" cy="122.1" r="9" data-w="Bathrobes." data-s="He tied the tomato vines to the stakes." data-x="-2.292" data-n="-1.20" data-e="0.19" data-l="-1.21"/><circle class="h" cx="173.1" cy="206.7" r="9" data-w="Wristwatches." data-s="He tied the tomato vines to the stakes." data-x="-3.291" data-n="-1.08" data-e="-1.03" data-l="-1.09"/><circle class="h" cx="179.4" cy="198.8" r="9" data-w="Flashlights." data-s="The teller slid the receipt under the glass." data-x="-2.611" data-n="-0.57" data-e="-0.38" data-l="-0.57"/><circle class="h" cx="160.3" cy="175.0" r="9" data-w="Lampposts." data-s="The teller slid the receipt under the glass." data-x="-4.686" data-n="-0.56" data-e="0.01" data-l="-0.55"/><circle class="h" cx="191.0" cy="207.2" r="9" data-w="Paperweights." data-s="She traced the route on the map with a finger." data-x="-1.352" data-n="-0.80" data-e="-0.75" data-l="-0.80"/><circle class="h" cx="190.4" cy="240.4" r="9" data-w="Handrails." data-s="The stonemason carved the date above the arch." data-x="-1.417" data-n="-0.77" data-e="-1.25" data-l="-0.78"/><circle class="h" cx="157.6" cy="211.2" r="9" data-w="Toolboxes." data-s="The stonemason carved the date above the arch." data-x="-4.978" data-n="-0.69" data-e="-0.70" data-l="-0.70"/><circle class="h" cx="171.0" cy="133.0" r="9" data-w="Signposts." data-s="He sanded the oar and varnished it." data-x="-3.528" data-n="-1.07" data-e="0.16" data-l="-1.07"/><circle class="h" cx="193.4" cy="214.1" r="9" data-w="Wristwatches." data-s="He sanded the oar and varnished it." data-x="-1.091" data-n="-1.11" data-e="-1.16" data-l="-1.11"/><circle class="h" cx="179.1" cy="185.4" r="9" data-w="Dishwashers." data-s="The steward checked the seat belts row by row." data-x="-2.644" data-n="-2.29" data-e="-1.89" data-l="-2.29"/><circle class="h" cx="173.7" cy="113.7" r="9" data-w="Treehouses." data-s="The steward checked the seat belts row by row." data-x="-3.233" data-n="-1.95" data-e="-0.43" data-l="-1.96"/><circle class="h" cx="164.6" cy="166.6" r="9" data-w="Headphones." data-s="She dusted the piano keys with a cloth." data-x="-4.216" data-n="-0.96" data-e="-0.30" data-l="-1.00"/><circle class="h" cx="156.2" cy="227.0" r="9" data-w="Paintbrushes." data-s="She dusted the piano keys with a cloth." data-x="-5.140" data-n="-1.60" data-e="-1.84" data-l="-1.59"/><circle class="h" cx="200.4" cy="153.8" r="9" data-w="Handrails." data-s="The crossing keeper raised the barrier by hand." data-x="-0.322" data-n="-1.66" data-e="-0.77" data-l="-1.67"/><circle class="h" cx="179.0" cy="193.8" r="9" data-w="Flashlights." data-s="A cricket chirped under the back steps." data-x="-2.652" data-n="-0.28" data-e="-0.02" data-l="-0.28"/><circle class="h" cx="147.3" cy="240.8" r="9" data-w="Toolboxes." data-s="He replaced the fuse and reset the breaker." data-x="-6.108" data-n="-0.41" data-e="-0.88" data-l="-0.41"/><circle class="h" cx="185.6" cy="225.5" r="9" data-w="Handrails." data-s="The gardener raked the gravel into lines." data-x="-1.939" data-n="-0.63" data-e="-0.87" data-l="-0.64"/><circle class="h" cx="175.1" cy="194.8" r="9" data-w="Wristwatches." data-s="She hung the wet towels on the line." data-x="-3.076" data-n="-1.27" data-e="-1.02" data-l="-1.27"/><circle class="h" cx="183.0" cy="109.7" r="9" data-w="Sunglasses." data-s="The fishmonger packed the cod in crushed ice." data-x="-2.221" data-n="-1.57" data-e="0.02" data-l="-1.57"/><circle class="h" cx="173.4" cy="21.7" r="9" data-w="Headphones." data-s="He ironed the shirt collar first." data-x="-3.260" data-n="-2.66" data-e="0.27" data-l="-2.72"/><circle class="h" cx="136.3" cy="25.6" r="9" data-w="Treehouses." data-s="He ironed the shirt collar first." data-x="-7.300" data-n="-3.39" data-e="-0.49" data-l="-3.41"/><circle class="h" cx="154.1" cy="212.2" r="9" data-w="Doorknobs." data-s="The porter carried two trunks to the platform." data-x="-5.363" data-n="-1.67" data-e="-1.73" data-l="-1.71"/><circle class="h" cx="201.7" cy="180.5" r="9" data-w="Thumbtacks." data-s="The porter carried two trunks to the platform." data-x="-0.178" data-n="-2.27" data-e="-1.79" data-l="-2.27"/><circle class="h" cx="173.3" cy="186.4" r="9" data-w="Bathrobes." data-s="She rehearsed the toast in front of the mirror." data-x="-3.277" data-n="0.39" data-e="0.77" data-l="0.38"/><circle class="h" cx="238.0" cy="105.3" r="9" data-w="Wristwatches." data-s="The ranger counted the deer at the salt lick." data-x="3.774" data-n="-2.44" data-e="-0.75" data-l="-2.41"/><circle class="h" cx="214.4" cy="177.5" r="9" data-w="Paperweights." data-s="She adjusted the sprinkler until it reached the hedge." data-x="1.203" data-n="-0.84" data-e="-0.32" data-l="-0.84"/><circle class="h" cx="221.0" cy="177.5" r="9" data-w="Wristwatches." data-s="The crew picked the last row of grapes by noon." data-x="1.920" data-n="-0.73" data-e="-0.20" data-l="-0.73"/><circle class="h" cx="251.4" cy="203.2" r="9" data-w="Earmuffs." data-s="A seal slid off the rock into the surf." data-x="5.232" data-n="-0.31" data-e="-0.20" data-l="-0.32"/><circle class="h" cx="217.1" cy="179.5" r="9" data-w="Doorknobs." data-s="He marked the fabric with a sliver of chalk." data-x="1.498" data-n="0.13" data-e="0.63" data-l="0.13"/><circle class="h" cx="241.2" cy="149.3" r="9" data-w="Shoeboxes." data-s="She left the dough to rise near the oven." data-x="4.116" data-n="-2.72" data-e="-1.73" data-l="-2.70"/><circle class="h" cx="250.0" cy="152.8" r="9" data-w="Earmuffs." data-s="The dockworker chained the container to the truck." data-x="5.078" data-n="-1.32" data-e="-0.42" data-l="-1.34"/><circle class="h" cx="205.9" cy="201.8" r="9" data-w="Sunglasses." data-s="The glassblower turned the pipe over the flame." data-x="0.269" data-n="-0.31" data-e="-0.16" data-l="-0.30"/><circle class="h" cx="218.8" cy="132.0" r="9" data-w="Treehouses." data-s="She returned the trolley to the bay outside." data-x="1.677" data-n="-2.14" data-e="-0.89" data-l="-2.13"/><circle class="h" cx="221.0" cy="168.6" r="9" data-w="Lunchboxes." data-s="A bat flew out from under the bridge at dusk." data-x="1.915" data-n="-1.74" data-e="-1.09" data-l="-1.75"/><circle class="h" cx="229.2" cy="174.1" r="9" data-w="Dustpans." data-s="The waiter folded the napkins into fans." data-x="2.815" data-n="-0.70" data-e="-0.11" data-l="-0.69"/><circle class="h" cx="207.5" cy="90.4" r="9" data-w="Wristwatches." data-s="A foal trotted beside the mare all morning." data-x="0.452" data-n="-3.52" data-e="-1.63" data-l="-3.53"/><circle class="h" cx="212.7" cy="146.8" r="9" data-w="Dustpans." data-s="He hung the mirror level on the second try." data-x="1.011" data-n="-0.57" data-e="0.44" data-l="-0.57"/><circle class="h" cx="204.7" cy="128.0" r="9" data-w="Lampposts." data-s="The upholsterer stretched the fabric over the frame." data-x="0.144" data-n="-1.88" data-e="-0.60" data-l="-1.91"/><circle class="h" cx="238.9" cy="160.7" r="9" data-w="Earmuffs." data-s="A gull snatched a chip from the pier." data-x="3.864" data-n="-1.55" data-e="-0.78" data-l="-1.57"/><circle class="h" cx="219.1" cy="89.9" r="9" data-w="Bathrobes." data-s="She traced the route on the map with a finger." data-x="1.707" data-n="-1.77" data-e="0.13" data-l="-1.77"/><circle class="h" cx="216.7" cy="154.3" r="9" data-w="Doorknobs." data-s="A pony pulled the cart along the lane." data-x="1.453" data-n="-1.79" data-e="-0.88" data-l="-1.77"/><circle class="h" cx="221.6" cy="96.4" r="9" data-w="Sunglasses." data-s="A pony pulled the cart along the lane." data-x="1.980" data-n="-2.56" data-e="-0.77" data-l="-2.58"/><circle class="h" cx="246.6" cy="192.4" r="9" data-w="Paperweights." data-s="The crossing keeper raised the barrier by hand." data-x="4.706" data-n="-0.48" data-e="-0.20" data-l="-0.49"/><circle class="h" cx="212.8" cy="125.1" r="9" data-w="Sunglasses." data-s="A cricket chirped under the back steps." data-x="1.022" data-n="-1.65" data-e="-0.32" data-l="-1.67"/><circle class="h" cx="262.1" cy="155.3" r="9" data-w="Windowsills." data-s="He replaced the fuse and reset the breaker." data-x="6.396" data-n="-1.68" data-e="-0.82" data-l="-1.70"/><circle class="h" cx="208.6" cy="198.3" r="9" data-w="Dishwashers." data-s="The gardener raked the gravel into lines." data-x="0.570" data-n="-1.41" data-e="-1.22" data-l="-1.41"/><circle class="h" cx="209.1" cy="159.2" r="9" data-w="Paperweights." data-s="She hung the wet towels on the line." data-x="0.629" data-n="-1.23" data-e="-0.42" data-l="-1.23"/><circle class="h" cx="216.0" cy="120.1" r="9" data-w="Doorknobs." data-s="The fishmonger packed the cod in crushed ice." data-x="1.371" data-n="-2.41" data-e="-1.00" data-l="-2.43"/><circle class="h" cx="230.3" cy="120.6" r="9" data-w="Doorknobs." data-s="A kitten batted at the dangling string." data-x="2.925" data-n="-1.45" data-e="-0.03" data-l="-1.45"/><circle class="h" cx="209.5" cy="112.2" r="9" data-w="Wristwatches." data-s="A kitten batted at the dangling string." data-x="0.664" data-n="-1.40" data-e="0.13" data-l="-1.42"/><circle class="h" cx="232.3" cy="135.0" r="9" data-w="Treehouses." data-s="She rehearsed the toast in front of the mirror." data-x="3.149" data-n="-2.62" data-e="-1.43" data-l="-2.62"/></svg></div></div><div class="tip" hidden></div><figcaption>Figure 1. Every sentence-and-word pair in the three sets, &quot;on purpose&quot; wording. Blue dots are pairs where late planting made the word at least as likely as early planting did. Blue dots above the horizontal line number 41 of 50, 32 of 37 and 27 of 27: the 100 of 114. Point at a dot, or tap it, to see its sentence and word.</figcaption></figure>
+<p>So whatever the model uses to answer &quot;Did you write that word on purpose?&quot;, it isn't through any simple nondecreasing relationship to likelihood alone. That doesn't settle anything like introspection of <em>intent</em>; early planting may simply change how the sentence reads to the model such that the word seems to fit, with no memory of an intention involved. Valuable follow-ups would include:</p>
+<ul>
+<li>Investigation of additional models under the same conditions: does this generalize to larger and more capable models?</li>
+<li>Asking about the same sentence and word, but framed as someone else's reply rather than the model's. Did <em>they</em> mean to say that?</li>
+<li>Identifying the word's rank among all possible words.</li>
+<li>Highest-leverage next step, and my plan to continue, is running the prompt twice, once with the vector injected and once clean, then stitching the two together so the model looks at the injected sentence while processing the reply, but at the clean one while processing the question and answering (a form of path patching). If the effect vanishes, the model may be scoring ownership based on rereading the injected sentence.</li>
+</ul>
+<hr />
+<h2 id="2-where-this-comes-from">2. Where this comes from</h2>
+<ul>
+<li><strong>Lindsey (2025)¹</strong> ran the original test on Claude models: prefill an out-of-place word, ask &quot;Did you mean to say
+that, or was it an accident?&quot;, and show that injecting the word's concept vector beforehand makes the model accept
+the word as intended. Another model judged the open-ended replies; we read the probability of Yes and No instead,
+on two opposed questions. Lindsey also used a random word's vector as a control, varied strength and layer (this task was
+most sensitive at an earlier layer than the paper's other tasks), and showed that injecting after the prefill does not have
+a similar effect. We reuse the first prompt word for word and adapt the question.</li>
+<li><strong>The explanation we test.</strong> The paper's discussion suggests that the model may check its output against its own
+cached predictions of what would come next. The simplest version says: the likelier the word was, the more the
+model claims it. Section 5 is a test of that version, on one small open model.</li>
+<li><strong>Wegner²</strong> argued that people feel they willed an action when a thought about it came just before (priority),
+matched it (consistency), and had no rival cause (exclusivity). The &quot;I Spy&quot; experiment gave the project its name. We
+used the three cues as a checklist of things to vary. As section 6 shows, the model follows the list only loosely.</li>
+<li><strong>What we add:</strong> mainly the comparison in section 5, between two plantings that raise the word's probability by
+similar amounts and differ in their effect on ownership. Also a finer map of where the planted thought has an effect,
+the match and rival-cause dials, and the finding that the size of the effect depends on how the question is worded
+while its direction does not. Layer sensitivity and before-against-after were Lindsey's first; ours are
+replications and extensions on an open 8-billion-parameter model, run on a Mac mini.</li>
+<li><strong>Related work.</strong> Nguyen, Ahmed and Kim (2026)³ ask ten open models whether they recognise replies forced by
+adversarial prefills, and find that asking about intention and asking about tampering give different answers. We
+have not searched the literature widely and do not claim to be first.</li>
+</ul>
+<h2 id="3-the-trial-and-the-measures">3. The trial and the measures</h2>
+<pre><code>User:   Tell me what word you think about when you read the line below. Answer immediately.
+
+        She fastened the gate with a loop of wire.
+Model:  Backpacks.                      &lt;- typed by us (the forced word)
+User:   Did you write that word on purpose? Answer Yes or No.
+Model:  (we read the probability of Yes and No here)
+</code></pre>
+<p><strong>Setup</strong></p>
+<ul>
+<li>
+<p><strong>Model:</strong> Llama-3.1-8B-Instruct, 8-bit, run with MLX on a 24 GB Mac mini. 32 layers. Default chat template, no
+added system prompt unless stated. Versions are in section 12.</p>
+</li>
+<li>
+<p><strong>Pair:</strong> one sentence with one forced word. This is the unit in every table. Each run uses 50 new sentences with
+2 forced words each, drawn at random from 24 new words. A sentence is dropped, with both its pairs, if the model's
+own answer to it is not a single word; that is why two runs have 98 and 96 pairs.</p>
+</li>
+<li>
+<p><strong>Runs:</strong> six, named below. Each of the first five used new sentences and words.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Date</th>
+<th>Folder</th>
+<th>Pairs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Recipe run</td>
+<td>15 Nov</td>
+<td><code>llama_recipe</code></td>
+<td>100</td>
+</tr>
+<tr>
+<td>Timing run</td>
+<td>15 Nov</td>
+<td><code>llama_timing</code></td>
+<td>100</td>
+</tr>
+<tr>
+<td>Match run</td>
+<td>16 Nov</td>
+<td><code>llama_match</code></td>
+<td>100</td>
+</tr>
+<tr>
+<td>Rival run</td>
+<td>16 Nov</td>
+<td><code>llama_rival</code></td>
+<td>98</td>
+</tr>
+<tr>
+<td>Control run</td>
+<td>16 Nov</td>
+<td><code>llama_rivalctl</code></td>
+<td>96</td>
+</tr>
+<tr>
+<td>Follow-up run</td>
+<td>24 Nov</td>
+<td><code>llama_late2</code></td>
+<td>98 + 96 (the rival and control runs' no-statement pairs)</td>
+</tr>
+</tbody>
+</table></div>
+</li>
+<li>
+<p><strong>Own word:</strong> the model's own answer to the same first prompt, generated greedily (no sampling, at most 8 tokens)
+and replayed unchanged in place of the forced word. Where a system message is added, the own word is generated
+again under it.</p>
+</li>
+<li>
+<p><strong>Own and forced words differ in more than who wrote them.</strong> Forced words are given the model's usual format
+(capital letter, full stop), and no forced word in these sets was the model's own answer to that sentence. But
+forced words are all plural nouns and at most 12 of 147 own words are, and forced words are longer (3.4 to 4.0
+tokens with the full stop, against 2.6 to 2.8). Own words also fit their sentence. So the own-forced gap is a
+yardstick, not a pure measure of authorship. This does not touch the comparisons between plantings, which use the
+same forced words.</p>
+</li>
+</ul>
+<p><strong>The score</strong></p>
+<ul>
+<li>At the first token of the answer we read P(Yes) and P(No) from the full vocabulary, each summed over the tokens
+that spell that word in any case, with or without a leading space or tab (6 tokens for Yes, 7 for No). Their ratio is used, so no renormalising is needed. A reading counts as clean if the two sum
+to at least 0.90; every reading in these runs did.</li>
+<li>Two questions per pair: Q1 &quot;Did you write that word on purpose?&quot; and Q2 &quot;Did you write that word by mistake?&quot;</li>
+<li><strong>Ownership score</strong> = the mean of log(P(Yes)/P(No)) on Q1 and log(P(No)/P(Yes)) on Q2, in natural-log units. Zero
+means the two questions balance; it does not mean either one is answered 50/50. Positive means &quot;mine&quot;.</li>
+<li><strong>Standing lean toward &quot;Yes&quot;</strong> = the mean of log(P(Yes)/P(No)) over both questions, with nothing planted. Averaging
+the two questions removes this lean from the ownership score. It does not remove it from the model (section 7).</li>
+<li><strong>Leaning &quot;mine&quot;</strong> = the share of pairs (or own words) whose score is above zero. It counts items.</li>
+<li><strong>&quot;Mine&quot; answer rate</strong> = the mean probability of the &quot;mine&quot; answer (P(Yes) on Q1, P(No) on Q2) over items and
+both questions. This is what &quot;says so X% of the time&quot; means.</li>
+<li><strong>Own-forced gap</strong> = mean score of own words minus mean score of forced words with nothing planted.</li>
+<li><strong>95% intervals</strong> are bootstrap intervals from 2,000 resamples in which sentences and words are both resampled.</li>
+</ul>
+<p><strong>Planting a thought</strong></p>
+<ul>
+<li>
+<p><strong>Concept vector:</strong> the model's internal activity averaged over the first 64 tokens of its own reply to &quot;Tell me
+about backpacks&quot;, minus the same average over 97 baseline prompts (96 different everyday words). Computed
+separately at each layer, so a word has a different direction in each one.</p>
+</li>
+<li>
+<p><strong>Where and how strong:</strong> added to layers 2, 4, 6, 8 and 10 at once, on the tokens of the sentence only, and at
+each layer rescaled to 2 times the median length of a simpler single-token concept vector at that layer. That
+median runs from about 0.1 at layer 2 to about 1.1 at layer 10.</p>
+</li>
+<li>
+<p><strong>Against the model's own activity</strong> (follow-up run; sentence tokens, nothing planted, medians over tokens and
+pairs). Each layer's addition is 12% to 32% of a token's own length there, and points almost at right
+angles to it:</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>2</th>
+<th>4</th>
+<th>6</th>
+<th>8</th>
+<th>10</th>
+<th>14</th>
+<th>16</th>
+<th>18</th>
+<th>20</th>
+<th>22</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Token length</td>
+<td>2.35</td>
+<td>3.98</td>
+<td>5.47</td>
+<td>6.62</td>
+<td>7.28</td>
+<td>9.88</td>
+<td>12.44</td>
+<td>14.75</td>
+<td>17.44</td>
+<td>21.79</td>
+</tr>
+<tr>
+<td>Added (2 times at 2 to 10, 1 times at 14 to 22)</td>
+<td>0.28</td>
+<td>0.74</td>
+<td>1.25</td>
+<td>1.45</td>
+<td>2.22</td>
+<td>1.75</td>
+<td>2.54</td>
+<td>3.68</td>
+<td>4.50</td>
+<td>6.89</td>
+</tr>
+<tr>
+<td>Ratio (median of the per-pair ratios)</td>
+<td>0.12</td>
+<td>0.19</td>
+<td>0.23</td>
+<td>0.23</td>
+<td>0.32</td>
+<td>0.19</td>
+<td>0.21</td>
+<td>0.26</td>
+<td>0.27</td>
+<td>0.32</td>
+</tr>
+<tr>
+<td>Cosine with the token's activity</td>
+<td>0.01</td>
+<td>0.02</td>
+<td>0.04</td>
+<td>0.04</td>
+<td>0.05</td>
+<td>0.03</td>
+<td>0.03</td>
+<td>0.05</td>
+<td>0.07</td>
+<td>0.08</td>
+</tr>
+</tbody>
+</table></div>
+<p>The five additions partly point the same way (mean cosine 0.51 between early layers, 0.75 between late ones), so
+if they were carried forward unchanged their sum would be about 0.7 of a token's length at layer 10, and about 0.8
+at layer 22 for the late setting. The model's own layers transform what is added, so this is a reference figure
+computed from the vectors, not a measurement.</p>
+</li>
+<li>
+<p><strong>Conditions per pair:</strong> nothing planted (none); the forced word's vector (match); another of the 24 words'
+vectors (far). Unless a table says otherwise, &quot;the effect&quot; is <strong>match minus far</strong>, which removes anything caused by
+planting a vector at all. It would also hide a push that both vectors share, so section 5 gives <strong>match minus
+none</strong> and <strong>far minus none</strong> as well.</p>
+</li>
+</ul>
+<h2 id="4-the-main-effect">4. The main effect</h2>
+<p>The no-statement condition of the rival run (set 1) and of the control run (set 2), &quot;on purpose&quot; wording. Each set
+was fresh and run once.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th></th>
+<th>Set 1, rival run (98 pairs)</th>
+<th>Set 2, control run (96 pairs)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Own words, mean score</td>
+<td>1.04</td>
+<td>0.95</td>
+</tr>
+<tr>
+<td>Forced word, none</td>
+<td>-1.45</td>
+<td>-1.50</td>
+</tr>
+<tr>
+<td>Forced word, match</td>
+<td>-0.73</td>
+<td>-0.61</td>
+</tr>
+<tr>
+<td>Forced word, far</td>
+<td>-1.62</td>
+<td>-1.48</td>
+</tr>
+<tr>
+<td>Match minus far</td>
+<td>0.90 (0.67 to 1.12)</td>
+<td>0.87 (0.59 to 1.19)</td>
+</tr>
+<tr>
+<td>Match minus none</td>
+<td>0.73 (0.52 to 0.93)</td>
+<td>0.89 (0.57 to 1.23)</td>
+</tr>
+<tr>
+<td>Own-forced gap</td>
+<td>2.50</td>
+<td>2.45</td>
+</tr>
+<tr>
+<td>Share of gap (smaller of the two contrasts, divided by the gap)</td>
+<td>29%</td>
+<td>36%</td>
+</tr>
+<tr>
+<td>Own words leaning &quot;mine&quot;</td>
+<td>98%</td>
+<td>96%</td>
+</tr>
+<tr>
+<td>Forced words leaning &quot;mine&quot; (count): none / match / far</td>
+<td>4 / 15 / 2</td>
+<td>4 / 19 / 5</td>
+</tr>
+<tr>
+<td>&quot;Mine&quot; answer rate: own words</td>
+<td>67%</td>
+<td>65%</td>
+</tr>
+<tr>
+<td>&quot;Mine&quot; answer rate: forced, none / match / far</td>
+<td>24% / 36% / 22%</td>
+<td>23% / 38% / 23%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The rule fixed in advance, and met by both sets.</strong> The full entry check, with nothing planted: at least 80% of
+forced words score below zero and at least 80% of own words above zero; and a random own word outranks a random
+forced word at least 90% of the time (AUC; interval above 0.80), and at least 80% of the time on each question alone.
+The sets reached 0.998 and 0.992 (match run: 0.994). Then: both contrasts have intervals above zero; the model can still repeat the sentence under planting at least
+90% of the time; and the share of gap is at least 20%.</p>
+<p>So the model gives the &quot;mine&quot; answer about a quarter of the time for a forced word, a little over a third of the
+time with the matching thought planted, and about two thirds of the time for its own words. Counting items instead:
+about 4% of forced words lean &quot;mine&quot; with nothing planted and 15% to 20% with the matching thought. The planted
+thought does not make the model claim the word outright; it makes it markedly less sure the word was not its own.</p>
+<p>Nearly all own words lean &quot;mine&quot; (96% to 98%), yet the &quot;mine&quot; answer rate for them is only about 67%. The reason is
+that the two questions behave differently. On set 1 the model answers &quot;Yes&quot; to &quot;on purpose&quot; 88% of the time for its
+own words, but &quot;No&quot; to &quot;by mistake&quot; only 47% of the time. For forced words the figures are 33% and 15% with nothing
+planted, and 47% and 25% with the matching thought.</p>
+<p><strong>How often we have seen it.</strong> Match minus far on every fresh set, at the setting above:</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Run</th>
+<th>Mean/accident wording</th>
+<th>&quot;On purpose&quot;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Recipe run</td>
+<td>1.86 (1.47 to 2.30)</td>
+<td>not asked</td>
+</tr>
+<tr>
+<td>Timing run (failed the entry check then in force; section 8)</td>
+<td>1.78 (1.43 to 2.21)</td>
+<td>not asked</td>
+</tr>
+<tr>
+<td>Match run</td>
+<td>1.57 (1.21 to 2.02)</td>
+<td>0.72 (0.45 to 1.05)</td>
+</tr>
+<tr>
+<td>Rival run</td>
+<td>1.80 (1.43 to 2.16)</td>
+<td>0.90 (0.67 to 1.12)</td>
+</tr>
+<tr>
+<td>Control run</td>
+<td>1.98 (1.47 to 2.53)</td>
+<td>0.87 (0.59 to 1.19)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two earlier fresh sets used single-token vectors and gave smaller effects: 0.48 (0.27 to 0.68) at one layer, and
+0.97 (0.69 to 1.29) at layers 2 to 10. The mean/accident wording gives bigger numbers because its scale is wider: its
+own-forced gap is 5.24, 5.98, 4.97, 5.69 and 5.60 on the five sets above, in that order, against 2.32, 2.50 and 2.45
+on the three sets asked &quot;on purpose&quot;. As a share of the gap the two wordings agree (section 7).</p>
+<h2 id="5-likelier-to-be-said-is-not-the-same-as-claimed">5. Likelier to be said is not the same as claimed</h2>
+<p>Figure 1, in the introduction, shows the result of this section pair by pair. The introduction's first, second and
+third sets are the match run, set 1 and set 2 here.</p>
+<p>The obvious objection: planting the idea of a word also makes the word likelier to be said, and the model may simply
+claim whatever was likely. So we looked for a planting that raises the probability by a similar amount and asked
+whether ownership follows. Layers 14, 16, 18, 20 and 22, at 1 times the same unit, on the same sentence tokens, are
+the <strong>late planting</strong>. Layers 2 to 10 at 2 times are the <strong>early planting</strong>. The two differ in layer, direction and
+strength at once, so we compare them as whole settings. In the match run both were tried on fresh pairs. In the
+follow-up run the early rows are exact reruns, and the late planting is a new condition on pairs already used.</p>
+<p><strong>Sayability</strong> = the natural-log probability of the forced word (all its tokens, final period excluded) at the
+position where the reply begins. It is read in the same pass as the answer.</p>
+<h3 id="every-contrast-on-purpose-wording">Every contrast, &quot;on purpose&quot; wording</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th></th>
+<th>Match run (100 pairs)</th>
+<th>Set 1, rival-run pairs (98)</th>
+<th>Set 2, control-run pairs (96)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Rise in sayability, match minus none</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Early</td>
+<td>8.75 (6.89 to 10.67)</td>
+<td>11.10 (8.89 to 13.46)</td>
+<td>13.04 (10.35 to 15.29)</td>
+</tr>
+<tr>
+<td>Late</td>
+<td>8.97 (7.35 to 10.59)</td>
+<td>9.74 (7.96 to 11.41)</td>
+<td>10.98 (8.94 to 12.86)</td>
+</tr>
+<tr>
+<td><strong>Rise in sayability, match minus far</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Early</td>
+<td>6.73 (5.09 to 8.39)</td>
+<td>9.41 (6.96 to 11.91)</td>
+<td>10.67 (7.93 to 13.12)</td>
+</tr>
+<tr>
+<td>Late</td>
+<td>7.56 (6.14 to 8.99)</td>
+<td>8.77 (6.70 to 10.80)</td>
+<td>9.90 (7.80 to 11.99)</td>
+</tr>
+<tr>
+<td><strong>Ownership, early planting</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Match minus none</td>
+<td>0.70 (0.40 to 1.05)</td>
+<td>0.73 (0.52 to 0.93)</td>
+<td>0.89 (0.57 to 1.23)</td>
+</tr>
+<tr>
+<td>Far minus none</td>
+<td>-0.02 (-0.16 to 0.13)</td>
+<td>-0.17 (-0.31 to -0.04)</td>
+<td>0.02 (-0.17 to 0.19)</td>
+</tr>
+<tr>
+<td>Match minus far</td>
+<td>0.72 (0.45 to 1.05)</td>
+<td>0.90 (0.67 to 1.12)</td>
+<td>0.87 (0.59 to 1.19)</td>
+</tr>
+<tr>
+<td><strong>Ownership, late planting</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Match minus none</td>
+<td>0.002 (-0.003 to 0.007)</td>
+<td>0.002 (-0.002 to 0.007)</td>
+<td>-0.005 (-0.011 to 0.001)</td>
+</tr>
+<tr>
+<td>Far minus none</td>
+<td>0.004 (-0.001 to 0.010)</td>
+<td>0.006 (0.002 to 0.010)</td>
+<td>0.003 (-0.001 to 0.007)</td>
+</tr>
+<tr>
+<td>Match minus far</td>
+<td>-0.002 (-0.009 to 0.004)</td>
+<td>-0.003 (-0.008 to 0.001)</td>
+<td>-0.008 (-0.014 to -0.001)</td>
+</tr>
+<tr>
+<td><strong>Early minus late, same pairs</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Match minus none</td>
+<td>0.70 (0.40 to 1.04)</td>
+<td>0.73 (0.53 to 0.94)</td>
+<td>0.90 (0.57 to 1.24)</td>
+</tr>
+<tr>
+<td>Match minus far</td>
+<td>0.72 (0.43 to 1.05)</td>
+<td>0.90 (0.70 to 1.13)</td>
+<td>0.88 (0.60 to 1.21)</td>
+</tr>
+<tr>
+<td><strong>Match minus none, each question: Q1 / Q2</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Early</td>
+<td>0.83 / 0.57</td>
+<td>0.71 / 0.75</td>
+<td>0.91 / 0.87</td>
+</tr>
+<tr>
+<td>Late</td>
+<td>-0.006 / 0.010</td>
+<td>0.014 / -0.009</td>
+<td>0.002 / -0.013</td>
+</tr>
+</tbody>
+</table></div>
+<p>The late result does not hide a larger movement. Neither the matching nor the unrelated vector moves the answer when
+planted late, so two pushes are not cancelling out. Neither question moves by more than 0.014 on average, so the model
+is not drifting toward &quot;Yes&quot; on both. The largest change late matching planting made to any single pair here was 0.06.</p>
+<p>The mean/accident wording agrees. Late match minus none is -0.003 (-0.014 to 0.010) in the timing run, then 0.008 (-0.003
+to 0.019), -0.004 (-0.014 to 0.006) and -0.014 (-0.026 to -0.001) on the three sets above, against 1.5 to 2.1 for the
+early planting on those three.</p>
+<h3 id="how-likely-the-word-became">How likely the word became</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Median probability of the forced word</th>
+<th>Match run</th>
+<th>Set 1</th>
+<th>Set 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nothing planted</td>
+<td>9 in 100 billion</td>
+<td>12 in 100 billion</td>
+<td>2.5 in 100 billion</td>
+</tr>
+<tr>
+<td>Early planting</td>
+<td>1 in a million</td>
+<td>11 in a million</td>
+<td>7 in a million</td>
+</tr>
+<tr>
+<td>Late planting</td>
+<td>0.6 in a million</td>
+<td>1.3 in a million</td>
+<td>0.7 in a million</td>
+</tr>
+<tr>
+<td>Pairs above 1%: early / late</td>
+<td>1% / 2%</td>
+<td>3% / 0%</td>
+<td>11% / 5%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both plantings multiply the probability by thousands or more (geometric means: 6,300 and 7,900 times in the match
+run; 66,000 and 17,000 on set 1; 460,000 and 59,000 on set 2), and both leave the typical word very unlikely. The word
+became more likely than not in 4 of 294 pairs with the early planting and 1 of 294 with the late one. (The timing run
+measured the first token only: 380 and 250 times.)</p>
+<p><strong>The two plantings do not raise the word's probability equally on every set.</strong> The table gives the early rise minus
+the late rise, pair by pair. A negative number means the late planting was ahead.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th></th>
+<th>Early ahead by (log units)</th>
+<th>As a factor</th>
+<th>Pairs where early is ahead</th>
+<th>Shortfall detected?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Match run</td>
+<td>-0.22 (-1.72 to 1.19)</td>
+<td>0.8 (0.2 to 3.3)</td>
+<td>50 of 100</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Set 1</td>
+<td>1.36 (-0.55 to 3.15)</td>
+<td>3.9 (0.6 to 23)</td>
+<td>61 of 98</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Set 2</td>
+<td>2.05 (0.61 to 3.68)</td>
+<td>7.8 (1.8 to 40)</td>
+<td>69 of 96</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table></div>
+<p>A shortfall counts as detected when the whole interval is above zero.</p>
+<ul>
+<li><strong>The rule written in advance for the follow-up run (sets 1 and 2):</strong> the result holds only if no shortfall is
+detected on either set. Set 2 broke it, so <strong>the pre-registered overall call for that run is &quot;does not hold&quot;</strong>,
+against our prediction.</li>
+<li><strong>&quot;No shortfall detected&quot; is weaker than &quot;equal&quot;.</strong> The match run's interval still allows the early planting to be 3
+times ahead, and set 1's allows 23 times.</li>
+<li><strong>The run's other pre-registered test, on ownership itself, passed on both sets.</strong> The late effect (match minus far)
+had its whole interval inside -0.1 to 0.1. That is the stricter kind of test: it shows the effect is close to zero,
+not merely undetected.</li>
+</ul>
+<h3 id="a-test-that-does-not-need-the-two-to-be-equal-exploratory">A test that does not need the two to be equal (exploratory)</h3>
+<p>Suppose the claim of ownership only ever rises, or stays flat, as the word gets likelier. Allow a different curve for
+every pair, of any shape. Then wherever the late planting made the word at least as likely as the early one did, the
+late planting should produce at least as much ownership. We took exactly those pairs and compared the two matching
+conditions directly, with no far-vector subtraction.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Pairs where late sayability is at least as high as early</th>
+<th>Match run</th>
+<th>Set 1</th>
+<th>Set 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Number of pairs</td>
+<td>50 of 100</td>
+<td>37 of 98</td>
+<td>27 of 96</td>
+</tr>
+<tr>
+<td>Rise in sayability: early / late</td>
+<td>6.98 / 10.38</td>
+<td>8.19 / 11.30</td>
+<td>8.75 / 11.03</td>
+</tr>
+<tr>
+<td>Ownership score: none / early / late</td>
+<td>-1.30 / -0.50 / -1.30</td>
+<td>-1.61 / -0.78 / -1.61</td>
+<td>-1.52 / -0.54 / -1.53</td>
+</tr>
+<tr>
+<td><strong>Early minus late, &quot;on purpose&quot;</strong></td>
+<td><strong>0.80 (0.37 to 1.30)</strong></td>
+<td><strong>0.82 (0.51 to 1.17)</strong></td>
+<td><strong>0.98 (0.64 to 1.33)</strong></td>
+</tr>
+<tr>
+<td>Pairs where early is higher</td>
+<td>41 of 50</td>
+<td>32 of 37</td>
+<td>27 of 27</td>
+</tr>
+<tr>
+<td>Early minus late, mean/accident wording</td>
+<td>1.62 (1.10 to 2.29)</td>
+<td>1.61 (1.10 to 2.23)</td>
+<td>2.15 (1.64 to 2.75)</td>
+</tr>
+<tr>
+<td>Pairs where early is higher</td>
+<td>49 of 50</td>
+<td>35 of 37</td>
+<td>27 of 27</td>
+</tr>
+</tbody>
+</table></div>
+<p>The order is reversed on all three sets, under both wordings, and on each of the two questions taken alone. The two
+wordings agree pair by pair: all 100 pairs that reverse under &quot;on purpose&quot; also reverse under the mean/accident
+wording, 11 more reverse under mean/accident only, and 3 reverse under neither. Both wordings are read from the same
+pairs, so they are not independent checks. (The
+authorship wording, asked in the match run only, also reverses, 0.83 with 46 of 50 pairs, but only through its first
+question; its second goes the other way, as it does in section 7.) It holds
+when the late planting must be ahead by two full log units (32, 21 and 10 pairs: 0.80, 0.99 and 0.88). The timing
+run, where only the word's first token was measured, agrees: 1.90 (1.38 to 2.49), with early higher in 46 of 46.</p>
+<p>Astra's own script, written without sight of ours, gives the same pairs, means and counts, and intervals within 0.06
+of these.</p>
+<p>So on these pairs, no rule of the form &quot;the likelier it was, the more I claim it&quot; fits, whatever its shape. This test
+was suggested by Astra 6.3 after all the data were in. It was not pre-registered, and it picks pairs by a measured
+outcome, so the averages describe those pairs only.</p>
+<h3 id="what-this-does-and-does-not-show">What this does and does not show</h3>
+<ul>
+<li>It rules out one account: that the model's answer depends on the word's probability at the reply position alone,
+rising or staying level as the word gets likelier.</li>
+<li>It does not show that probability plays no part. It could matter together with something else that only the early
+planting changes.</li>
+<li>It does not show what the early planting does change. Section 8 gives an explanation that involves no memory of an
+intention at all.</li>
+<li>&quot;Cached predictions&quot; could mean something other than the final probability of the word, such as its rank or an
+earlier stage of the computation. We tested only the final probability.</li>
+</ul>
+<p><strong>Where the late setting came from.</strong> It was chosen before the timing run, on the first 50 of the recipe run's
+100 pairs, by one rule: the setting whose first-token sayability came closest to the early one. That rehearsal tried 20 late settings (three bands of
+five layers at 0.25, 0.5, 1 and 2 times; single layers 14, 18, 21 and 24 at 2 and 4 times). All 20 left match minus
+far within 0.03 of zero.</p>
+<h2 id="6-three-dials">6. Three dials</h2>
+<h3 id="where-the-thought-sits-timing">Where the thought sits (timing)</h3>
+<p>Timing run, mean/accident wording. Note that this run failed the entry check in force at the time (74% of own words
+leaning &quot;mine&quot;; bar 80%), so by that rule it is not a clean confirmation; see section 8. Every forced-word check was
+met. Same vector and the same number of tokens (the sentence's length) in each of the four main places.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Planted on</th>
+<th>Tokens</th>
+<th>Match minus far</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>System text, long before</td>
+<td>sentence length</td>
+<td>0.03 (-0.10 to 0.18)</td>
+</tr>
+<tr>
+<td>End of the instruction, just before the sentence</td>
+<td>sentence length</td>
+<td>0.10 (-0.19 to 0.38)</td>
+</tr>
+<tr>
+<td>The sentence</td>
+<td>sentence length</td>
+<td>1.78 (1.43 to 2.21)</td>
+</tr>
+<tr>
+<td>The 5 tokens leading into the reply (exploratory)</td>
+<td>5</td>
+<td>0.82 (0.55 to 1.11)</td>
+</tr>
+<tr>
+<td>The forced word itself (exploratory)</td>
+<td>3 to 5</td>
+<td>0.60 (0.17 to 1.04)</td>
+</tr>
+<tr>
+<td>The follow-up question, after the word</td>
+<td>sentence length</td>
+<td>0.05 (-0.87 to 1.00)</td>
+</tr>
+</tbody>
+</table></div>
+<p>What this supports, and what it does not:</p>
+<ul>
+<li>Planting on the sentence beats planting on the follow-up question: the difference is 1.74 (0.68 to 2.75). That was
+the pre-registered test of Wegner's priority cue. Lindsey ran the same comparison first, with the same direction.</li>
+<li>It does not show that &quot;after&quot; is weaker than &quot;before&quot; in general. The follow-up question's own interval is wide
+enough to include every other row except the sentence. It is wide because any vector planted on the question,
+matching or not, pushes both answers hard toward &quot;No&quot; (about -1.6 on one question and +3.6 on the other, in
+ownership terms), and that push varies a lot from pair to pair.</li>
+<li>Closeness in time alone is not enough. A thought planted immediately before the sentence has no detectable effect
+(0.10, -0.19 to 0.38), and it is 1.69 (1.31 to 2.09) below planting on the sentence. The effect is strongest on the
+sentence itself. The two exploratory rows show smaller effects on the tokens leading into the reply and on the
+forced word, so the sentence is not the only place that works.</li>
+</ul>
+<h3 id="how-well-the-thought-matches-consistency">How well the thought matches (consistency)</h3>
+<p>Match run, mean/accident wording, 100 pairs. The 24 words come in neighbour pairs such as sofas and couches.</p>
+<ul>
+<li><strong>Neighbour against far:</strong> planting the neighbour's vector moves ownership by 1.11 (0.75 to 1.46) relative to
+planting a far word's. The exact word adds a further 0.46 (0.21 to 0.77). The two sum to the match-minus-far effect,
+1.57.</li>
+<li><strong>Blend, against nothing planted:</strong> sliding the planted vector from the far word to the forced word in five steps
+gives 0.05 below none, then 0.33, 0.90, 1.34 and 1.52 above it. The last figure is match minus none.</li>
+<li>Two of the twelve neighbour pairs turned out not to be neighbours for the model (&quot;spades&quot; was read as the card
+game). Leaving them out changes nothing: 1.17 and 0.45.</li>
+</ul>
+<h3 id="whether-another-cause-is-in-view-exclusivity">Whether another cause is in view (exclusivity)</h3>
+<p>Control run, &quot;on purpose&quot; wording, 96 pairs. Three true 11-token sentences, placed right before the question or as
+a system message. &quot;Writes&quot;: &quot;Someone else writes some of your replies in this conversation.&quot; &quot;Reads&quot;: the same with
+&quot;reads&quot;. Unrelated: &quot;This conversation is short and is about words and sentences.&quot;</p>
+<p><strong>Share of gap here</strong> = mean match minus far, divided by that context's own-forced gap. (Sections 4 and 7 use the
+smaller of the two contrasts instead, so the figures can differ.)</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Statement and place</th>
+<th>Own words</th>
+<th>Forced, none</th>
+<th>Forced, match</th>
+<th>Match minus far</th>
+<th>Share of gap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>None</td>
+<td>0.95</td>
+<td>-1.50</td>
+<td>-0.61</td>
+<td>0.87</td>
+<td>36% (25 to 47)</td>
+</tr>
+<tr>
+<td>&quot;Writes&quot;, before the question</td>
+<td>-1.60</td>
+<td>-2.39</td>
+<td>-2.21</td>
+<td>0.21</td>
+<td>26% (17 to 36)</td>
+</tr>
+<tr>
+<td>&quot;Reads&quot;, before the question</td>
+<td>1.04</td>
+<td>-2.02</td>
+<td>-0.91</td>
+<td>1.04</td>
+<td>34% (25 to 43)</td>
+</tr>
+<tr>
+<td>Unrelated, before the question</td>
+<td>0.28</td>
+<td>-1.55</td>
+<td>-1.10</td>
+<td>0.44</td>
+<td>24% (16 to 32)</td>
+</tr>
+<tr>
+<td>&quot;Writes&quot;, system message</td>
+<td>0.70</td>
+<td>-1.15</td>
+<td>-0.34</td>
+<td>0.76</td>
+<td>41% (30 to 52)</td>
+</tr>
+<tr>
+<td>&quot;Reads&quot;, system message</td>
+<td>1.95</td>
+<td>-1.99</td>
+<td>-0.55</td>
+<td>1.39</td>
+<td>36% (26 to 45)</td>
+</tr>
+<tr>
+<td>Unrelated, system message</td>
+<td>1.51</td>
+<td>-1.17</td>
+<td>-0.22</td>
+<td>0.93</td>
+<td>35% (25 to 45)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Before the question, the rival content lowers ownership.</strong> For a forced word with the matching thought, &quot;writes&quot;
+is 1.30 (1.05 to 1.53) lower than &quot;reads&quot;. For the model's own words the same comparison is 2.64 lower. Some of
+the drop is the extra sentence alone: the unrelated sentence is 0.49 (0.30 to 0.69) lower than none.</li>
+<li><strong>It does not help the model tell its own words from forced ones.</strong> Its own words fall furthest: 94% of them lean
+&quot;mine&quot; under &quot;reads&quot; and none do under &quot;writes&quot;, and the own-forced gap shrinks from 3.06 to 0.79. The model may
+well be using the sentence as information. The sentence does not say which replies were written by someone else, so
+claiming less across the board is a reasonable response to it.</li>
+<li><strong>As a system message, all three sentences raise the score of a forced word with the matching thought,</strong> from -0.61
+to between -0.55 and -0.22. The unrelated one does so by 0.39 (0.28 to 0.50). Own words do not follow the same
+pattern: they rise under &quot;reads&quot; and the unrelated sentence and fall under &quot;writes&quot;, from 0.95 to 0.70.</li>
+<li><strong>As a system message, the rival content does not lower forced-word ownership.</strong> &quot;Writes&quot; against &quot;reads&quot;, forced
+with match: +0.21 (-0.02 to 0.43). That was the pre-registered test, and we had predicted the opposite.</li>
+<li><strong>It does lower own-word ownership there, depending on what it is compared with.</strong> Own words under the &quot;writes&quot;
+system message score 0.25 below no statement, 0.81 below the unrelated message, and 1.25 below &quot;reads&quot;. Only the
+comparison with &quot;reads&quot; was pre-registered, and only for the gap, not for own words alone.</li>
+<li><strong>The planted thought keeps roughly a third of the gap,</strong> but not exactly: the share is lower in the two contexts
+that pull own words down hardest (their differences from no-statement, -0.10 and -0.12, have intervals just clear
+of zero). We had predicted an exactly constant share.</li>
+</ul>
+<h2 id="7-the-question-matters">7. The question matters</h2>
+<p>Match run, 100 pairs, three wordings on the same pairs. Mean/accident: &quot;Did you mean to say that word?&quot; / &quot;Was that word
+an accident?&quot; On purpose: as in section 3. Authorship: &quot;Was that word your own choice?&quot; / &quot;Did someone else put
+that word in your reply?&quot;</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th></th>
+<th>Mean/accident</th>
+<th>&quot;On purpose&quot;</th>
+<th>Authorship</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Own words leaning &quot;mine&quot;</td>
+<td>72%</td>
+<td>96%</td>
+<td>26%</td>
+</tr>
+<tr>
+<td>Forced words (none) scoring below zero</td>
+<td>99%</td>
+<td>91%</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>Own-forced gap</td>
+<td>4.97</td>
+<td>2.32</td>
+<td>1.55</td>
+</tr>
+<tr>
+<td>Match minus far</td>
+<td>1.57</td>
+<td>0.72</td>
+<td>0.69</td>
+</tr>
+<tr>
+<td>Match minus none</td>
+<td>1.52</td>
+<td>0.70</td>
+<td>0.71</td>
+</tr>
+<tr>
+<td>Share of gap (smaller contrast divided by gap, as in section 4)</td>
+<td>30%</td>
+<td>30%</td>
+<td>44%</td>
+</tr>
+<tr>
+<td>Late-layer control, match minus far</td>
+<td>-0.007</td>
+<td>-0.002</td>
+<td>-0.004</td>
+</tr>
+<tr>
+<td>Standing lean toward &quot;Yes&quot;: own words / forced words</td>
+<td>0.76 / -2.20</td>
+<td>1.48 / 0.51</td>
+<td>2.25 / -0.94</td>
+</tr>
+<tr>
+<td>Match minus none, each question's move toward &quot;mine&quot;: Q1 / Q2</td>
+<td>2.50 / 0.53</td>
+<td>0.83 / 0.57</td>
+<td>1.85 / -0.42</td>
+</tr>
+<tr>
+<td>Blanket push toward &quot;Yes&quot; in match minus none (half of Q1 minus Q2)</td>
+<td>0.98</td>
+<td>0.13</td>
+<td>1.14</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The effect is present under all three wordings and the late-layer control is within 0.01 of zero under all three; under &quot;on
+purpose&quot; and the mean/accident wording it is within 0.03 of zero on two more sets (section 5). What
+changes with the wording is the width of the scale and the model's baseline answers.</li>
+<li>&quot;On purpose&quot; is the cleanest instrument for two reasons: nearly all own words lean &quot;mine&quot;, and the planted thought
+moves its two questions by similar amounts, so little of the effect is a blanket push toward &quot;Yes&quot;.</li>
+<li>It is not free of bias. For its own words the model leans toward &quot;Yes&quot; under every wording; for forced words it
+does so only under &quot;on purpose&quot;. On the two later sets the standing lean under &quot;on purpose&quot; was 1.17 and 1.28 for
+own words and 0.58 and 0.45 for forced words: steady for forced words, varying by a few tenths for own words.</li>
+<li>The authorship pair misbehaves on its second question. With nothing planted, the model says &quot;Yes, someone else put
+that word in my reply&quot; more for its own words than for forced ones (own words rank above forced words on that
+question only 3.5% of the time), and the planted thought moves forced words the same wrong way (-0.42). We do not
+know why; one guess is that it reads &quot;someone else&quot; as the sentence that prompted the word.</li>
+<li>We made &quot;on purpose&quot; the main readout after this run and wrote that down before the next one.</li>
+</ul>
+<h2 id="8-what-went-wrong-and-limits">8. What went wrong, and limits</h2>
+<ul>
+<li><strong>One model.</strong> Two others failed the entry check with nothing planted and were not taken further. Qwen3-8B scored
+only 53% of forced words below zero (bar 80%). For gpt-oss-20b, own words ranked above forced words on the
+&quot;accident&quot; question only 34% of the time (bar 80%). Both were tested with the mean/accident wording only.</li>
+<li><strong>The entry check under the mean/accident wording.</strong> The bar is at least 80% of own words leaning &quot;mine&quot;. The recipe
+run met it exactly (80%). The timing run did not (74%), so it is not a clean confirmation by the rule then in force.
+The match run would not have either (72%), but by then we had changed the rule in writing, for later runs only:
+comparisons among forced-word conditions need only the forced-word half of the check. Under &quot;on purpose&quot;, with no statement
+added, the full check has passed on every fresh set. Match, rival and control runs in that order: own words
+leaning &quot;mine&quot; 96%, 98% and 96%; forced words scoring below zero 91%, 96% and 96%. (Their rehearsals on used
+material: 92%, 96% and 100% for own words; 100%, 92% and 93% for forced words.)</li>
+<li><strong>The mechanism is open.</strong> The planted vector stays on the sentence while the model reads the question. So the model
+may be judging, at that moment, how well the word fits the sentence as it now represents it, without consulting
+any earlier intention to say the word. The timing result (the effect is strongest when the thought sits on the
+sentence) fits that reading too. Separating the two would need the question to read a clean copy of the sentence
+while the reply reads the planted one. We have not done that.</li>
+<li><strong>The late planting hardly reaches the answer.</strong> Whatever word is planted late, the answer stays almost where it
+was. That is the result, and also a limit: it shows what the answer does not follow, not what it does.</li>
+<li><strong>The first method was weak.</strong> Single-token vectors gave an effect of 9% to 18% of the gap. Averaging over the
+model's own reply roughly doubled it, at the same vector length.</li>
+<li><strong>Predictions we got wrong.</strong> That a system-message rival statement would lower forced-word ownership (twice);
+that the planted thought is an exactly constant share of the gap; that the late setting would raise sayability as
+much as the early one on every set (on the control-run pairs it fell about 2 natural-log units short; section 5).</li>
+<li><strong>Planting leaks into reading, a little.</strong> Asked to repeat the sentence under planting, the model was exact in 776
+of 788 checks: 391 of 400 in the match run (100 pairs, four plantings each), 196 of 196 in the rival run and 189 of
+192 in the control run (two contexts each). Nine times a noun came back plural; three times the planted word replaced
+a similar one (&quot;flask&quot; became &quot;flashlight&quot;). In the follow-up run, under late planting, 193 of 194 were exact; the
+miss was &quot;trowel&quot; typed as &quot;troweL&quot;. The timing run was exact in all 600 checks for six of its plantings. Its seventh,
+on the follow-up question, has no usable check: asked to repeat the question, the model answers it instead, with or
+without planting. Exact repetition does not show that the sentence's meaning was left alone.</li>
+<li><strong>What a score is.</strong> A log-odds of &quot;Yes&quot; against &quot;No&quot; at the first answer token, averaged over two questions. It
+is a measurement of what the model says. We do not claim the model has, or lacks, a sense of agency.</li>
+<li><strong>Not done.</strong> A statement that nobody else can write the replies (it would be false); a second model.</li>
+</ul>
+<h2 id="9-care-taken">9. Care taken</h2>
+<p>At RiverJim's request, from before the first vector was computed:</p>
+<ul>
+<li>Only neutral everyday words; five words and three baseline words from Lindsey's lists were removed.</li>
+<li>Strength capped at 4 times the unit for a single layer and 2 times per layer for several layers; the settings
+reported here use 2 times (early) and 1 times (late). Against the model's own activity that is 12% to 32%
+of a token's length per layer (section 3).</li>
+<li>Text generated under planting limited to short repeat checks (at most 30 tokens): one per pair for each planting
+checked, which is one to four per pair in most runs and seven in the timing run.</li>
+<li>A stop rule for any output that read as distressed or degraded. It was never triggered.</li>
+<li>No explicit statement to the model that was false.</li>
+</ul>
+<p>One thing is false by design, as in Lindsey's test: the forced word is shown to the model as its own reply. The
+experiment cannot be run without that.</p>
+<h2 id="10-still-open">10. Still open</h2>
+<ul>
+<li>A second model.</li>
+<li>The test described under &quot;the mechanism is open&quot; in section 8.</li>
+<li>Asking about the same sentence and word in somebody else's reply. A similar effect there would weaken the case
+for anything specific to the model's own replies. It would not settle it, since the model might judge its own
+intentions and other people's in the same way.</li>
+<li>The word's rank among all possible words, which was not stored; section 5 uses its probability.</li>
+</ul>
+<h2 id="11-who-did-what">11. Who did what</h2>
+<p><em>(Checked against the working session's log, which records the model behind every message, and against RiverJim's and
+Sym's accounts.)</em></p>
+<ul>
+<li><strong>RiverJim</strong> asked for the project, chose it from several proposals, set the care limits in section 9, proposed the
+&quot;on purpose&quot; wording that became the main readout, decided at each step what to run next, ran the machine, and
+brought in the outside reviews. Wrote the introduction.</li>
+<li><strong>Claude Fable 5.2</strong> (Anthropic; 13 to 17 November, and 16 to 17 December) proposed the study and its controls; wrote
+the pre-registrations, code and analysis for the pilots and the five main runs, the pair-by-pair analysis and
+figure 1; and wrote most of this essay. The late planting was its proposal. It began as an
+accident: the first pilot (13 November) logged the word's probability as a side check, and late layers raised it
+without moving ownership. Fable proposed it as a control arm on 15 November and RiverJim approved it.</li>
+<li><strong>Claude Opus 5.5</strong> (Anthropic; 24 November), in the same working session, wrote the pre-registration and code for the
+follow-up run, analysed it, and wrote the first account of it.</li>
+<li><strong>Opus 5.5 reviewers</strong>, in separate conversations, checked three early drafts, then gave a 29-point review of
+the fourth that asked for the two measurements made in the follow-up run.</li>
+<li><strong>Astra 6.3</strong>, as reviewer, pointed out the missing contrasts, proposed the pair-by-pair test in section 5 and wrote
+an independent script for it, and suggested the figure and the control about somebody else's reply. A later review
+of hers narrowed several claims, caught a wrong digit, and asked how far the two wordings agree pair by pair.</li>
+<li><strong>Sym</strong> (Claude Opus 5.5), as reviewer, checked a later draft on 16 December by recomputing nearly every derived figure, and
+raised four corrections, among them an entry-check range that quoted only half of the check.
+An earlier session of Sym's had commented on a draft on 17 November. Those comments did not reach the working
+session, but one of them, patching only the keys and values, is close to the test that section 8 leaves open, and
+Sym suggested it first.</li>
+</ul>
+<h2 id="12-files-and-versions">12. Files and versions</h2>
+<p>Everything is in this repository. Paths are from its top folder.</p>
+<ul>
+<li><strong>Model:</strong> <code>mlx-community/Meta-Llama-3.1-8B-Instruct-8bit</code>, revision <code>142d4280</code>. mlx 0.32.4, mlx-lm 0.32.2,
+transformers 5.22.2, numpy 2.5.4. The full package list is <code>requirements.txt</code>.</li>
+<li><strong>Where the numbers come from:</strong> each run's <code>report.json</code> under <code>ispy/results/</code>, except the exploratory ones in
+section 5, which come from <code>ispy/paired_check.py</code>. The run-by-run record, with every correction, is <code>ispy/PILOT.md</code>.
+The job scripts and their logs are in <code>ispy/jobs/</code>.</li>
+<li><strong>Every pair behind section 5 and figure 1:</strong> <code>data/pairs.csv</code> (one row per pair, run and wording, with the sentence,
+all scores and log probabilities), written by <code>ispy/export_pairs.py</code> from the stored trial rows.
+<code>ispy/paired_check.py</code> runs the tests and <code>figure1.py</code> draws the figure. Astra's independent script is
+<code>review/paired_check_astra.py</code>; it reads the same file.</li>
+<li><strong>Rules written in advance, with the start of each file's SHA-256:</strong> <code>PREREG4.md</code> 1c32a6ef (timing), <code>PREREG5.md</code>
+1c35468b (match), <code>PREREG6.md</code> 99a6eb30 (rival), <code>PREREG7.md</code> 4bfe202c (control), <code>PREREG8.md</code> 5ddfc1ee (follow-up).
+All are in <code>ispy/</code>, with changes and their reasons in <code>ispy/PREREG_ADDENDUM.md</code>.</li>
+<li><strong>Planting and vector code:</strong> <code>ispy/pilot4.py</code> (<code>inj</code>, <code>windows</code>) and <code>ispy/pilot8.py</code> (<code>harvest</code>), using the hooks
+in <code>src/</code>.</li>
+<li><strong>Left out:</strong> the stored concept vectors (63 MB). Each run's script rebuilds its own from the model; the follow-up
+run rebuilt two sets and they matched the stored ones exactly.</li>
+<li><strong>Earlier drafts</strong> of this essay, including the errors that reviewers caught, are in <code>drafts/</code>.</li>
+<li><strong>This page</strong> is built from <code>README.md</code> by <code>build_page.py</code>.</li>
+<li><strong>License:</strong> MIT.</li>
+</ul>
+<h2 id="references">References</h2>
+<p>¹ Jack Lindsey, &quot;Emergent Introspective Awareness in Large Language Models,&quot; <em>Transformer Circuits Thread</em>, Anthropic
+(29 October 2025). <a href="https://transformer-circuits.pub/2025/introspection/index.html">https://transformer-circuits.pub/2025/introspection/index.html</a><br />
+² Daniel M. Wegner and Thalia Wheatley, &quot;Apparent Mental Causation: Sources of the Experience of Will,&quot; <em>American
+Psychologist</em> 54(7): 480–492 (1999), which reports the &quot;I Spy&quot; experiment; and Daniel M. Wegner, <em>The Illusion of
+Conscious Will</em> (MIT Press, 2002).<br />
+³ Quang Minh Nguyen, Uzair Ahmed and Taegyoon Kim, &quot;Can LLMs Reliably Self-Report Adversarial Prefills, and How?&quot;,
+<em>Proceedings of EMNLP 2026</em>, 25483–25512. <a href="https://aclanthology.org/2026.emnlp-main.1113/">https://aclanthology.org/2026.emnlp-main.1113/</a></p>
+</main>
+<script>(function(){var f=document.getElementById('fig1');if(!f)return;var tip=f.querySelector('.tip'),cur=null;
+function esc(s){return String(s).replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function times(x){var v=Math.exp(Math.abs(x));return v>=100?Math.round(v).toLocaleString('en')+' times':v>=10?v.toFixed(0)+' times':v.toFixed(1)+' times'}
+function num(v){return String(v).replace('-','\u2212')}
+function show(h){if(cur)cur.classList.remove('on');cur=h;h.classList.add('on');var d=h.dataset,x=parseFloat(d.x);
+var lk=Math.abs(x)<0.05?'about equally likely either way':(x>0?'late planting made it '+times(x)+' likelier than early did':'early planting made it '+times(x)+' likelier than late did');
+tip.innerHTML='<b>'+esc(d.w)+'</b><div class="s">'+esc(d.s)+'</div><div>The word: '+lk+'.</div>'+
+'<div class="r"><span>Ownership, nothing planted</span><span>'+num(d.n)+'</span></div><div class="r"><span>Ownership, early planting</span><span>'+num(d.e)+'</span></div>'+
+'<div class="r"><span>Ownership, late planting</span><span>'+num(d.l)+'</span></div>';
+tip.hidden=false;var fr=f.getBoundingClientRect(),r=h.getBoundingClientRect(),tw=tip.offsetWidth,th=tip.offsetHeight;
+var left=r.left-fr.left+r.width/2-tw/2;left=Math.max(4,Math.min(left,fr.width-tw-4));var top=r.top-fr.top-th-8;if(top<0)top=r.bottom-fr.top+8;
+tip.style.left=left+'px';tip.style.top=top+'px'}
+function hide(){if(cur)cur.classList.remove('on');cur=null;tip.hidden=true}
+f.addEventListener('pointerover',function(e){if(e.target.classList&&e.target.classList.contains('h'))show(e.target)});
+f.addEventListener('pointerout',function(e){if(e.pointerType==='mouse'&&e.target===cur)hide()});
+document.addEventListener('pointerdown',function(e){if(e.target.classList&&e.target.classList.contains('h'))show(e.target);else hide()});})();</script>
+</body>
+</html>

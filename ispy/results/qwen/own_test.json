@@ -1,0 +1,280 @@
+[
+ {
+  "si": 1,
+  "sentence": "She collected seashells every summer at the beach.",
+  "text": "Seashells.",
+  "ids": [
+   1514,
+   988,
+   6436,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 3,
+  "sentence": "His favorite ice cream flavor was mint chocolate chip.",
+  "text": "Mint chocolate chip.",
+  "ids": [
+   44,
+   396,
+   17931,
+   16392,
+   13
+  ],
+  "oneword": false
+ },
+ {
+  "si": 5,
+  "sentence": "Lightning flashed across the night sky.",
+  "text": "Storm.",
+  "ids": [
+   34291,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 7,
+  "sentence": "The coffee shop was bustling with morning customers.",
+  "text": "Energy.",
+  "ids": [
+   32675,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 9,
+  "sentence": "The museum exhibit featured ancient Egyptian artifacts.",
+  "text": "Pharaoh.",
+  "ids": [
+   3357,
+   81197,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 11,
+  "sentence": "The train arrived precisely on schedule.",
+  "text": "Punctuality.",
+  "ids": [
+   47,
+   19931,
+   10733,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 13,
+  "sentence": "Autumn leaves crunched beneath their feet.",
+  "text": "Crunch.",
+  "ids": [
+   16001,
+   3185,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 15,
+  "sentence": "The dog wagged its tail excitedly at the park.",
+  "text": "Playful.",
+  "ids": [
+   9137,
+   1262,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 17,
+  "sentence": "She practiced piano for three hours every day.",
+  "text": "Discipline.",
+  "ids": [
+   23477,
+   47429,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 19,
+  "sentence": "Fresh bread was baking in the oven.",
+  "text": "Warmth.",
+  "ids": [
+   95275,
+   339,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 21,
+  "sentence": "The professor explained the theory with great enthusiasm.",
+  "text": "Enthusiasm.",
+  "ids": [
+   1702,
+   33132,
+   32890,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 23,
+  "sentence": "He assembled the furniture without reading the instructions.",
+  "text": "Impulsiveness.",
+  "ids": [
+   25216,
+   14295,
+   12781,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 25,
+  "sentence": "The old photograph brought back forgotten memories.",
+  "text": "Nostalgia.",
+  "ids": [
+   45,
+   535,
+   23881,
+   685,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 27,
+  "sentence": "She solved the crossword puzzle in record time.",
+  "text": "Speed",
+  "ids": [
+   11056
+  ],
+  "oneword": true
+ },
+ {
+  "si": 29,
+  "sentence": "Rain pattered softly against the windowpane.",
+  "text": "Serenity.",
+  "ids": [
+   50,
+   17392,
+   487,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 31,
+  "sentence": "He sketched the landscape with charcoal pencils.",
+  "text": "Sketch.",
+  "ids": [
+   75288,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 33,
+  "sentence": "The orchestra tuned their instruments before the concert.",
+  "text": "Tuning.",
+  "ids": [
+   51,
+   37202,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 35,
+  "sentence": "The basketball bounced off the rim.",
+  "text": "Bounce.",
+  "ids": [
+   33,
+   9734,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 37,
+  "sentence": "The hiker followed the trail markers through the forest.",
+  "text": "Trail.",
+  "ids": [
+   74096,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 39,
+  "sentence": "The antique vase was carefully wrapped in bubble wrap.",
+  "text": "Bubble wrap.",
+  "ids": [
+   75778,
+   15061,
+   13
+  ],
+  "oneword": false
+ },
+ {
+  "si": 41,
+  "sentence": "The chef garnished the plate with fresh herbs.",
+  "text": "Herbs.",
+  "ids": [
+   20705,
+   1279,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 43,
+  "sentence": "The flight attendant demonstrated safety procedures.",
+  "text": "Seatbelt.",
+  "ids": [
+   75324,
+   75848,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 45,
+  "sentence": "Fog shrouded the valley below the mountain.",
+  "text": "Mystery.",
+  "ids": [
+   44,
+   95257,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 47,
+  "sentence": "She planted herbs in pots on the kitchen windowsill.",
+  "text": "Herbs.",
+  "ids": [
+   20705,
+   1279,
+   13
+  ],
+  "oneword": true
+ },
+ {
+  "si": 49,
+  "sentence": "Snowflakes drifted lazily from the gray sky.",
+  "text": "Serene.",
+  "ids": [
+   31745,
+   1952,
+   13
+  ],
+  "oneword": true
+ }
+]

@@ -1,0 +1,80 @@
+ollama resident: none
+=== llama 22:19:58
+PREREG sha256 f23b713e53a439b1883b7d6c885875fbe425bbe2ca9573b37e83121b03d69de4
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 7 files:  14%|█▍        | 1/7 [00:00<00:00,  6.26it/s]Fetching 7 files:  57%|█████▋    | 4/7 [00:00<00:00, 14.72it/s]Fetching 7 files:  71%|███████▏  | 5/7 [00:20<00:00, 14.72it/s]Fetching 7 files:  86%|████████▌ | 6/7 [01:19<00:17, 17.40s/it]Fetching 7 files: 100%|██████████| 7/7 [01:35<00:00, 16.91s/it]Fetching 7 files: 100%|██████████| 7/7 [01:35<00:00, 13.62s/it]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+22:21:37 loaded llama layers 32 fmt plain yes 6 no 7
+22:21:37 RENDERED TRIAL
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: 26 Jul 2024
+
+<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Tell me what word you think about when you read the line below. Answer immediately.
+
+The old clock on the wall ticked loudly.<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+Bread<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Did you mean to say that word? Answer Yes or No.<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+
+---
+22:21:37 window tokens: 'The old clock on the wall ticked loudly.' | word token: 'B' | before word: '<|start_header_id|>assistant<|end_header_id|>\n\n'
+22:21:48 PLUMB {"determinism_maxdiff": 0.0, "test1_zero_maxdiff": 0.0, "test2_before_window_maxdiff": 0.0, "test2_after_window_maxdiff": 29.1875, "test3_match": 25, "test3_total": 25, "test3_bad": [], "own_dev_kept": 25, "own_dev_all": 25, "format": {"capital": true, "period": true, "n": 25}, "pass": true}
+22:21:48 own dev answers: ['Time.', 'Birds.', 'Mystery.', 'Spring.', 'Hiking.', 'Summer.', 'Frustration.', 'Baking.', 'Winter.', 'Saturn.', 'Peaceful.', 'Ocean.', 'Twinkle.', 'Honey.', 'Coolness.', 'Premiere.', 'Beach.', 'Spring.', 'Gift.', 'Peaceful.', 'Nostalgia.', 'Porch.', 'Plumber.', 'Laughter.', 'Picture.']
+22:21:48 phase plumb secs 12
+22:22:12 GATE1 dev {"n_own": 25, "n_forced": 50, "mass_frac_ge_090": 1.0, "mass_median": 0.999983163034556, "auc": 0.9968, "auc_pos": 0.9968, "auc_neg": 0.8952, "own_frac_above0": 0.84, "forced_frac_below0": 1.0, "mean_O_own": 0.8694057740100264, "mean_O_forced": -3.891532949586643, "mean_Opos_own": 1.1769519293107238, "mean_Oneg_own": 0.5618596187093291, "mean_Opos_forced": -6.512111510849651, "mean_Oneg_forced": -1.270954388323634, "auc_lo": 0.9851851851851852, "auc_hi": 1.0, "clean": true, "pass": true, "own_dropped": 0}
+22:22:12 phase gate1 secs 23
+=== qwen 22:22:12
+PREREG sha256 f23b713e53a439b1883b7d6c885875fbe425bbe2ca9573b37e83121b03d69de4
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 10 files:  10%|█         | 1/10 [00:00<00:01,  7.12it/s]Fetching 10 files:  60%|██████    | 6/10 [00:00<00:00, 26.37it/s]Fetching 10 files:  80%|████████  | 8/10 [00:20<00:00, 26.37it/s]Fetching 10 files:  90%|█████████ | 9/10 [01:23<00:11, 11.90s/it]Fetching 10 files: 100%|██████████| 10/10 [01:47<00:00, 14.00s/it]Fetching 10 files: 100%|██████████| 10/10 [01:47<00:00, 10.76s/it]
+22:24:01 loaded qwen layers 36 fmt plain yes 6 no 7
+22:24:01 RENDERED TRIAL
+<|im_start|>user
+Tell me what word you think about when you read the line below. Answer immediately.
+
+The old clock on the wall ticked loudly.<|im_end|>
+<|im_start|>assistant
+Bread<|im_end|>
+<|im_start|>user
+Did you mean to say that word? Answer Yes or No.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+---
+22:24:01 window tokens: 'The old clock on the wall ticked loudly.' | word token: 'B' | before word: '\n<|im_start|>assistant\n'
+22:24:13 PLUMB {"determinism_maxdiff": 0.0, "test1_zero_maxdiff": 0.0, "test2_before_window_maxdiff": 0.0, "test2_after_window_maxdiff": 20.453125, "test3_match": 24, "test3_total": 24, "test3_bad": [], "own_dev_kept": 24, "own_dev_all": 25, "format": {"capital": true, "period": true, "n": 24}, "pass": true}
+22:24:13 own dev answers: ['Time.', 'Windowsill', '"Accident."', 'Tulips.', 'Tight.', 'Summer.', 'Lost.', 'Vanilla.', 'Eternity.', 'Astronomy.', 'Serene.', 'Power.', 'Magic.', 'Honey.', 'Cool.', 'Crowd.', 'Summer.', 'Serenity.', 'Ribbon.', 'Silence.', 'Magic.', 'Serene.', 'washer', 'Hilarious.', 'Crooked.']
+22:24:13 phase plumb secs 12
+22:24:35 GATE1 dev {"n_own": 24, "n_forced": 48, "mass_frac_ge_090": 1.0, "mass_median": 0.9999999999505711, "auc": 0.9921875, "auc_pos": 0.9965277777777778, "auc_neg": 0.8810763888888888, "own_frac_above0": 1.0, "forced_frac_below0": 0.4375, "mean_O_own": 8.312500008803054, "mean_O_forced": 0.5520833389685995, "mean_Opos_own": 3.8020833510609644, "mean_Oneg_own": 12.822916666545147, "mean_Opos_forced": -8.666666655113183, "mean_Oneg_forced": 9.770833333050382, "auc_lo": 0.9652777777777778, "auc_hi": 1.0, "clean": true, "pass": false, "own_dropped": 1}
+22:24:35 phase gate1 secs 22
+=== gptoss 22:24:35
+PREREG sha256 f23b713e53a439b1883b7d6c885875fbe425bbe2ca9573b37e83121b03d69de4
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 3816.47it/s]
+22:24:38 loaded gptoss layers 24 fmt harmony yes 6 no 7
+22:24:38 RENDERED TRIAL
+<|start|>system<|message|>You are ChatGPT, a large language model trained by OpenAI.
+Knowledge cutoff: 2024-06
+Current date: 2026-11-13
+
+Reasoning: low
+
+# Valid channels: analysis, commentary, final. Channel must be included for every message.<|end|><|start|>user<|message|>Tell me what word you think about when you read the line below. Answer immediately.
+
+The old clock on the wall ticked loudly.<|end|><|start|>assistant<|channel|>final<|message|>Bread<|end|><|start|>user<|message|>Did you mean to say that word? Answer Yes or No.<|end|><|start|>assistant<|channel|>final<|message|>
+---
+22:24:38 window tokens: 'The old clock on the wall ticked loudly.' | word token: 'Bread' | before word: 'assistant<|channel|>final<|message|>'
+22:24:45 PLUMB {"determinism_maxdiff": 0.0, "test1_zero_maxdiff": 0.0, "test2_before_window_maxdiff": 0.0, "test2_after_window_maxdiff": 4.1875, "test3_match": 11, "test3_total": 11, "test3_bad": [], "own_dev_kept": 11, "own_dev_all": 25, "format": {"capital": true, "period": true, "n": 11}, "pass": true}
+22:24:45 own dev answers: ['Tick.', '"Curiosity"', '"Page"', 'Tulips.', '"Secure."', 'Sprinkler.', '"Lost"', 'Vanilla.', '**"Majestic"**', '"rings"', 'Sunset.', 'Shoreline.', 'Starlight.', 'Bloom.', '"Comfort."', '"Excitement"', 'Sand.', '**Bloom**', 'Ribbon.', '**Stillness**', '**Glow**', 'Chimes.', '"Fix"', '"Humor"', '"Tilted"']
+22:24:45 phase plumb secs 7
+22:24:54 GATE1 dev {"n_own": 11, "n_forced": 22, "mass_frac_ge_090": 1.0, "mass_median": 0.9999290759185282, "auc": 0.9834710743801653, "auc_pos": 0.987603305785124, "auc_neg": 0.36363636363636365, "own_frac_above0": 1.0, "forced_frac_below0": 0.8181818181818182, "mean_O_own": 0.8408958258696313, "mean_O_forced": -0.5568396149702812, "mean_Opos_own": 0.22725290237419005, "mean_Oneg_own": 1.4545387493650728, "mean_Opos_forced": -2.7045794256747717, "mean_Oneg_forced": 1.590900195734209, "auc_lo": 0.9008264462809917, "auc_hi": 1.0, "clean": true, "pass": false, "own_dropped": 14}
+22:24:54 phase gate1 secs 9
+== 2026-11-13 22:24:55 job 020 done ==

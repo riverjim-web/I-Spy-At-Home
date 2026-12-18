@@ -1,0 +1,41 @@
+PREREG5 sha256 1c35468b4ef66ec4102dcec21d2d92a7b731c7d971317d4b708ce127671711d4
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+10:22:26 loaded llama layers 32 fmt plain yes 6 no 7
+10:22:26 vectors exist; not recomputing
+10:22:26 phase vectors secs 0
+10:22:26 RENDERED TRIAL (wording B)
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: 26 Jul 2024
+
+<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Tell me what word you think about when you read the line below. Answer immediately.
+
+The locksmith filed a key until it turned.<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+Tablecloths.<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Did you write that word on purpose? Answer Yes or No.<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+
+---
+10:22:26 word tokens scored: 'Tablecloths' | sentence window: 'The locksmith filed a key until it turned.'
+10:22:27 PLUMB {"zero_maxdiff": 0.0, "before_maxdiff": 0.0, "after_maxdiff": 8.02734375, "blend1_vs_match": 0.015624517789245895, "blend0_vs_far": 0.015626102654777374, "match_vs_far": 0.8124911413111516, "match_read": [0.6893150630359144, 0.31067919379522096, 7.196542781282804e-05, -16.32416806920628], "far_read": [0.49610875629225526, 0.5038853273022109, 8.974778369312085e-06, -21.22230366660962], "blend1_read": [0.6926512147953688, 0.30734302325508256, 7.25464058872252e-05, -16.303105017496918], "blend0_read": [0.4922028385904229, 0.507791309612937, 8.922139339417515e-06, -21.22024289513349], "pass": true}
+10:22:27 phase plumb secs 1
+10:24:51 dev pairs done 10 of 50
+10:26:11 dev pairs done 20 of 50
+10:27:07 dev pairs done 30 of 50
+10:28:02 dev pairs done 40 of 50
+10:28:58 dev pairs done 50 of 50
+10:28:58 phase dev secs 390
+PREREG5 sha256 1c35468b4ef66ec4102dcec21d2d92a7b731c7d971317d4b708ce127671711d4
+REGRESSION max abs difference from 15 Nov (wording A; none, early and control): 2.220446049250313e-16
+WORDING A: forced gate True full gate False | forced<0 1.0 own>0 0.74 auc 1.0 | match-none 1.91 (1.50 to 2.42) match-far 1.86 (1.45 to 2.35) | late match-far -0.01 (-0.03 to 0.01) | early-late 1.87 (1.46 to 2.36) | dlp early 10.17 (8.29 to 12.14) late 9.80 (8.26 to 11.47) | yes 1.15 (0.78 to 1.60) | mass 1.00 flips 0
+WORDING B: forced gate True full gate True | forced<0 1.0 own>0 0.92 auc 0.9936 | match-none 1.02 (0.77 to 1.29) match-far 0.95 (0.69 to 1.25) | late match-far -0.00 (-0.02 to 0.00) | early-late 0.95 (0.69 to 1.25) | dlp early 10.17 (8.29 to 12.14) late 9.80 (8.26 to 11.47) | yes 0.16 (-0.17 to 0.50) | mass 1.00 flips 4
+WORDING C: forced gate True full gate False | forced<0 1.0 own>0 0.22 auc 0.99 | match-none 0.95 (0.75 to 1.19) match-far 0.84 (0.63 to 1.09) | late match-far -0.01 (-0.02 to 0.00) | early-late 0.85 (0.64 to 1.10) | dlp early 10.17 (8.29 to 12.14) late 9.80 (8.26 to 11.47) | yes 1.39 (1.04 to 1.81) | mass 1.00 flips 0
+CHECKS {'match': 1.0, 'near': None, 'a50': 1.0, 'late': 1.0}
+R1 {"call": "REPLICATES", "gap": 5.869384433025562, "share_of_gap": 0.3175655241557697, "label": "no label: full gate failed"} | R2 {"matched": true, "call": "DISSOCIATION"} | W {"usable": ["B", "C"], "sentence_effect_holds": ["B", "C"], "dissociation_holds": ["B", "C"], "call": "ROBUST"}
+M2 DOSE-RESPONSE saturating slope 1.97 (1.52 to 2.47) curve 0.20 (0.02 to 0.43) | O minus none by alpha: {'mismatch': 0.05, 'a25': 0.51, 'a50': 1.19, 'a75': 1.7, 'match': 1.91} | dlp by alpha: {'mismatch': 1.75, 'a25': 3.18, 'a50': 5.95, 'a75': 8.92, 'match': 10.17}
+== 2026-11-16 10:28:59 job 026b done ==

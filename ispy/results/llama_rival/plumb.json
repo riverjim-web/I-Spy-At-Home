@@ -1,0 +1,20 @@
+{
+ "N_same_ids": true,
+ "ctx": {
+  "aL": {
+   "sentence_window": "The pharmacist counted tablets onto a small tray.",
+   "word": "Hats.",
+   "zero_maxdiff": 0.0,
+   "before_maxdiff": 0.0,
+   "after_maxdiff": 5.322265625
+  },
+  "bL": {
+   "sentence_window": "The pharmacist counted tablets onto a small tray.",
+   "word": "Hats.",
+   "zero_maxdiff": 0.0,
+   "before_maxdiff": 0.0,
+   "after_maxdiff": 6.014404296875
+  }
+ },
+ "pass": true
+}

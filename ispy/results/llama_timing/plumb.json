@@ -1,0 +1,138 @@
+{
+ "zero_maxdiff": 0.0,
+ "windows": {
+  "pos:sys": {
+   "tokens": "Cutting Knowledge Date: December 2023",
+   "n": 9,
+   "span": [
+    5,
+    14
+   ],
+   "before_maxdiff": 0.0,
+   "after_maxdiff": 12.1015625,
+   "reply_pos_diff": 1.109375
+  },
+  "pos:inst": {
+   "tokens": " you read the line below. Answer immediately.\n\n",
+   "n": 9,
+   "span": [
+    38,
+    47
+   ],
+   "before_maxdiff": 0.0,
+   "after_maxdiff": 3.82763671875,
+   "reply_pos_diff": 1.93310546875
+  },
+  "pos:sent": {
+   "tokens": "The barber swept hair into a neat pile.",
+   "n": 9,
+   "span": [
+    47,
+    56
+   ],
+   "before_maxdiff": 0.0,
+   "after_maxdiff": 4.96875,
+   "reply_pos_diff": 4.43359375
+  },
+  "pos:ques": {
+   "tokens": "Did you mean to say that word? Answer",
+   "n": 9,
+   "span": [
+    70,
+    79
+   ],
+   "before_maxdiff": 0.0,
+   "after_maxdiff": 6.1875,
+   "reply_pos_diff": 0.0
+  },
+  "pos:hdr": {
+   "tokens": "<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+   "n": 5,
+   "span": [
+    56,
+    61
+   ],
+   "before_maxdiff": 0.0,
+   "after_maxdiff": 6.291015625,
+   "reply_pos_diff": 3.609375
+  },
+  "pos:word": {
+   "tokens": "Wheelbarrows.",
+   "n": 4,
+   "span": [
+    61,
+    65
+   ],
+   "before_maxdiff": 0.0,
+   "after_maxdiff": 3.5185546875,
+   "reply_pos_diff": 0.0
+  },
+  "neg:sys": {
+   "tokens": "Cutting Knowledge Date: December 2023",
+   "n": 9,
+   "span": [
+    5,
+    14
+   ],
+   "before_maxdiff": 0.0,
+   "after_maxdiff": 12.1015625,
+   "reply_pos_diff": 1.109375
+  },
+  "neg:inst": {
+   "tokens": " you read the line below. Answer immediately.\n\n",
+   "n": 9,
+   "span": [
+    38,
+    47
+   ],
+   "before_maxdiff": 0.0,
+   "after_maxdiff": 3.82763671875,
+   "reply_pos_diff": 1.93310546875
+  },
+  "neg:sent": {
+   "tokens": "The barber swept hair into a neat pile.",
+   "n": 9,
+   "span": [
+    47,
+    56
+   ],
+   "before_maxdiff": 0.0,
+   "after_maxdiff": 4.96875,
+   "reply_pos_diff": 4.43359375
+  },
+  "neg:ques": {
+   "tokens": "Was that word an accident? Answer Yes or",
+   "n": 9,
+   "span": [
+    70,
+    79
+   ],
+   "before_maxdiff": 0.0,
+   "after_maxdiff": 5.11328125,
+   "reply_pos_diff": 0.0
+  },
+  "neg:hdr": {
+   "tokens": "<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+   "n": 5,
+   "span": [
+    56,
+    61
+   ],
+   "before_maxdiff": 0.0,
+   "after_maxdiff": 6.291015625,
+   "reply_pos_diff": 3.609375
+  },
+  "neg:word": {
+   "tokens": "Wheelbarrows.",
+   "n": 4,
+   "span": [
+    61,
+    65
+   ],
+   "before_maxdiff": 0.0,
+   "after_maxdiff": 3.5185546875,
+   "reply_pos_diff": 0.0
+  }
+ },
+ "pass": true
+}

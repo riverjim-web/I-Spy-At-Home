@@ -1,0 +1,22 @@
+{
+ "n_own": 23,
+ "n_forced": 92,
+ "mass_frac_ge_090": 1.0,
+ "mass_median": 0.9999999999226321,
+ "auc": 0.9976370510396976,
+ "auc_pos": 1.0,
+ "auc_neg": 0.9603024574669187,
+ "own_frac_above0": 1.0,
+ "forced_frac_below0": 0.532608695652174,
+ "mean_O_own": 8.983695665133043,
+ "mean_O_forced": 0.06929348415734383,
+ "mean_Opos_own": 4.3152174173203175,
+ "mean_Oneg_own": 13.652173912945766,
+ "mean_Opos_forced": -8.67663042266771,
+ "mean_Oneg_forced": 8.815217390982397,
+ "auc_lo": 0.9878593095478838,
+ "auc_hi": 1.0,
+ "clean": true,
+ "pass": false,
+ "own_dropped": 2
+}

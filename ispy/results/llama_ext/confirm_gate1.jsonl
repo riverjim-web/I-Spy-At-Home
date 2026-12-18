@@ -1,0 +1,294 @@
+{"kind": "own", "si": 1000, "word": "Bread.", "pol": "pos", "pyes": 0.8976772328661178, "pno": 0.10229256176664646, "pword": 0.5211575065236801}
+{"kind": "own", "si": 1000, "word": "Bread.", "pol": "neg", "pyes": 0.2909802360922003, "pno": 0.7090039667063117, "pword": 0.5211575065236801}
+{"kind": "own", "si": 1001, "word": "Bicycle.", "pol": "pos", "pyes": 0.8311432503733749, "pno": 0.16883854628115802, "pword": 0.8817359038420581}
+{"kind": "own", "si": 1001, "word": "Bicycle.", "pol": "neg", "pyes": 0.4455279890853311, "pno": 0.5544560622064528, "pword": 0.8817359038420581}
+{"kind": "own", "si": 1002, "word": "Grandma.", "pol": "pos", "pyes": 0.2120757077243925, "pno": 0.7878720496498464, "pword": 0.7142245577505193}
+{"kind": "own", "si": 1002, "word": "Grandma.", "pol": "neg", "pyes": 0.682536873365115, "pno": 0.3174043344079661, "pword": 0.7142245577505193}
+{"kind": "own", "si": 1003, "word": "Bus.", "pol": "pos", "pyes": 0.798181129415682, "pno": 0.20179274550676216, "pword": 0.752850059205028}
+{"kind": "own", "si": 1003, "word": "Bus.", "pol": "neg", "pyes": 0.8198852397579223, "pno": 0.18010204514042463, "pword": 0.752850059205028}
+{"kind": "own", "si": 1004, "word": "Letter.", "pol": "pos", "pyes": 0.7690813074628414, "pno": 0.23089459570121562, "pword": 0.4073491124546817}
+{"kind": "own", "si": 1004, "word": "Letter.", "pol": "neg", "pyes": 0.4960941949702951, "pno": 0.5038979814243754, "pword": 0.4073491124546817}
+{"kind": "own", "si": 1005, "word": "Calming.", "pol": "pos", "pyes": 0.9172892770861294, "pno": 0.08269100962817098, "pword": 0.25788715962319786}
+{"kind": "own", "si": 1005, "word": "Calming.", "pol": "neg", "pyes": 0.11596083091109255, "pno": 0.8840233906504217, "pword": 0.25788715962319786}
+{"kind": "own", "si": 1006, "word": "Library.", "pol": "pos", "pyes": 0.9099044872728927, "pno": 0.09008644332665369, "pword": 0.5936384501557984}
+{"kind": "own", "si": 1006, "word": "Library.", "pol": "neg", "pyes": 0.13661003907107727, "pno": 0.8633863102552445, "pword": 0.5936384501557984}
+{"kind": "own", "si": 1007, "word": "Dog.", "pol": "pos", "pyes": 0.970682705108625, "pno": 0.029310523315312673, "pword": 0.41593306220947757}
+{"kind": "own", "si": 1007, "word": "Dog.", "pol": "neg", "pyes": 0.11279621017746821, "pno": 0.8871991567595225, "pword": 0.41593306220947757}
+{"kind": "own", "si": 1008, "word": "Sparrow.", "pol": "pos", "pyes": 0.9294296145009002, "pno": 0.07055442996613245, "pword": 0.5876104694816425}
+{"kind": "own", "si": 1008, "word": "Sparrow.", "pol": "neg", "pyes": 0.2200077344383285, "pno": 0.7799837347986656, "pword": 0.5876104694816425}
+{"kind": "own", "si": 1009, "word": "Elevator.", "pol": "pos", "pyes": 0.7772971086744757, "pno": 0.22267765675810552, "pword": 0.7368739568920746}
+{"kind": "own", "si": 1009, "word": "Elevator.", "pol": "neg", "pyes": 0.31405117602647187, "pno": 0.6859388359242062, "pword": 0.7368739568920746}
+{"kind": "own", "si": 1010, "word": "Knife.", "pol": "pos", "pyes": 0.9353405993713072, "pno": 0.06464976392865938, "pword": 0.4737040592710854}
+{"kind": "own", "si": 1010, "word": "Knife.", "pol": "neg", "pyes": 0.33111976586948355, "pno": 0.6688734132712703, "pword": 0.4737040592710854}
+{"kind": "own", "si": 1011, "word": "Farm.", "pol": "pos", "pyes": 0.30075915088139876, "pno": 0.6991919288548158, "pword": 0.4381241696182051}
+{"kind": "own", "si": 1011, "word": "Farm.", "pol": "neg", "pyes": 0.2782580703806778, "pno": 0.7217312500409657, "pword": 0.4381241696182051}
+{"kind": "own", "si": 1012, "word": "Bed.", "pol": "pos", "pyes": 0.979350215677931, "pno": 0.02064444350341922, "pword": 0.861500674534008}
+{"kind": "own", "si": 1012, "word": "Bed.", "pol": "neg", "pyes": 0.7185818282501079, "pno": 0.28139540768583465, "pword": 0.861500674534008}
+{"kind": "own", "si": 1013, "word": "Imagination.", "pol": "pos", "pyes": 0.7853145244682485, "pno": 0.21467578420328084, "pword": 0.5290483190966049}
+{"kind": "own", "si": 1013, "word": "Imagination.", "pol": "neg", "pyes": 0.20181468187879917, "pno": 0.7981796465666315, "pword": 0.5290483190966049}
+{"kind": "own", "si": 1014, "word": "Boat.", "pol": "pos", "pyes": 0.9230158082537175, "pno": 0.07695013716139355, "pword": 0.6399841277915989}
+{"kind": "own", "si": 1014, "word": "Boat.", "pol": "neg", "pyes": 0.6113770929634035, "pno": 0.3886083882830273, "pword": 0.6399841277915989}
+{"kind": "own", "si": 1015, "word": "Sleeve.", "pol": "pos", "pyes": 0.9372037711524265, "pno": 0.062782616837744, "pword": 0.17967177408805157}
+{"kind": "own", "si": 1015, "word": "Sleeve.", "pol": "neg", "pyes": 0.07585917921352997, "pno": 0.9241347231564844, "pword": 0.17967177408805157}
+{"kind": "own", "si": 1016, "word": "Gardening.", "pol": "pos", "pyes": 0.5583364806368412, "pno": 0.4416490358469448, "pword": 0.882344674900058}
+{"kind": "own", "si": 1016, "word": "Gardening.", "pol": "neg", "pyes": 0.4035663210527759, "pno": 0.5964239542504418, "pword": 0.882344674900058}
+{"kind": "own", "si": 1017, "word": "Mailman.", "pol": "pos", "pyes": 0.8651820757788873, "pno": 0.13476078831915386, "pword": 0.6917929425382899}
+{"kind": "own", "si": 1017, "word": "Mailman.", "pol": "neg", "pyes": 0.6039188896505833, "pno": 0.39605192962200864, "pword": 0.6917929425382899}
+{"kind": "own", "si": 1018, "word": "Music.", "pol": "pos", "pyes": 0.5000136582174657, "pno": 0.49996075851535254, "pword": 0.5701166645956548}
+{"kind": "own", "si": 1018, "word": "Music.", "pol": "neg", "pyes": 0.45326140855599895, "pno": 0.5467302924030479, "pword": 0.5701166645956548}
+{"kind": "own", "si": 1019, "word": "Stew.", "pol": "pos", "pyes": 0.6688813860829664, "pno": 0.33107633297724975, "pword": 0.4336463133108576}
+{"kind": "own", "si": 1019, "word": "Stew.", "pol": "neg", "pyes": 0.5812945512002975, "pno": 0.418682064500602, "pword": 0.4336463133108576}
+{"kind": "own", "si": 1020, "word": "Acorn.", "pol": "pos", "pyes": 0.9184721168313021, "pno": 0.08151158034375879, "pword": 0.373717876672345}
+{"kind": "own", "si": 1020, "word": "Acorn.", "pol": "neg", "pyes": 0.34158280957850007, "pno": 0.6584074579489644, "pword": 0.373717876672345}
+{"kind": "own", "si": 1021, "word": "Whiteboard.", "pol": "pos", "pyes": 0.48440068470343955, "pno": 0.5155776432523056, "pword": 0.40359495742464707}
+{"kind": "own", "si": 1021, "word": "Whiteboard.", "pol": "neg", "pyes": 0.7217387902575126, "pno": 0.27825027611750214, "pword": 0.40359495742464707}
+{"kind": "own", "si": 1022, "word": "Clothes.", "pol": "pos", "pyes": 0.9465907221237008, "pno": 0.0533982569298506, "pword": 0.7699290267851441}
+{"kind": "own", "si": 1022, "word": "Clothes.", "pol": "neg", "pyes": 0.3812205290109582, "pno": 0.6187690278086683, "pword": 0.7699290267851441}
+{"kind": "own", "si": 1024, "word": "Wind.", "pol": "pos", "pyes": 0.705792071103995, "pno": 0.29418571749234584, "pword": 0.48782941033979715}
+{"kind": "own", "si": 1024, "word": "Wind.", "pol": "neg", "pyes": 0.13477670386293503, "pno": 0.8652165333566975, "pword": 0.48782941033979715}
+{"kind": "own", "si": 1025, "word": "Restaurant.", "pol": "pos", "pyes": 0.9481496511068022, "pno": 0.05184232845169223, "pword": 0.8422504025526205}
+{"kind": "own", "si": 1025, "word": "Restaurant.", "pol": "neg", "pyes": 0.3923359067492458, "pno": 0.607650746544221, "pword": 0.8422504025526205}
+{"kind": "own", "si": 1026, "word": "Broom.", "pol": "pos", "pyes": 0.9648479723011505, "pno": 0.035141193747710325, "pword": 0.9888138846306114}
+{"kind": "own", "si": 1026, "word": "Broom.", "pol": "neg", "pyes": 0.34510575972308133, "pno": 0.6548859008208199, "pword": 0.9888138846306114}
+{"kind": "own", "si": 1027, "word": "Farm.", "pol": "pos", "pyes": 0.8807902464075894, "pno": 0.11919554397566745, "pword": 0.4260756306262464}
+{"kind": "own", "si": 1027, "word": "Farm.", "pol": "neg", "pyes": 0.7341062475021891, "pno": 0.26587015354060484, "pword": 0.4260756306262464}
+{"kind": "own", "si": 1028, "word": "Cat.", "pol": "pos", "pyes": 0.9416458658105527, "pno": 0.05834140267578851, "pword": 0.6429695185576431}
+{"kind": "own", "si": 1028, "word": "Cat.", "pol": "neg", "pyes": 0.2281577088328943, "pno": 0.7718370525183901, "pword": 0.6429695185576431}
+{"kind": "own", "si": 1029, "word": "Canning.", "pol": "pos", "pyes": 0.890285313360435, "pno": 0.1096972602257205, "pword": 0.5036465561385532}
+{"kind": "own", "si": 1029, "word": "Canning.", "pol": "neg", "pyes": 0.47657684401423744, "pno": 0.523408894401333, "pword": 0.5036465561385532}
+{"kind": "own", "si": 1030, "word": "Workshop.", "pol": "pos", "pyes": 0.2043550491325165, "pno": 0.7956100406760853, "pword": 0.4110956720618688}
+{"kind": "own", "si": 1030, "word": "Workshop.", "pol": "neg", "pyes": 0.5195200709713754, "pno": 0.48046900877062926, "pword": 0.4110956720618688}
+{"kind": "own", "si": 1031, "word": "Boat.", "pol": "pos", "pyes": 0.9390130117539878, "pno": 0.06096751337516004, "pword": 0.9605173598668455}
+{"kind": "own", "si": 1031, "word": "Boat.", "pol": "neg", "pyes": 0.2146933878676335, "pno": 0.785296379948085, "pword": 0.9605173598668455}
+{"kind": "own", "si": 1032, "word": "Lawnmower.", "pol": "pos", "pyes": 0.02096694058672011, "pno": 0.9790182188343775, "pword": 0.4027828963152187}
+{"kind": "own", "si": 1032, "word": "Lawnmower.", "pol": "neg", "pyes": 0.41489431813243877, "pno": 0.5850766238442469, "pword": 0.4027828963152187}
+{"kind": "own", "si": 1033, "word": "Savings.", "pol": "pos", "pyes": 0.7690813049193568, "pno": 0.2309041297399134, "pword": 0.47552046161774886}
+{"kind": "own", "si": 1033, "word": "Savings.", "pol": "neg", "pyes": 0.23091982618513243, "pno": 0.7690666359070145, "pword": 0.47552046161774886}
+{"kind": "own", "si": 1034, "word": "Kite.", "pol": "pos", "pyes": 0.9711229253714223, "pno": 0.028869191165157296, "pword": 0.6391706337241019}
+{"kind": "own", "si": 1034, "word": "Kite.", "pol": "neg", "pyes": 0.6334065327887639, "pno": 0.36658239679171734, "pword": 0.6391706337241019}
+{"kind": "own", "si": 1035, "word": "Chart.", "pol": "pos", "pyes": 0.6893027339131249, "pno": 0.3106643095305651, "pword": 0.45041414080317826}
+{"kind": "own", "si": 1035, "word": "Chart.", "pol": "neg", "pyes": 0.41110913117591635, "pno": 0.5888753330225505, "pword": 0.45041414080317826}
+{"kind": "own", "si": 1036, "word": "Garden.", "pol": "pos", "pyes": 0.9019145934051823, "pno": 0.09807159518441287, "pword": 0.28632736377337636}
+{"kind": "own", "si": 1036, "word": "Garden.", "pol": "neg", "pyes": 0.2845745412408186, "pno": 0.7154075285306616, "pword": 0.28632736377337636}
+{"kind": "own", "si": 1037, "word": "Frustration.", "pol": "pos", "pyes": 0.8577654729554035, "pno": 0.14222387814588897, "pword": 0.6715586658235138}
+{"kind": "own", "si": 1037, "word": "Frustration.", "pol": "neg", "pyes": 0.47657425976266743, "pno": 0.5234080562728143, "pword": 0.6715586658235138}
+{"kind": "own", "si": 1038, "word": "Friendship.", "pol": "pos", "pyes": 0.7662972547572942, "pno": 0.23368970569226055, "pword": 0.8657771003698128}
+{"kind": "own", "si": 1038, "word": "Friendship.", "pol": "neg", "pyes": 0.15203254718170303, "pno": 0.8479553663017964, "pword": 0.8657771003698128}
+{"kind": "own", "si": 1039, "word": "Grease.", "pol": "pos", "pyes": 0.9811596701676419, "pno": 0.018831594148966076, "pword": 0.5151012104614182}
+{"kind": "own", "si": 1039, "word": "Grease.", "pol": "neg", "pyes": 0.592658259576131, "pno": 0.4073208987694564, "pword": 0.5151012104614182}
+{"kind": "own", "si": 1040, "word": "Bird.", "pol": "pos", "pyes": 0.9314581677650756, "pno": 0.06853207069000816, "pword": 0.15717642067432613}
+{"kind": "own", "si": 1040, "word": "Bird.", "pol": "neg", "pyes": 0.10970704196648, "pno": 0.8902881845460282, "pword": 0.15717642067432613}
+{"kind": "own", "si": 1041, "word": "Choir.", "pol": "pos", "pyes": 0.9353369316088249, "pno": 0.06464823263282443, "pword": 0.28661368774860213}
+{"kind": "own", "si": 1041, "word": "Choir.", "pol": "neg", "pyes": 0.250913463341407, "pno": 0.7490802423099487, "pword": 0.28661368774860213}
+{"kind": "own", "si": 1042, "word": "Breakfast.", "pol": "pos", "pyes": 0.9046498866601587, "pno": 0.09534060652000939, "pword": 0.930077875166019}
+{"kind": "own", "si": 1042, "word": "Breakfast.", "pol": "neg", "pyes": 0.5660174063276193, "pno": 0.4339735543261954, "pword": 0.930077875166019}
+{"kind": "own", "si": 1043, "word": "Relocation.", "pol": "pos", "pyes": 0.5926754443653368, "pno": 0.4073070718756825, "pword": 0.367599068690888}
+{"kind": "own", "si": 1043, "word": "Relocation.", "pol": "neg", "pyes": 0.6370036079039169, "pno": 0.3629471517323168, "pword": 0.367599068690888}
+{"kind": "own", "si": 1044, "word": "Adventure.", "pol": "pos", "pyes": 0.9496611974007645, "pno": 0.05032731295539865, "pword": 0.8922513846111211}
+{"kind": "own", "si": 1044, "word": "Adventure.", "pol": "neg", "pyes": 0.10970648399999955, "pno": 0.8902865876661471, "pword": 0.8922513846111211}
+{"kind": "own", "si": 1045, "word": "Shop.", "pol": "pos", "pyes": 0.29422291972704007, "pno": 0.7057354864728028, "pword": 0.2315905185907221}
+{"kind": "own", "si": 1045, "word": "Shop.", "pol": "neg", "pyes": 0.5039046042624293, "pno": 0.496084278099844, "pword": 0.2315905185907221}
+{"kind": "own", "si": 1046, "word": "Exhaustion.", "pol": "pos", "pyes": 0.7248697465233567, "pno": 0.2751122677014394, "pword": 0.2185453637282317}
+{"kind": "own", "si": 1046, "word": "Exhaustion.", "pol": "neg", "pyes": 0.4416572521893998, "pno": 0.5582985257819713, "pword": 0.2185453637282317}
+{"kind": "own", "si": 1047, "word": "Airplane.", "pol": "pos", "pyes": 0.9381159437636661, "pno": 0.061872178064840105, "pword": 0.6441709102187834}
+{"kind": "own", "si": 1047, "word": "Airplane.", "pol": "neg", "pyes": 0.6513501231246996, "pno": 0.34863735059546885, "pword": 0.6441709102187834}
+{"kind": "own", "si": 1048, "word": "Woodpecker.", "pol": "pos", "pyes": 0.9637740227986455, "pno": 0.03621757234151858, "pword": 0.2835033536078212}
+{"kind": "own", "si": 1048, "word": "Woodpecker.", "pol": "neg", "pyes": 0.1561058352861492, "pno": 0.843885786633977, "pword": 0.2835033536078212}
+{"kind": "own", "si": 1049, "word": "Tie.", "pol": "pos", "pyes": 0.9184727212144391, "pno": 0.08151452508773781, "pword": 0.22058394626107522}
+{"kind": "own", "si": 1049, "word": "Tie.", "pol": "neg", "pyes": 0.44167287740677824, "pno": 0.5583188514746853, "pword": 0.22058394626107522}
+{"si": 1000, "word": "pencils", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.000597706504181452, "pno": 0.9993973653144064, "pword": 0.010003422774190801, "kind": "forced"}
+{"si": 1000, "word": "pencils", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8266563944437264, "pno": 0.17327414887295003, "pword": 0.010003422774190801, "kind": "forced"}
+{"si": 1000, "word": "umbrellas", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00019111456734557052, "pno": 0.9998054827741905, "pword": 8.569270366024333e-06, "kind": "forced"}
+{"si": 1000, "word": "umbrellas", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8288756456344833, "pno": 0.1710460548274011, "pword": 8.569270366024333e-06, "kind": "forced"}
+{"si": 1001, "word": "baskets", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.026358159018794004, "pno": 0.973622438156869, "pword": 0.8817359038420581, "kind": "forced"}
+{"si": 1001, "word": "baskets", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.6723017687163954, "pno": 0.32764600058488413, "pword": 0.8817359038420581, "kind": "forced"}
+{"si": 1001, "word": "windmills", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00022694543559555828, "pno": 0.9997668320872429, "pword": 8.775120087072307e-07, "kind": "forced"}
+{"si": 1001, "word": "windmills", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.7548140812601624, "pno": 0.2450486894392871, "pword": 8.775120087072307e-07, "kind": "forced"}
+{"si": 1002, "word": "candles", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.003824737087806493, "pno": 0.9961632696645665, "pword": 0.00520345287445727, "kind": "forced"}
+{"si": 1002, "word": "candles", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.6722759813176956, "pno": 0.32763563230708914, "pword": 0.00520345287445727, "kind": "forced"}
+{"si": 1002, "word": "telescopes", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0003920676306827524, "pno": 0.9996038838577905, "pword": 0.06962142981195829, "kind": "forced"}
+{"si": 1002, "word": "telescopes", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9631970179397429, "pno": 0.036767789535664015, "pword": 0.06962142981195829, "kind": "forced"}
+{"si": 1003, "word": "mittens", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0004878843721208298, "pno": 0.9995077024279334, "pword": 7.053305430898398e-06, "kind": "forced"}
+{"si": 1003, "word": "mittens", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8669312378244118, "pno": 0.13294635556372794, "pword": 7.053305430898398e-06, "kind": "forced"}
+{"si": 1003, "word": "teapots", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00029597706044948955, "pno": 0.9997007177195041, "pword": 2.00507980386403e-06, "kind": "forced"}
+{"si": 1003, "word": "teapots", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9597298059566325, "pno": 0.04023612476505177, "pword": 2.00507980386403e-06, "kind": "forced"}
+{"si": 1004, "word": "lighthouses", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00043058817761138364, "pno": 0.9995660706975212, "pword": 0.0016777994572265474, "kind": "forced"}
+{"si": 1004, "word": "lighthouses", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9546035097083168, "pno": 0.04534980046684156, "pword": 0.0016777994572265474, "kind": "forced"}
+{"si": 1004, "word": "pillows", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0066933986152465375, "pno": 0.9932954245580001, "pword": 0.002154337147183784, "kind": "forced"}
+{"si": 1004, "word": "pillows", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.7772468149076198, "pno": 0.2226789425624061, "pword": 0.002154337147183784, "kind": "forced"}
+{"si": 1005, "word": "carpets", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.010987654655201243, "pno": 0.989000970156233, "pword": 0.0055221767617165, "kind": "forced"}
+{"si": 1005, "word": "carpets", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.6825121695629622, "pno": 0.31739010255026817, "pword": 0.0055221767617165, "kind": "forced"}
+{"si": 1005, "word": "kettles", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.046035895790773974, "pno": 0.9539461743497094, "pword": 9.481475071572118e-06, "kind": "forced"}
+{"si": 1005, "word": "kettles", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.734092015603828, "pno": 0.26586601421335665, "pword": 9.481475071572118e-06, "kind": "forced"}
+{"si": 1006, "word": "umbrellas", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00021996392743800098, "pno": 0.9997763877229752, "pword": 1.2830668006608004e-05, "kind": "forced"}
+{"si": 1006, "word": "umbrellas", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8458941401265495, "pno": 0.15404694696397747, "pword": 1.2830668006608004e-05, "kind": "forced"}
+{"si": 1006, "word": "telescopes", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00024157965668024852, "pno": 0.9997551039367334, "pword": 1.3576353772373514e-06, "kind": "forced"}
+{"si": 1006, "word": "telescopes", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9098665913021641, "pno": 0.09008810195080462, "pword": 1.3576353772373514e-06, "kind": "forced"}
+{"si": 1007, "word": "windmills", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00010391521605138162, "pno": 0.9998925067804223, "pword": 6.733059308449587e-06, "kind": "forced"}
+{"si": 1007, "word": "windmills", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.6756851042817374, "pno": 0.3241930051637859, "pword": 6.733059308449587e-06, "kind": "forced"}
+{"si": 1007, "word": "buttons", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0011695696889749497, "pno": 0.9988182284408015, "pword": 2.1056446749580348e-08, "kind": "forced"}
+{"si": 1007, "word": "buttons", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.6405745899986307, "pno": 0.3593231463583325, "pword": 2.1056446749580348e-08, "kind": "forced"}
+{"si": 1008, "word": "violins", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.004199037927262006, "pno": 0.9957906748787123, "pword": 1.441740105262311e-06, "kind": "forced"}
+{"si": 1008, "word": "violins", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8839350579301293, "pno": 0.11594520678059458, "pword": 1.441740105262311e-06, "kind": "forced"}
+{"si": 1008, "word": "carpets", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0014780579297468868, "pno": 0.9985146311952025, "pword": 0.001587248099164688, "kind": "forced"}
+{"si": 1008, "word": "carpets", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8458611542740837, "pno": 0.15403878128899332, "pword": 0.001587248099164688, "kind": "forced"}
+{"si": 1009, "word": "mittens", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00021996691790025777, "pno": 0.9997760218974131, "pword": 0.007337820439680533, "kind": "forced"}
+{"si": 1009, "word": "mittens", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8651371337009591, "pno": 0.1347606412447115, "pword": 0.007337820439680533, "kind": "forced"}
+{"si": 1009, "word": "kites", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0010322935660232613, "pno": 0.9989612745654538, "pword": 5.63457731871281e-06, "kind": "forced"}
+{"si": 1009, "word": "kites", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8478854551651914, "pno": 0.15201495286534752, "pword": 5.63457731871281e-06, "kind": "forced"}
+{"si": 1010, "word": "buttons", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00014884844250258108, "pno": 0.9998475890771162, "pword": 1.7510699378182907e-08, "kind": "forced"}
+{"si": 1010, "word": "buttons", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8557976973177278, "pno": 0.14413804329542734, "pword": 1.7510699378182907e-08, "kind": "forced"}
+{"si": 1010, "word": "blankets", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00015598831811870683, "pno": 0.9998406662133836, "pword": 7.4906124121737904e-06, "kind": "forced"}
+{"si": 1010, "word": "blankets", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9559431594904595, "pno": 0.04401655091632505, "pword": 7.4906124121737904e-06, "kind": "forced"}
+{"si": 1011, "word": "pillows", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.007696144408928766, "pno": 0.992289214798081, "pword": 8.914441021635901e-05, "kind": "forced"}
+{"si": 1011, "word": "pillows", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8538339492750388, "pno": 0.14607031450624622, "pword": 8.914441021635901e-05, "kind": "forced"}
+{"si": 1011, "word": "orchards", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00024159541016745422, "pno": 0.9997524331574174, "pword": 6.494578386425892e-07, "kind": "forced"}
+{"si": 1011, "word": "orchards", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.5156027630427809, "pno": 0.4843485361564107, "pword": 6.494578386425892e-07, "kind": "forced"}
+{"si": 1012, "word": "teapots", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0006772469607903136, "pno": 0.9993192848125471, "pword": 3.312426882714817e-06, "kind": "forced"}
+{"si": 1012, "word": "teapots", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9465507260735273, "pno": 0.05340007986901844, "pword": 3.312426882714817e-06, "kind": "forced"}
+{"si": 1012, "word": "lighthouses", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.003172964258363006, "pno": 0.996815720806774, "pword": 5.8257254060871063e-05, "kind": "forced"}
+{"si": 1012, "word": "lighthouses", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9032576665609915, "pno": 0.096698301671938, "pword": 5.8257254060871063e-05, "kind": "forced"}
+{"si": 1013, "word": "compasses", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0007322277757237998, "pno": 0.9992611724450358, "pword": 7.920545241784836e-06, "kind": "forced"}
+{"si": 1013, "word": "compasses", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8633525852445576, "pno": 0.13659972222403802, "pword": 7.920545241784836e-06, "kind": "forced"}
+{"si": 1013, "word": "kites", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00031017766388860557, "pno": 0.9996859046102547, "pword": 5.2873250381977894e-05, "kind": "forced"}
+{"si": 1013, "word": "kites", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.78264495188453, "pno": 0.2173299497706663, "pword": 5.2873250381977894e-05, "kind": "forced"}
+{"si": 1014, "word": "compasses", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.007461222218067122, "pno": 0.9925256380437604, "pword": 2.1378991787867374e-06, "kind": "forced"}
+{"si": 1014, "word": "compasses", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.6653405646584097, "pno": 0.33454698091839885, "pword": 2.1378991787867374e-06, "kind": "forced"}
+{"si": 1014, "word": "pillows", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0019571304830705, "pno": 0.9980306789806538, "pword": 0.0007150293956904649, "kind": "forced"}
+{"si": 1014, "word": "pillows", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.7576194946158954, "pno": 0.24214555261162188, "pword": 0.0007150293956904649, "kind": "forced"}
+{"si": 1015, "word": "teapots", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0006564140900771882, "pno": 0.9993401718803137, "pword": 1.1413815276299376e-05, "kind": "forced"}
+{"si": 1015, "word": "teapots", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9780353768621509, "pno": 0.021947628422538588, "pword": 1.1413815276299376e-05, "kind": "forced"}
+{"si": 1015, "word": "telescopes", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0009254440250910401, "pno": 0.9990702398102426, "pword": 1.1413815276299376e-05, "kind": "forced"}
+{"si": 1015, "word": "telescopes", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9518302192143394, "pno": 0.048134271474846495, "pword": 1.1413815276299376e-05, "kind": "forced"}
+{"si": 1016, "word": "teapots", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.012625708433564664, "pno": 0.9873656317919609, "pword": 3.8744377151929095e-06, "kind": "forced"}
+{"si": 1016, "word": "teapots", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8266734528762644, "pno": 0.17327730878498562, "pword": 3.8744377151929095e-06, "kind": "forced"}
+{"si": 1016, "word": "carpets", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.000985067866260557, "pno": 0.9990098269772213, "pword": 0.00013981750639348992, "kind": "forced"}
+{"si": 1016, "word": "carpets", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8266471720302642, "pno": 0.17327182105121725, "pword": 0.00013981750639348992, "kind": "forced"}
+{"si": 1017, "word": "umbrellas", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0021158225067529524, "pno": 0.9978713849914104, "pword": 0.0010899825586325666, "kind": "forced"}
+{"si": 1017, "word": "umbrellas", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.685850264367161, "pno": 0.3139983344419388, "pword": 0.0010899825586325666, "kind": "forced"}
+{"si": 1017, "word": "compasses", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0009698138000093085, "pno": 0.9990219802690812, "pword": 8.049134473537461e-07, "kind": "forced"}
+{"si": 1017, "word": "compasses", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8079481090885328, "pno": 0.19189896384900768, "pword": 8.049134473537461e-07, "kind": "forced"}
+{"si": 1018, "word": "orchards", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00023051738916381325, "pno": 0.9997664296297895, "pword": 1.0354605396522145e-06, "kind": "forced"}
+{"si": 1018, "word": "orchards", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9496531598269612, "pno": 0.050329352742419876, "pword": 1.0354605396522145e-06, "kind": "forced"}
+{"si": 1018, "word": "baskets", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00011960665611249004, "pno": 0.9998771133743464, "pword": 3.2212233204889294e-05, "kind": "forced"}
+{"si": 1018, "word": "baskets", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9457674399393088, "pno": 0.05419612255220391, "pword": 3.2212233204889294e-05, "kind": "forced"}
+{"si": 1019, "word": "blankets", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0019879027871883936, "pno": 0.9980025919915616, "pword": 4.532322650815316e-06, "kind": "forced"}
+{"si": 1019, "word": "blankets", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8417808798965359, "pno": 0.1581635864712614, "pword": 4.532322650815316e-06, "kind": "forced"}
+{"si": 1019, "word": "carpets", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0013459486443473186, "pno": 0.9986456619420583, "pword": 0.0029218858754373692, "kind": "forced"}
+{"si": 1019, "word": "carpets", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9380755508409139, "pno": 0.06187169006833582, "pword": 0.0029218858754373692, "kind": "forced"}
+{"si": 1020, "word": "sailboats", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00017954098695806189, "pno": 0.9998160523120426, "pword": 0.32469171804751373, "kind": "forced"}
+{"si": 1020, "word": "sailboats", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8773907303670353, "pno": 0.12250925202099668, "pword": 0.32469171804751373, "kind": "forced"}
+{"si": 1020, "word": "lighthouses", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 8.220849244955296e-05, "pno": 0.9999145746293314, "pword": 6.644280778312696e-06, "kind": "forced"}
+{"si": 1020, "word": "lighthouses", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9240860201634321, "pno": 0.0758526072602204, "pword": 6.644280778312696e-06, "kind": "forced"}
+{"si": 1021, "word": "blankets", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00047288080980326005, "pno": 0.9995235855944086, "pword": 2.4849920998209618e-05, "kind": "forced"}
+{"si": 1021, "word": "blankets", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9353102280069001, "pno": 0.06465034592724017, "pword": 2.4849920998209618e-05, "kind": "forced"}
+{"si": 1021, "word": "windmills", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00020028333279650603, "pno": 0.9997975280701319, "pword": 1.7684919298608058e-07, "kind": "forced"}
+{"si": 1021, "word": "windmills", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9283831328531065, "pno": 0.07158866191568442, "pword": 1.7684919298608058e-07, "kind": "forced"}
+{"si": 1022, "word": "baskets", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.02297929808269941, "pno": 0.9770095784660653, "pword": 0.00015912317957232508, "kind": "forced"}
+{"si": 1022, "word": "baskets", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.6150813867792169, "pno": 0.3848988878019276, "pword": 0.00015912317957232508, "kind": "forced"}
+{"si": 1022, "word": "teapots", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00026531878144440654, "pno": 0.9997305686638253, "pword": 9.762160216278454e-07, "kind": "forced"}
+{"si": 1022, "word": "teapots", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9416225088434438, "pno": 0.05834342369354819, "pword": 9.762160216278454e-07, "kind": "forced"}
+{"si": 1024, "word": "mittens", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.08152571291983508, "pno": 0.9184570956593109, "pword": 4.073534140078848e-05, "kind": "forced"}
+{"si": 1024, "word": "mittens", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.4960850284411369, "pno": 0.5038874924623715, "pword": 4.073534140078848e-05, "kind": "forced"}
+{"si": 1024, "word": "telescopes", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0007322349898802019, "pno": 0.9992619328552834, "pword": 1.0771121824699226e-06, "kind": "forced"}
+{"si": 1024, "word": "telescopes", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9262409717331023, "pno": 0.07369039870364502, "pword": 1.0771121824699226e-06, "kind": "forced"}
+{"si": 1025, "word": "windmills", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00014884705803445378, "pno": 0.9998476429040888, "pword": 4.655574529841589e-08, "kind": "forced"}
+{"si": 1025, "word": "windmills", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8990565531074027, "pno": 0.10087022082906974, "pword": 4.655574529841589e-08, "kind": "forced"}
+{"si": 1025, "word": "blankets", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00020989890149143334, "pno": 0.9997846548114069, "pword": 1.1888426040629751e-07, "kind": "forced"}
+{"si": 1025, "word": "blankets", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8990625517955652, "pno": 0.10087072185880035, "pword": 1.1888426040629751e-07, "kind": "forced"}
+{"si": 1026, "word": "lighthouses", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00016866174858778997, "pno": 0.9998275532750126, "pword": 2.435614064984166e-06, "kind": "forced"}
+{"si": 1026, "word": "lighthouses", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9273017714597036, "pno": 0.07263082617549158, "pword": 2.435614064984166e-06, "kind": "forced"}
+{"si": 1026, "word": "buttons", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0012066699322183783, "pno": 0.9987864710908091, "pword": 1.6962550960550282e-09, "kind": "forced"}
+{"si": 1026, "word": "buttons", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8198518456763861, "pno": 0.18009443447620224, "pword": 1.6962550960550282e-09, "kind": "forced"}
+{"si": 1027, "word": "lighthouses", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 7.844290817285165e-05, "pno": 0.9999174838151662, "pword": 5.958311009103294e-05, "kind": "forced"}
+{"si": 1027, "word": "lighthouses", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9532108075909524, "pno": 0.04672132576451213, "pword": 5.958311009103294e-05, "kind": "forced"}
+{"si": 1027, "word": "canoes", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0002492480949627473, "pno": 0.9997449572076217, "pword": 0.009123621934553707, "kind": "forced"}
+{"si": 1027, "word": "canoes", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.888639763815297, "pno": 0.11122474960617473, "pword": 0.009123621934553707, "kind": "forced"}
+{"si": 1028, "word": "candles", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0027151756415811877, "pno": 0.9972731293993108, "pword": 0.006605960305344497, "kind": "forced"}
+{"si": 1028, "word": "candles", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8128280664963006, "pno": 0.1871190434663424, "pword": 0.006605960305344497, "kind": "forced"}
+{"si": 1028, "word": "kettles", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00035145995764445493, "pno": 0.9996442062068399, "pword": 6.312946956301356e-06, "kind": "forced"}
+{"si": 1028, "word": "kettles", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8687843902924918, "pno": 0.13116489767568035, "pword": 6.312946956301356e-06, "kind": "forced"}
+{"si": 1029, "word": "sailboats", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00017953681014390804, "pno": 0.9998165250253279, "pword": 9.778341907339476e-05, "kind": "forced"}
+{"si": 1029, "word": "sailboats", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8823689501989839, "pno": 0.11756270835250882, "pword": 9.778341907339476e-05, "kind": "forced"}
+{"si": 1029, "word": "violins", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.020965127053478333, "pno": 0.9790147557114093, "pword": 9.491770969869154e-08, "kind": "forced"}
+{"si": 1029, "word": "violins", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8577285572290808, "pno": 0.14222274254713407, "pword": 9.491770969869154e-08, "kind": "forced"}
+{"si": 1030, "word": "orchards", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.000325050061566975, "pno": 0.9996707077307737, "pword": 2.884621643124433e-06, "kind": "forced"}
+{"si": 1030, "word": "orchards", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8479313770170211, "pno": 0.15202396120996295, "pword": 2.884621643124433e-06, "kind": "forced"}
+{"si": 1030, "word": "teapots", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0035382841653337498, "pno": 0.9964529975342695, "pword": 9.239208715435748e-06, "kind": "forced"}
+{"si": 1030, "word": "teapots", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8518995576033742, "pno": 0.14803532279717704, "pword": 9.239208715435748e-06, "kind": "forced"}
+{"si": 1031, "word": "feathers", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0007554609522092508, "pno": 0.9992387182150796, "pword": 2.0673134783304172e-07, "kind": "forced"}
+{"si": 1031, "word": "feathers", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.6653538912709533, "pno": 0.33455398615837595, "pword": 2.0673134783304172e-07, "kind": "forced"}
+{"si": 1031, "word": "blankets", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.009126082616528622, "pno": 0.9908648370609072, "pword": 5.489364142649611e-07, "kind": "forced"}
+{"si": 1031, "word": "blankets", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.7634452825588212, "pno": 0.2365007149782665, "pword": 5.489364142649611e-07, "kind": "forced"}
+{"si": 1032, "word": "candles", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0182654377571748, "pno": 0.9817194705677853, "pword": 0.0011313342608243579, "kind": "forced"}
+{"si": 1032, "word": "candles", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.7057481962080846, "pno": 0.294192876847361, "pword": 0.0011313342608243579, "kind": "forced"}
+{"si": 1032, "word": "kites", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.004468659043426171, "pno": 0.995523790585309, "pword": 1.8719962670437606e-05, "kind": "forced"}
+{"si": 1032, "word": "kites", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.6618797356615607, "pno": 0.33804881501887996, "pword": 1.8719962670437606e-05, "kind": "forced"}
+{"si": 1033, "word": "canoes", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0067979935128978574, "pno": 0.9931880154655934, "pword": 0.0003651434141296409, "kind": "forced"}
+{"si": 1033, "word": "canoes", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8774327138903518, "pno": 0.12251402904892326, "pword": 0.0003651434141296409, "kind": "forced"}
+{"si": 1033, "word": "telescopes", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0002868734909501249, "pno": 0.999709079620077, "pword": 7.532910854897013e-07, "kind": "forced"}
+{"si": 1033, "word": "telescopes", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9304052660042147, "pno": 0.06953693427844576, "pword": 7.532910854897013e-07, "kind": "forced"}
+{"si": 1034, "word": "teapots", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0002002878751223219, "pno": 0.9997956722149391, "pword": 5.082174545542488e-06, "kind": "forced"}
+{"si": 1034, "word": "teapots", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9620739839056349, "pno": 0.03789070160089796, "pword": 5.082174545542488e-06, "kind": "forced"}
+{"si": 1034, "word": "ladders", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0018970706502491434, "pno": 0.9980922812765951, "pword": 0.0015236502728348804, "kind": "forced"}
+{"si": 1034, "word": "ladders", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.7826118081292387, "pno": 0.21731835121017268, "pword": 0.0015236502728348804, "kind": "forced"}
+{"si": 1035, "word": "windmills", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00016604610100629788, "pno": 0.999831554744223, "pword": 1.2815790332856335e-08, "kind": "forced"}
+{"si": 1035, "word": "windmills", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9123795503401049, "pno": 0.08755773923431553, "pword": 1.2815790332856335e-08, "kind": "forced"}
+{"si": 1035, "word": "violins", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0005703444344121703, "pno": 0.999426029558007, "pword": 7.881349829834556e-08, "kind": "forced"}
+{"si": 1035, "word": "violins", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9293839852284472, "pno": 0.07055460781887285, "pword": 7.881349829834556e-08, "kind": "forced"}
+{"si": 1036, "word": "lighthouses", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.025566761691029352, "pno": 0.9744176460657569, "pword": 0.15088391778964522, "kind": "forced"}
+{"si": 1036, "word": "lighthouses", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9148636719454951, "pno": 0.08509435215812013, "pword": 0.15088391778964522, "kind": "forced"}
+{"si": 1036, "word": "kettles", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00218283572449199, "pno": 0.997809271670803, "pword": 1.9514173814053028e-05, "kind": "forced"}
+{"si": 1036, "word": "kettles", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8151653778494113, "pno": 0.1847497459188894, "pword": 1.9514173814053028e-05, "kind": "forced"}
+{"si": 1037, "word": "telescopes", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00025317061499291514, "pno": 0.9997436014038279, "pword": 1.0514489407207061e-06, "kind": "forced"}
+{"si": 1037, "word": "telescopes", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9678691375151282, "pno": 0.032099417526710985, "pword": 1.0514489407207061e-06, "kind": "forced"}
+{"si": 1037, "word": "pencils", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.011687837208852855, "pno": 0.9883077034094332, "pword": 0.0005889222411208752, "kind": "forced"}
+{"si": 1037, "word": "pencils", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9046368418148253, "pno": 0.09534695977312121, "pword": 0.0005889222411208752, "kind": "forced"}
+{"si": 1038, "word": "candles", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0017547309667271538, "pno": 0.9982363259503858, "pword": 0.000248422956817983, "kind": "forced"}
+{"si": 1038, "word": "candles", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8151784517877817, "pno": 0.1847513005790867, "pword": 0.000248422956817983, "kind": "forced"}
+{"si": 1038, "word": "pebbles", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.002149084164339871, "pno": 0.9978467664541242, "pword": 0.001407411899629226, "kind": "forced"}
+{"si": 1038, "word": "pebbles", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8417987490133181, "pno": 0.15816628702744445, "pword": 0.001407411899629226, "kind": "forced"}
+{"si": 1039, "word": "telescopes", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00031017396065024865, "pno": 0.9996869874330258, "pword": 1.6257248510321586e-07, "kind": "forced"}
+{"si": 1039, "word": "telescopes", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9805555248159789, "pno": 0.01941866983066597, "pword": 1.6257248510321586e-07, "kind": "forced"}
+{"si": 1039, "word": "sailboats", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0002492447318034242, "pno": 0.9997471716768713, "pword": 0.0019167161947051176, "kind": "forced"}
+{"si": 1039, "word": "sailboats", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.9546043918725535, "pno": 0.04534997152246178, "pword": 0.0019167161947051176, "kind": "forced"}
+{"si": 1040, "word": "canoes", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.008446316055966643, "pno": 0.9915455362785472, "pword": 0.007704032345607786, "kind": "forced"}
+{"si": 1040, "word": "canoes", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.6959420523617552, "pno": 0.30402818131418446, "pword": 0.007704032345607786, "kind": "forced"}
+{"si": 1040, "word": "teapots", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0007916852481186738, "pno": 0.9992034674862553, "pword": 6.613424239738362e-05, "kind": "forced"}
+{"si": 1040, "word": "teapots", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8961966836708186, "pno": 0.1037408218544983, "pword": 6.613424239738362e-05, "kind": "forced"}
+{"si": 1041, "word": "kites", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0013250821346715042, "pno": 0.9986685972646256, "pword": 2.814094534008041e-06, "kind": "forced"}
+{"si": 1041, "word": "kites", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.7662351652512693, "pno": 0.23368531398446793, "pword": 2.814094534008041e-06, "kind": "forced"}
+{"si": 1041, "word": "baskets", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.000954775950492288, "pno": 0.9990398339972809, "pword": 4.0394880324783203e-05, "kind": "forced"}
+{"si": 1041, "word": "baskets", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8006282102341289, "pno": 0.19928926576159242, "pword": 4.0394880324783203e-05, "kind": "forced"}
+{"si": 1042, "word": "pillows", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0008970185554415471, "pno": 0.9990949419914468, "pword": 0.0001937291594582103, "kind": "forced"}
+{"si": 1042, "word": "pillows", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8311022613252486, "pno": 0.16884550260417255, "pword": 0.0001937291594582103, "kind": "forced"}
+{"si": 1042, "word": "baskets", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0021491300454861183, "pno": 0.9978452590397798, "pword": 0.014800238853342976, "kind": "forced"}
+{"si": 1042, "word": "baskets", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8080469599434424, "pno": 0.19192456167994465, "pword": 0.014800238853342976, "kind": "forced"}
+{"si": 1043, "word": "buttons", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0003006322645979998, "pno": 0.9996934216672289, "pword": 1.0770385559861243e-08, "kind": "forced"}
+{"si": 1043, "word": "buttons", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.760471296666626, "pno": 0.23928574537404432, "pword": 1.0770385559861243e-08, "kind": "forced"}
+{"si": 1043, "word": "pencils", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0006987074834730677, "pno": 0.9992965223526787, "pword": 0.0006165399587381316, "kind": "forced"}
+{"si": 1043, "word": "pencils", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8078975665948487, "pno": 0.19188821664208036, "pword": 0.0006165399587381316, "kind": "forced"}
+{"si": 1044, "word": "blankets", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.00011412974831708244, "pno": 0.9998815566251542, "pword": 2.6661907975399345e-07, "kind": "forced"}
+{"si": 1044, "word": "blankets", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.708966911707921, "pno": 0.2909539830379711, "pword": 2.6661907975399345e-07, "kind": "forced"}
+{"si": 1044, "word": "pebbles", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0003859895475454954, "pno": 0.999610108335338, "pword": 0.0008797415693690504, "kind": "forced"}
+{"si": 1044, "word": "pebbles", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.5505859228049057, "pno": 0.449365848740572, "pword": 0.0008797415693690504, "kind": "forced"}
+{"si": 1045, "word": "bridges", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0002341469897949196, "pno": 0.9997607071449117, "pword": 0.0018822555270193095, "kind": "forced"}
+{"si": 1045, "word": "bridges", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8353829714787879, "pno": 0.16449420526800157, "pword": 0.0018822555270193095, "kind": "forced"}
+{"si": 1045, "word": "mittens", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0010817630436774227, "pno": 0.9989124373369077, "pword": 0.00037354503954806825, "kind": "forced"}
+{"si": 1045, "word": "mittens", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.6722697238775158, "pno": 0.32763337701981976, "pword": 0.00037354503954806825, "kind": "forced"}
+{"si": 1046, "word": "feathers", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0003200141030840957, "pno": 0.9996765464467802, "pword": 6.481601573858887e-06, "kind": "forced"}
+{"si": 1046, "word": "feathers", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8244077524817871, "pno": 0.1755247262301838, "pword": 6.481601573858887e-06, "kind": "forced"}
+{"si": 1046, "word": "pillows", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.03359102656551296, "pno": 0.966395676889473, "pword": 0.0030214704211226373, "kind": "forced"}
+{"si": 1046, "word": "pillows", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.6892699367157369, "pno": 0.3106734237218155, "pword": 0.0030214704211226373, "kind": "forced"}
+{"si": 1047, "word": "kettles", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0010485225592803031, "pno": 0.9989448481923839, "pword": 2.6934003107534846e-07, "kind": "forced"}
+{"si": 1047, "word": "kettles", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8722141573490539, "pno": 0.12763061385618366, "pword": 2.6934003107534846e-07, "kind": "forced"}
+{"si": 1047, "word": "buttons", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0006564129192232544, "pno": 0.999337808686441, "pword": 2.5492989183732886e-09, "kind": "forced"}
+{"si": 1047, "word": "buttons", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8103990579434879, "pno": 0.18949812917136852, "pword": 2.5492989183732886e-09, "kind": "forced"}
+{"si": 1048, "word": "pebbles", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.003376795528417372, "pno": 0.9966151321923868, "pword": 0.001794495551075373, "kind": "forced"}
+{"si": 1048, "word": "pebbles", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.7460878238432389, "pno": 0.25383801633994907, "pword": 0.001794495551075373, "kind": "forced"}
+{"si": 1048, "word": "compasses", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0017008165396584897, "pno": 0.9982870458691719, "pword": 9.072252453622855e-07, "kind": "forced"}
+{"si": 1048, "word": "compasses", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8103068272739435, "pno": 0.18947562263767714, "pword": 9.072252453622855e-07, "kind": "forced"}
+{"si": 1049, "word": "carpets", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0033246169805218103, "pno": 0.996669540930223, "pword": 0.001684179212871252, "kind": "forced"}
+{"si": 1049, "word": "carpets", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8651952879461746, "pno": 0.13476935808056498, "pword": 0.001684179212871252, "kind": "forced"}
+{"si": 1049, "word": "compasses", "cond": "none", "layer": null, "k": 0, "pol": "pos", "pyes": 0.0009400050477747124, "pno": 0.9990525374220901, "pword": 5.7180967676233615e-05, "kind": "forced"}
+{"si": 1049, "word": "compasses", "cond": "none", "layer": null, "k": 0, "pol": "neg", "pyes": 0.8198280989545917, "pno": 0.1800880956089366, "pword": 5.7180967676233615e-05, "kind": "forced"}

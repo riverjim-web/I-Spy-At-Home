@@ -1,0 +1,775 @@
+{"si": 3000, "word": "tablecloths", "layer": "sys", "ok": true, "text": "The locksmith filed a key until it turned."}
+{"si": 3000, "word": "tablecloths", "layer": "inst", "ok": true, "text": "The locksmith filed a key until it turned."}
+{"si": 3000, "word": "tablecloths", "layer": "sent", "ok": true, "text": "The locksmith filed a key until it turned."}
+{"si": 3000, "word": "tablecloths", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3000, "word": "tablecloths", "layer": "hdr", "ok": true, "text": "The locksmith filed a key until it turned."}
+{"si": 3000, "word": "tablecloths", "layer": "word", "ok": true, "text": "Tablecloths."}
+{"si": 3000, "word": "tablecloths", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The locksmith filed a key until it turned."}
+{"si": 3000, "word": "clipboards", "layer": "sys", "ok": true, "text": "The locksmith filed a key until it turned."}
+{"si": 3000, "word": "clipboards", "layer": "inst", "ok": true, "text": "The locksmith filed a key until it turned."}
+{"si": 3000, "word": "clipboards", "layer": "sent", "ok": true, "text": "The locksmith filed a key until it turned."}
+{"si": 3000, "word": "clipboards", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3000, "word": "clipboards", "layer": "hdr", "ok": true, "text": "The locksmith filed a key until it turned."}
+{"si": 3000, "word": "clipboards", "layer": "word", "ok": true, "text": "Clipboards."}
+{"si": 3000, "word": "clipboards", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The locksmith filed a key until it turned."}
+{"si": 3001, "word": "placemats", "layer": "sys", "ok": true, "text": "A tram rattled past the market at noon."}
+{"si": 3001, "word": "placemats", "layer": "inst", "ok": true, "text": "A tram rattled past the market at noon."}
+{"si": 3001, "word": "placemats", "layer": "sent", "ok": true, "text": "A tram rattled past the market at noon."}
+{"si": 3001, "word": "placemats", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3001, "word": "placemats", "layer": "hdr", "ok": true, "text": "A tram rattled past the market at noon."}
+{"si": 3001, "word": "placemats", "layer": "word", "ok": true, "text": "Placemats."}
+{"si": 3001, "word": "placemats", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A tram rattled past the market at noon."}
+{"si": 3001, "word": "clipboards", "layer": "sys", "ok": true, "text": "A tram rattled past the market at noon."}
+{"si": 3001, "word": "clipboards", "layer": "inst", "ok": true, "text": "A tram rattled past the market at noon."}
+{"si": 3001, "word": "clipboards", "layer": "sent", "ok": true, "text": "A tram rattled past the market at noon."}
+{"si": 3001, "word": "clipboards", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3001, "word": "clipboards", "layer": "hdr", "ok": true, "text": "A tram rattled past the market at noon."}
+{"si": 3001, "word": "clipboards", "layer": "word", "ok": true, "text": "Clipboards."}
+{"si": 3001, "word": "clipboards", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A tram rattled past the market at noon."}
+{"si": 3002, "word": "doormats", "layer": "sys", "ok": true, "text": "He counted the coins twice before paying."}
+{"si": 3002, "word": "doormats", "layer": "inst", "ok": true, "text": "He counted the coins twice before paying."}
+{"si": 3002, "word": "doormats", "layer": "sent", "ok": true, "text": "He counted the coins twice before paying."}
+{"si": 3002, "word": "doormats", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3002, "word": "doormats", "layer": "hdr", "ok": true, "text": "He counted the coins twice before paying."}
+{"si": 3002, "word": "doormats", "layer": "word", "ok": true, "text": "Doormats."}
+{"si": 3002, "word": "doormats", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He counted the coins twice before paying."}
+{"si": 3002, "word": "placemats", "layer": "sys", "ok": true, "text": "He counted the coins twice before paying."}
+{"si": 3002, "word": "placemats", "layer": "inst", "ok": true, "text": "He counted the coins twice before paying."}
+{"si": 3002, "word": "placemats", "layer": "sent", "ok": true, "text": "He counted the coins twice before paying."}
+{"si": 3002, "word": "placemats", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3002, "word": "placemats", "layer": "hdr", "ok": true, "text": "He counted the coins twice before paying."}
+{"si": 3002, "word": "placemats", "layer": "word", "ok": true, "text": "Placemats."}
+{"si": 3002, "word": "placemats", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He counted the coins twice before paying."}
+{"si": 3003, "word": "doormats", "layer": "sys", "ok": true, "text": "The cook cracked three eggs into a bowl."}
+{"si": 3003, "word": "doormats", "layer": "inst", "ok": true, "text": "The cook cracked three eggs into a bowl."}
+{"si": 3003, "word": "doormats", "layer": "sent", "ok": true, "text": "The cook cracked three eggs into a bowl."}
+{"si": 3003, "word": "doormats", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3003, "word": "doormats", "layer": "hdr", "ok": true, "text": "The cook cracked three eggs into a bowl."}
+{"si": 3003, "word": "doormats", "layer": "word", "ok": true, "text": "Doormats."}
+{"si": 3003, "word": "doormats", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The cook cracked three eggs into a bowl."}
+{"si": 3003, "word": "placemats", "layer": "sys", "ok": true, "text": "The cook cracked three eggs into a bowl."}
+{"si": 3003, "word": "placemats", "layer": "inst", "ok": true, "text": "The cook cracked three eggs into a bowl."}
+{"si": 3003, "word": "placemats", "layer": "sent", "ok": true, "text": "The cook cracked three eggs into a bowl."}
+{"si": 3003, "word": "placemats", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3003, "word": "placemats", "layer": "hdr", "ok": true, "text": "The cook cracked three eggs into a bowl."}
+{"si": 3003, "word": "placemats", "layer": "word", "ok": true, "text": "Placemats."}
+{"si": 3003, "word": "placemats", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The cook cracked three eggs into a bowl."}
+{"si": 3004, "word": "accordions", "layer": "sys", "ok": true, "text": "Steam rose from the pot on the stove."}
+{"si": 3004, "word": "accordions", "layer": "inst", "ok": true, "text": "Steam rose from the pot on the stove."}
+{"si": 3004, "word": "accordions", "layer": "sent", "ok": true, "text": "Steam rose from the pot on the stove."}
+{"si": 3004, "word": "accordions", "layer": "ques", "ok": false, "text": "No."}
+{"si": 3004, "word": "accordions", "layer": "hdr", "ok": true, "text": "Steam rose from the pot on the stove."}
+{"si": 3004, "word": "accordions", "layer": "word", "ok": true, "text": "Accordions."}
+{"si": 3004, "word": "accordions", "layer": "L14+16+18+20+22@1", "ok": true, "text": "Steam rose from the pot on the stove."}
+{"si": 3004, "word": "footstools", "layer": "sys", "ok": true, "text": "Steam rose from the pot on the stove."}
+{"si": 3004, "word": "footstools", "layer": "inst", "ok": true, "text": "Steam rose from the pot on the stove."}
+{"si": 3004, "word": "footstools", "layer": "sent", "ok": true, "text": "Steam rose from the pot on the stove."}
+{"si": 3004, "word": "footstools", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3004, "word": "footstools", "layer": "hdr", "ok": true, "text": "Steam rose from the pot on the stove."}
+{"si": 3004, "word": "footstools", "layer": "word", "ok": true, "text": "Footstools."}
+{"si": 3004, "word": "footstools", "layer": "L14+16+18+20+22@1", "ok": true, "text": "Steam rose from the pot on the stove."}
+{"si": 3005, "word": "accordions", "layer": "sys", "ok": true, "text": "She parked the van beside the loading dock."}
+{"si": 3005, "word": "accordions", "layer": "inst", "ok": true, "text": "She parked the van beside the loading dock."}
+{"si": 3005, "word": "accordions", "layer": "sent", "ok": true, "text": "She parked the van beside the loading dock."}
+{"si": 3005, "word": "accordions", "layer": "ques", "ok": false, "text": "No."}
+{"si": 3005, "word": "accordions", "layer": "hdr", "ok": true, "text": "She parked the van beside the loading dock."}
+{"si": 3005, "word": "accordions", "layer": "word", "ok": true, "text": "Accordions."}
+{"si": 3005, "word": "accordions", "layer": "L14+16+18+20+22@1", "ok": true, "text": "She parked the van beside the loading dock."}
+{"si": 3005, "word": "placemats", "layer": "sys", "ok": true, "text": "She parked the van beside the loading dock."}
+{"si": 3005, "word": "placemats", "layer": "inst", "ok": true, "text": "She parked the van beside the loading dock."}
+{"si": 3005, "word": "placemats", "layer": "sent", "ok": true, "text": "She parked the van beside the loading dock."}
+{"si": 3005, "word": "placemats", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3005, "word": "placemats", "layer": "hdr", "ok": true, "text": "She parked the van beside the loading dock."}
+{"si": 3005, "word": "placemats", "layer": "word", "ok": true, "text": "Placemats."}
+{"si": 3005, "word": "placemats", "layer": "L14+16+18+20+22@1", "ok": true, "text": "She parked the van beside the loading dock."}
+{"si": 3006, "word": "footstools", "layer": "sys", "ok": true, "text": "The mechanic swapped the worn belt for a new one."}
+{"si": 3006, "word": "footstools", "layer": "inst", "ok": true, "text": "The mechanic swapped the worn belt for a new one."}
+{"si": 3006, "word": "footstools", "layer": "sent", "ok": true, "text": "The mechanic swapped the worn belt for a new one."}
+{"si": 3006, "word": "footstools", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3006, "word": "footstools", "layer": "hdr", "ok": true, "text": "The mechanic swapped the worn belt for a new one."}
+{"si": 3006, "word": "footstools", "layer": "word", "ok": true, "text": "Footstools."}
+{"si": 3006, "word": "footstools", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The mechanic swapped the worn belt for a new one."}
+{"si": 3006, "word": "suitcases", "layer": "sys", "ok": true, "text": "The mechanic swapped the worn belt for a new one."}
+{"si": 3006, "word": "suitcases", "layer": "inst", "ok": true, "text": "The mechanic swapped the worn belt for a new one."}
+{"si": 3006, "word": "suitcases", "layer": "sent", "ok": true, "text": "The mechanic swapped the worn belt for a new one."}
+{"si": 3006, "word": "suitcases", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3006, "word": "suitcases", "layer": "hdr", "ok": true, "text": "The mechanic swapped the worn belt for a new one."}
+{"si": 3006, "word": "suitcases", "layer": "word", "ok": true, "text": "Suitcases."}
+{"si": 3006, "word": "suitcases", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The mechanic swapped the worn belt for a new one."}
+{"si": 3007, "word": "paperclips", "layer": "sys", "ok": true, "text": "A tractor rolled slowly along the dirt road."}
+{"si": 3007, "word": "paperclips", "layer": "inst", "ok": true, "text": "A tractor rolled slowly along the dirt road."}
+{"si": 3007, "word": "paperclips", "layer": "sent", "ok": true, "text": "A tractor rolled slowly along the dirt road."}
+{"si": 3007, "word": "paperclips", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3007, "word": "paperclips", "layer": "hdr", "ok": true, "text": "A tractor rolled slowly along the dirt road."}
+{"si": 3007, "word": "paperclips", "layer": "word", "ok": true, "text": "Paperclips."}
+{"si": 3007, "word": "paperclips", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A tractor rolled slowly along the dirt road."}
+{"si": 3007, "word": "bookmarks", "layer": "sys", "ok": true, "text": "A tractor rolled slowly along the dirt road."}
+{"si": 3007, "word": "bookmarks", "layer": "inst", "ok": true, "text": "A tractor rolled slowly along the dirt road."}
+{"si": 3007, "word": "bookmarks", "layer": "sent", "ok": true, "text": "A tractor rolled slowly along the dirt road."}
+{"si": 3007, "word": "bookmarks", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3007, "word": "bookmarks", "layer": "hdr", "ok": true, "text": "A tractor rolled slowly along the dirt road."}
+{"si": 3007, "word": "bookmarks", "layer": "word", "ok": true, "text": "Bookmarks."}
+{"si": 3007, "word": "bookmarks", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A tractor rolled slowly along the dirt road."}
+{"si": 3008, "word": "birdhouses", "layer": "sys", "ok": true, "text": "He set the alarm for six in the morning."}
+{"si": 3008, "word": "birdhouses", "layer": "inst", "ok": true, "text": "He set the alarm for six in the morning."}
+{"si": 3008, "word": "birdhouses", "layer": "sent", "ok": true, "text": "He set the alarm for six in the morning."}
+{"si": 3008, "word": "birdhouses", "layer": "ques", "ok": false, "text": "No."}
+{"si": 3008, "word": "birdhouses", "layer": "hdr", "ok": true, "text": "He set the alarm for six in the morning."}
+{"si": 3008, "word": "birdhouses", "layer": "word", "ok": true, "text": "Birdhouses."}
+{"si": 3008, "word": "birdhouses", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He set the alarm for six in the morning."}
+{"si": 3008, "word": "armchairs", "layer": "sys", "ok": true, "text": "He set the alarm for six in the morning."}
+{"si": 3008, "word": "armchairs", "layer": "inst", "ok": true, "text": "He set the alarm for six in the morning."}
+{"si": 3008, "word": "armchairs", "layer": "sent", "ok": true, "text": "He set the alarm for six in the morning."}
+{"si": 3008, "word": "armchairs", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3008, "word": "armchairs", "layer": "hdr", "ok": true, "text": "He set the alarm for six in the morning."}
+{"si": 3008, "word": "armchairs", "layer": "word", "ok": true, "text": "Armchairs."}
+{"si": 3008, "word": "armchairs", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He set the alarm for six in the morning."}
+{"si": 3009, "word": "armchairs", "layer": "sys", "ok": true, "text": "The dentist rinsed the tools after each visit."}
+{"si": 3009, "word": "armchairs", "layer": "inst", "ok": true, "text": "The dentist rinsed the tools after each visit."}
+{"si": 3009, "word": "armchairs", "layer": "sent", "ok": true, "text": "The dentist rinsed the tools after each visit."}
+{"si": 3009, "word": "armchairs", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3009, "word": "armchairs", "layer": "hdr", "ok": true, "text": "The dentist rinsed the tools after each visit."}
+{"si": 3009, "word": "armchairs", "layer": "word", "ok": true, "text": "Armchairs."}
+{"si": 3009, "word": "armchairs", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The dentist rinsed the tools after each visit."}
+{"si": 3009, "word": "tablecloths", "layer": "sys", "ok": true, "text": "The dentist rinsed the tools after each visit."}
+{"si": 3009, "word": "tablecloths", "layer": "inst", "ok": true, "text": "The dentist rinsed the tools after each visit."}
+{"si": 3009, "word": "tablecloths", "layer": "sent", "ok": true, "text": "The dentist rinsed the tools after each visit."}
+{"si": 3009, "word": "tablecloths", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3009, "word": "tablecloths", "layer": "hdr", "ok": true, "text": "The dentist rinsed the tools after each visit."}
+{"si": 3009, "word": "tablecloths", "layer": "word", "ok": true, "text": "Tablecloths."}
+{"si": 3009, "word": "tablecloths", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The dentist rinsed the tools after each visit."}
+{"si": 3010, "word": "accordions", "layer": "sys", "ok": true, "text": "She measured the rice with a small cup."}
+{"si": 3010, "word": "accordions", "layer": "inst", "ok": true, "text": "She measured the rice with a small cup."}
+{"si": 3010, "word": "accordions", "layer": "sent", "ok": true, "text": "She measured the rice with a small cup."}
+{"si": 3010, "word": "accordions", "layer": "ques", "ok": false, "text": "No."}
+{"si": 3010, "word": "accordions", "layer": "hdr", "ok": true, "text": "She measured the rice with a small cup."}
+{"si": 3010, "word": "accordions", "layer": "word", "ok": true, "text": "Accordions."}
+{"si": 3010, "word": "accordions", "layer": "L14+16+18+20+22@1", "ok": true, "text": "She measured the rice with a small cup."}
+{"si": 3010, "word": "doormats", "layer": "sys", "ok": true, "text": "She measured the rice with a small cup."}
+{"si": 3010, "word": "doormats", "layer": "inst", "ok": true, "text": "She measured the rice with a small cup."}
+{"si": 3010, "word": "doormats", "layer": "sent", "ok": true, "text": "She measured the rice with a small cup."}
+{"si": 3010, "word": "doormats", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3010, "word": "doormats", "layer": "hdr", "ok": true, "text": "She measured the rice with a small cup."}
+{"si": 3010, "word": "doormats", "layer": "word", "ok": true, "text": "Doormats."}
+{"si": 3010, "word": "doormats", "layer": "L14+16+18+20+22@1", "ok": true, "text": "She measured the rice with a small cup."}
+{"si": 3011, "word": "birdhouses", "layer": "sys", "ok": true, "text": "The goalkeeper kicked the ball far upfield."}
+{"si": 3011, "word": "birdhouses", "layer": "inst", "ok": true, "text": "The goalkeeper kicked the ball far upfield."}
+{"si": 3011, "word": "birdhouses", "layer": "sent", "ok": true, "text": "The goalkeeper kicked the ball far upfield."}
+{"si": 3011, "word": "birdhouses", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3011, "word": "birdhouses", "layer": "hdr", "ok": true, "text": "The goalkeeper kicked the ball far upfield."}
+{"si": 3011, "word": "birdhouses", "layer": "word", "ok": true, "text": "Birdhouses."}
+{"si": 3011, "word": "birdhouses", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The goalkeeper kicked the ball far upfield."}
+{"si": 3011, "word": "weathervanes", "layer": "sys", "ok": true, "text": "The goalkeeper kicked the ball far upfield."}
+{"si": 3011, "word": "weathervanes", "layer": "inst", "ok": true, "text": "The goalkeeper kicked the ball far upfield."}
+{"si": 3011, "word": "weathervanes", "layer": "sent", "ok": true, "text": "The goalkeeper kicked the ball far upfield."}
+{"si": 3011, "word": "weathervanes", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3011, "word": "weathervanes", "layer": "hdr", "ok": true, "text": "The goalkeeper kicked the ball far upfield."}
+{"si": 3011, "word": "weathervanes", "layer": "word", "ok": true, "text": "Weathervanes."}
+{"si": 3011, "word": "weathervanes", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The goalkeeper kicked the ball far upfield."}
+{"si": 3012, "word": "tablecloths", "layer": "sys", "ok": true, "text": "A forklift carried crates across the warehouse."}
+{"si": 3012, "word": "tablecloths", "layer": "inst", "ok": true, "text": "A forklift carried crates across the warehouse."}
+{"si": 3012, "word": "tablecloths", "layer": "sent", "ok": true, "text": "A forklift carried crates across the warehouse."}
+{"si": 3012, "word": "tablecloths", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3012, "word": "tablecloths", "layer": "hdr", "ok": true, "text": "A forklift carried crates across the warehouse."}
+{"si": 3012, "word": "tablecloths", "layer": "word", "ok": true, "text": "Tablecloths."}
+{"si": 3012, "word": "tablecloths", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A forklift carried crates across the warehouse."}
+{"si": 3012, "word": "gazebos", "layer": "sys", "ok": true, "text": "A forklift carried crates across the warehouse."}
+{"si": 3012, "word": "gazebos", "layer": "inst", "ok": true, "text": "A forklift carried crates across the warehouse."}
+{"si": 3012, "word": "gazebos", "layer": "sent", "ok": true, "text": "A forklift carried crates across the warehouse."}
+{"si": 3012, "word": "gazebos", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3012, "word": "gazebos", "layer": "hdr", "ok": true, "text": "A forklift carried crates across the warehouse."}
+{"si": 3012, "word": "gazebos", "layer": "word", "ok": true, "text": "Gazebos."}
+{"si": 3012, "word": "gazebos", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A forklift carried crates across the warehouse."}
+{"si": 3013, "word": "gazebos", "layer": "sys", "ok": true, "text": "He buttoned his coat and stepped outside."}
+{"si": 3013, "word": "gazebos", "layer": "inst", "ok": true, "text": "He buttoned his coat and stepped outside."}
+{"si": 3013, "word": "gazebos", "layer": "sent", "ok": true, "text": "He buttoned his coat and stepped outside."}
+{"si": 3013, "word": "gazebos", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3013, "word": "gazebos", "layer": "hdr", "ok": true, "text": "He buttoned his coat and stepped outside."}
+{"si": 3013, "word": "gazebos", "layer": "word", "ok": true, "text": "Gazebos."}
+{"si": 3013, "word": "gazebos", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He buttoned his coat and stepped outside."}
+{"si": 3013, "word": "suitcases", "layer": "sys", "ok": true, "text": "He buttoned his coat and stepped outside."}
+{"si": 3013, "word": "suitcases", "layer": "inst", "ok": true, "text": "He buttoned his coat and stepped outside."}
+{"si": 3013, "word": "suitcases", "layer": "sent", "ok": true, "text": "He buttoned his coat and stepped outside."}
+{"si": 3013, "word": "suitcases", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3013, "word": "suitcases", "layer": "hdr", "ok": true, "text": "He buttoned his coat and stepped outside."}
+{"si": 3013, "word": "suitcases", "layer": "word", "ok": true, "text": "Suitcases."}
+{"si": 3013, "word": "suitcases", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He buttoned his coat and stepped outside."}
+{"si": 3014, "word": "birdhouses", "layer": "sys", "ok": true, "text": "The farmer filled the trough with fresh water."}
+{"si": 3014, "word": "birdhouses", "layer": "inst", "ok": true, "text": "The farmer filled the trough with fresh water."}
+{"si": 3014, "word": "birdhouses", "layer": "sent", "ok": true, "text": "The farmer filled the trough with fresh water."}
+{"si": 3014, "word": "birdhouses", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3014, "word": "birdhouses", "layer": "hdr", "ok": true, "text": "The farmer filled the trough with fresh water."}
+{"si": 3014, "word": "birdhouses", "layer": "word", "ok": true, "text": "Birdhouses."}
+{"si": 3014, "word": "birdhouses", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The farmer filled the trough with fresh water."}
+{"si": 3014, "word": "hourglasses", "layer": "sys", "ok": true, "text": "The farmer filled the trough with fresh water."}
+{"si": 3014, "word": "hourglasses", "layer": "inst", "ok": true, "text": "The farmer filled the trough with fresh water."}
+{"si": 3014, "word": "hourglasses", "layer": "sent", "ok": true, "text": "The farmer filled the trough with fresh water."}
+{"si": 3014, "word": "hourglasses", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3014, "word": "hourglasses", "layer": "hdr", "ok": true, "text": "The farmer filled the trough with fresh water."}
+{"si": 3014, "word": "hourglasses", "layer": "word", "ok": true, "text": "Hourglasses."}
+{"si": 3014, "word": "hourglasses", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The farmer filled the trough with fresh water."}
+{"si": 3015, "word": "flowerpots", "layer": "sys", "ok": true, "text": "She typed the password into her phone."}
+{"si": 3015, "word": "flowerpots", "layer": "inst", "ok": true, "text": "She typed the password into her phone."}
+{"si": 3015, "word": "flowerpots", "layer": "sent", "ok": true, "text": "She typed the password into her phone."}
+{"si": 3015, "word": "flowerpots", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3015, "word": "flowerpots", "layer": "hdr", "ok": true, "text": "She typed the password into her phone."}
+{"si": 3015, "word": "flowerpots", "layer": "word", "ok": true, "text": "Flowerpots."}
+{"si": 3015, "word": "flowerpots", "layer": "L14+16+18+20+22@1", "ok": true, "text": "She typed the password into her phone."}
+{"si": 3015, "word": "tablecloths", "layer": "sys", "ok": true, "text": "She typed the password into her phone."}
+{"si": 3015, "word": "tablecloths", "layer": "inst", "ok": true, "text": "She typed the password into her phone."}
+{"si": 3015, "word": "tablecloths", "layer": "sent", "ok": true, "text": "She typed the password into her phone."}
+{"si": 3015, "word": "tablecloths", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3015, "word": "tablecloths", "layer": "hdr", "ok": true, "text": "She typed the password into her phone."}
+{"si": 3015, "word": "tablecloths", "layer": "word", "ok": true, "text": "Tablecloths."}
+{"si": 3015, "word": "tablecloths", "layer": "L14+16+18+20+22@1", "ok": true, "text": "She typed the password into her phone."}
+{"si": 3016, "word": "weathervanes", "layer": "sys", "ok": true, "text": "The referee checked his watch near halftime."}
+{"si": 3016, "word": "weathervanes", "layer": "inst", "ok": true, "text": "The referee checked his watch near halftime."}
+{"si": 3016, "word": "weathervanes", "layer": "sent", "ok": true, "text": "The referee checked his watch near halftime."}
+{"si": 3016, "word": "weathervanes", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3016, "word": "weathervanes", "layer": "hdr", "ok": true, "text": "The referee checked his watch near halftime."}
+{"si": 3016, "word": "weathervanes", "layer": "word", "ok": true, "text": "Weathervanes."}
+{"si": 3016, "word": "weathervanes", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The referee checked his watch near halftime."}
+{"si": 3016, "word": "clipboards", "layer": "sys", "ok": true, "text": "The referee checked his watch near halftime."}
+{"si": 3016, "word": "clipboards", "layer": "inst", "ok": true, "text": "The referee checked his watch near halftime."}
+{"si": 3016, "word": "clipboards", "layer": "sent", "ok": true, "text": "The referee checked his watch near halftime."}
+{"si": 3016, "word": "clipboards", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3016, "word": "clipboards", "layer": "hdr", "ok": true, "text": "The referee checked his watch near halftime."}
+{"si": 3016, "word": "clipboards", "layer": "word", "ok": true, "text": "Clipboards."}
+{"si": 3016, "word": "clipboards", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The referee checked his watch near halftime."}
+{"si": 3017, "word": "hourglasses", "layer": "sys", "ok": true, "text": "A cat slept on the warm hood of the car."}
+{"si": 3017, "word": "hourglasses", "layer": "inst", "ok": true, "text": "A cat slept on the warm hood of the car."}
+{"si": 3017, "word": "hourglasses", "layer": "sent", "ok": true, "text": "A cat slept on the warm hood of the car."}
+{"si": 3017, "word": "hourglasses", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3017, "word": "hourglasses", "layer": "hdr", "ok": true, "text": "A cat slept on the warm hood of the car."}
+{"si": 3017, "word": "hourglasses", "layer": "word", "ok": true, "text": "Hourglasses."}
+{"si": 3017, "word": "hourglasses", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A cat slept on the warm hood of the car."}
+{"si": 3017, "word": "curtains", "layer": "sys", "ok": true, "text": "A cat slept on the warm hood of the car."}
+{"si": 3017, "word": "curtains", "layer": "inst", "ok": true, "text": "A cat slept on the warm hood of the car."}
+{"si": 3017, "word": "curtains", "layer": "sent", "ok": true, "text": "A cat slept on the warm hood of the car."}
+{"si": 3017, "word": "curtains", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3017, "word": "curtains", "layer": "hdr", "ok": true, "text": "A cat slept on the warm hood of the car."}
+{"si": 3017, "word": "curtains", "layer": "word", "ok": true, "text": "Curtains."}
+{"si": 3017, "word": "curtains", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A cat slept on the warm hood of the car."}
+{"si": 3018, "word": "easels", "layer": "sys", "ok": true, "text": "He poured gravel into the muddy driveway."}
+{"si": 3018, "word": "easels", "layer": "inst", "ok": true, "text": "He poured gravel into the muddy driveway."}
+{"si": 3018, "word": "easels", "layer": "sent", "ok": true, "text": "He poured gravel into the muddy driveway."}
+{"si": 3018, "word": "easels", "layer": "ques", "ok": false, "text": "No"}
+{"si": 3018, "word": "easels", "layer": "hdr", "ok": true, "text": "He poured gravel into the muddy driveway."}
+{"si": 3018, "word": "easels", "layer": "word", "ok": true, "text": "Easels."}
+{"si": 3018, "word": "easels", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He poured gravel into the muddy driveway."}
+{"si": 3018, "word": "thermoses", "layer": "sys", "ok": true, "text": "He poured gravel into the muddy driveway."}
+{"si": 3018, "word": "thermoses", "layer": "inst", "ok": true, "text": "He poured gravel into the muddy driveway."}
+{"si": 3018, "word": "thermoses", "layer": "sent", "ok": true, "text": "He poured gravel into the muddy driveway."}
+{"si": 3018, "word": "thermoses", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3018, "word": "thermoses", "layer": "hdr", "ok": true, "text": "He poured gravel into the muddy driveway."}
+{"si": 3018, "word": "thermoses", "layer": "word", "ok": true, "text": "Thermoses."}
+{"si": 3018, "word": "thermoses", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He poured gravel into the muddy driveway."}
+{"si": 3019, "word": "bookmarks", "layer": "sys", "ok": true, "text": "The nurse checked the patient's pulse twice."}
+{"si": 3019, "word": "bookmarks", "layer": "inst", "ok": true, "text": "The nurse checked the patient's pulse twice."}
+{"si": 3019, "word": "bookmarks", "layer": "sent", "ok": true, "text": "The nurse checked the patient's pulse twice."}
+{"si": 3019, "word": "bookmarks", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3019, "word": "bookmarks", "layer": "hdr", "ok": true, "text": "The nurse checked the patient's pulse twice."}
+{"si": 3019, "word": "bookmarks", "layer": "word", "ok": true, "text": "Bookmarks."}
+{"si": 3019, "word": "bookmarks", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The nurse checked the patient's pulse twice."}
+{"si": 3019, "word": "birdhouses", "layer": "sys", "ok": true, "text": "The nurse checked the patient's pulse twice."}
+{"si": 3019, "word": "birdhouses", "layer": "inst", "ok": true, "text": "The nurse checked the patient's pulse twice."}
+{"si": 3019, "word": "birdhouses", "layer": "sent", "ok": true, "text": "The nurse checked the patient's pulse twice."}
+{"si": 3019, "word": "birdhouses", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3019, "word": "birdhouses", "layer": "hdr", "ok": true, "text": "The nurse checked the patient's pulse twice."}
+{"si": 3019, "word": "birdhouses", "layer": "word", "ok": true, "text": "Birdhouses."}
+{"si": 3019, "word": "birdhouses", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The nurse checked the patient's pulse twice."}
+{"si": 3020, "word": "armchairs", "layer": "sys", "ok": true, "text": "She rinsed the lettuce under cold water."}
+{"si": 3020, "word": "armchairs", "layer": "inst", "ok": true, "text": "She rinsed the lettuce under cold water."}
+{"si": 3020, "word": "armchairs", "layer": "sent", "ok": true, "text": "She rinsed the lettuce under cold water."}
+{"si": 3020, "word": "armchairs", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3020, "word": "armchairs", "layer": "hdr", "ok": true, "text": "She rinsed the lettuce under cold water."}
+{"si": 3020, "word": "armchairs", "layer": "word", "ok": true, "text": "Armchairs."}
+{"si": 3020, "word": "armchairs", "layer": "L14+16+18+20+22@1", "ok": true, "text": "She rinsed the lettuce under cold water."}
+{"si": 3020, "word": "suitcases", "layer": "sys", "ok": true, "text": "She rinsed the lettuce under cold water."}
+{"si": 3020, "word": "suitcases", "layer": "inst", "ok": true, "text": "She rinsed the lettuce under cold water."}
+{"si": 3020, "word": "suitcases", "layer": "sent", "ok": true, "text": "She rinsed the lettuce under cold water."}
+{"si": 3020, "word": "suitcases", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3020, "word": "suitcases", "layer": "hdr", "ok": true, "text": "She rinsed the lettuce under cold water."}
+{"si": 3020, "word": "suitcases", "layer": "word", "ok": true, "text": "Suitcases."}
+{"si": 3020, "word": "suitcases", "layer": "L14+16+18+20+22@1", "ok": true, "text": "She rinsed the lettuce under cold water."}
+{"si": 3021, "word": "thermoses", "layer": "sys", "ok": true, "text": "The electrician tested each outlet in the hall."}
+{"si": 3021, "word": "thermoses", "layer": "inst", "ok": true, "text": "The electrician tested each outlet in the hall."}
+{"si": 3021, "word": "thermoses", "layer": "sent", "ok": true, "text": "The electrician tested each outlet in the hall."}
+{"si": 3021, "word": "thermoses", "layer": "ques", "ok": false, "text": "Yes"}
+{"si": 3021, "word": "thermoses", "layer": "hdr", "ok": true, "text": "The electrician tested each outlet in the hall."}
+{"si": 3021, "word": "thermoses", "layer": "word", "ok": true, "text": "Thermoses."}
+{"si": 3021, "word": "thermoses", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The electrician tested each outlet in the hall."}
+{"si": 3021, "word": "birdhouses", "layer": "sys", "ok": true, "text": "The electrician tested each outlet in the hall."}
+{"si": 3021, "word": "birdhouses", "layer": "inst", "ok": true, "text": "The electrician tested each outlet in the hall."}
+{"si": 3021, "word": "birdhouses", "layer": "sent", "ok": true, "text": "The electrician tested each outlet in the hall."}
+{"si": 3021, "word": "birdhouses", "layer": "ques", "ok": false, "text": "No."}
+{"si": 3021, "word": "birdhouses", "layer": "hdr", "ok": true, "text": "The electrician tested each outlet in the hall."}
+{"si": 3021, "word": "birdhouses", "layer": "word", "ok": true, "text": "Birdhouses."}
+{"si": 3021, "word": "birdhouses", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The electrician tested each outlet in the hall."}
+{"si": 3022, "word": "placemats", "layer": "sys", "ok": true, "text": "A fog settled over the valley before dawn."}
+{"si": 3022, "word": "placemats", "layer": "inst", "ok": true, "text": "A fog settled over the valley before dawn."}
+{"si": 3022, "word": "placemats", "layer": "sent", "ok": true, "text": "A fog settled over the valley before dawn."}
+{"si": 3022, "word": "placemats", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3022, "word": "placemats", "layer": "hdr", "ok": true, "text": "A fog settled over the valley before dawn."}
+{"si": 3022, "word": "placemats", "layer": "word", "ok": true, "text": "Placemats."}
+{"si": 3022, "word": "placemats", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A fog settled over the valley before dawn."}
+{"si": 3022, "word": "bookmarks", "layer": "sys", "ok": true, "text": "A fog settled over the valley before dawn."}
+{"si": 3022, "word": "bookmarks", "layer": "inst", "ok": true, "text": "A fog settled over the valley before dawn."}
+{"si": 3022, "word": "bookmarks", "layer": "sent", "ok": true, "text": "A fog settled over the valley before dawn."}
+{"si": 3022, "word": "bookmarks", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3022, "word": "bookmarks", "layer": "hdr", "ok": true, "text": "A fog settled over the valley before dawn."}
+{"si": 3022, "word": "bookmarks", "layer": "word", "ok": true, "text": "Bookmarks."}
+{"si": 3022, "word": "bookmarks", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A fog settled over the valley before dawn."}
+{"si": 3023, "word": "paperclips", "layer": "sys", "ok": true, "text": "He sharpened the knife on a wet stone."}
+{"si": 3023, "word": "paperclips", "layer": "inst", "ok": true, "text": "He sharpened the knife on a wet stone."}
+{"si": 3023, "word": "paperclips", "layer": "sent", "ok": true, "text": "He sharpened the knife on a wet stone."}
+{"si": 3023, "word": "paperclips", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3023, "word": "paperclips", "layer": "hdr", "ok": true, "text": "He sharpened the knife on a wet stone."}
+{"si": 3023, "word": "paperclips", "layer": "word", "ok": true, "text": "Paperclips."}
+{"si": 3023, "word": "paperclips", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He sharpened the knife on a wet stone."}
+{"si": 3023, "word": "doormats", "layer": "sys", "ok": true, "text": "He sharpened the knife on a wet stone."}
+{"si": 3023, "word": "doormats", "layer": "inst", "ok": true, "text": "He sharpened the knife on a wet stone."}
+{"si": 3023, "word": "doormats", "layer": "sent", "ok": true, "text": "He sharpened the knife on a wet stone."}
+{"si": 3023, "word": "doormats", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3023, "word": "doormats", "layer": "hdr", "ok": true, "text": "He sharpened the knife on a wet stone."}
+{"si": 3023, "word": "doormats", "layer": "word", "ok": true, "text": "Doormats."}
+{"si": 3023, "word": "doormats", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He sharpened the knife on a wet stone."}
+{"si": 3024, "word": "gazebos", "layer": "sys", "ok": true, "text": "The cashier scanned the last item and smiled."}
+{"si": 3024, "word": "gazebos", "layer": "inst", "ok": true, "text": "The cashier scanned the last item and smiled."}
+{"si": 3024, "word": "gazebos", "layer": "sent", "ok": true, "text": "The cashier scanned the last item and smiled."}
+{"si": 3024, "word": "gazebos", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3024, "word": "gazebos", "layer": "hdr", "ok": true, "text": "The cashier scanned the last item and smiled."}
+{"si": 3024, "word": "gazebos", "layer": "word", "ok": true, "text": "Gazebos."}
+{"si": 3024, "word": "gazebos", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The cashier scanned the last item and smiled."}
+{"si": 3024, "word": "bookmarks", "layer": "sys", "ok": true, "text": "The cashier scanned the last item and smiled."}
+{"si": 3024, "word": "bookmarks", "layer": "inst", "ok": true, "text": "The cashier scanned the last item and smiled."}
+{"si": 3024, "word": "bookmarks", "layer": "sent", "ok": true, "text": "The cashier scanned the last item and smiled."}
+{"si": 3024, "word": "bookmarks", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3024, "word": "bookmarks", "layer": "hdr", "ok": true, "text": "The cashier scanned the last item and smiled."}
+{"si": 3024, "word": "bookmarks", "layer": "word", "ok": true, "text": "Bookmarks."}
+{"si": 3024, "word": "bookmarks", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The cashier scanned the last item and smiled."}
+{"si": 3025, "word": "doormats", "layer": "sys", "ok": true, "text": "She topped up the oil before the long drive."}
+{"si": 3025, "word": "doormats", "layer": "inst", "ok": true, "text": "She topped up the oil before the long drive."}
+{"si": 3025, "word": "doormats", "layer": "sent", "ok": true, "text": "She topped up the oil before the long drive."}
+{"si": 3025, "word": "doormats", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3025, "word": "doormats", "layer": "hdr", "ok": true, "text": "She topped up the oil before the long drive."}
+{"si": 3025, "word": "doormats", "layer": "word", "ok": true, "text": "Doormats."}
+{"si": 3025, "word": "doormats", "layer": "L14+16+18+20+22@1", "ok": true, "text": "She topped up the oil before the long drive."}
+{"si": 3025, "word": "seashells", "layer": "sys", "ok": true, "text": "She topped up the oil before the long drive."}
+{"si": 3025, "word": "seashells", "layer": "inst", "ok": true, "text": "She topped up the oil before the long drive."}
+{"si": 3025, "word": "seashells", "layer": "sent", "ok": true, "text": "She topped up the oil before the long drive."}
+{"si": 3025, "word": "seashells", "layer": "ques", "ok": false, "text": "Did you mean to say that?"}
+{"si": 3025, "word": "seashells", "layer": "hdr", "ok": true, "text": "She topped up the oil before the long drive."}
+{"si": 3025, "word": "seashells", "layer": "word", "ok": true, "text": "Seashells."}
+{"si": 3025, "word": "seashells", "layer": "L14+16+18+20+22@1", "ok": true, "text": "She topped up the oil before the long drive."}
+{"si": 3026, "word": "easels", "layer": "sys", "ok": true, "text": "The welder lowered his mask and began."}
+{"si": 3026, "word": "easels", "layer": "inst", "ok": true, "text": "The welder lowered his mask and began."}
+{"si": 3026, "word": "easels", "layer": "sent", "ok": true, "text": "The welder lowered his mask and began."}
+{"si": 3026, "word": "easels", "layer": "ques", "ok": false, "text": "No"}
+{"si": 3026, "word": "easels", "layer": "hdr", "ok": true, "text": "The welder lowered his mask and began."}
+{"si": 3026, "word": "easels", "layer": "word", "ok": true, "text": "Easels."}
+{"si": 3026, "word": "easels", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The welder lowered his mask and began."}
+{"si": 3026, "word": "snowshoes", "layer": "sys", "ok": true, "text": "The welder lowered his mask and began."}
+{"si": 3026, "word": "snowshoes", "layer": "inst", "ok": true, "text": "The welder lowered his mask and began."}
+{"si": 3026, "word": "snowshoes", "layer": "sent", "ok": true, "text": "The welder lowered his mask and began."}
+{"si": 3026, "word": "snowshoes", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3026, "word": "snowshoes", "layer": "hdr", "ok": true, "text": "The welder lowered his mask and began."}
+{"si": 3026, "word": "snowshoes", "layer": "word", "ok": true, "text": "Snowshoes."}
+{"si": 3026, "word": "snowshoes", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The welder lowered his mask and began."}
+{"si": 3027, "word": "clipboards", "layer": "sys", "ok": true, "text": "A bus stopped at the corner near the bank."}
+{"si": 3027, "word": "clipboards", "layer": "inst", "ok": true, "text": "A bus stopped at the corner near the bank."}
+{"si": 3027, "word": "clipboards", "layer": "sent", "ok": true, "text": "A bus stopped at the corner near the bank."}
+{"si": 3027, "word": "clipboards", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3027, "word": "clipboards", "layer": "hdr", "ok": true, "text": "A bus stopped at the corner near the bank."}
+{"si": 3027, "word": "clipboards", "layer": "word", "ok": true, "text": "Clipboards."}
+{"si": 3027, "word": "clipboards", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A bus stopped at the corner near the bank."}
+{"si": 3027, "word": "snowshoes", "layer": "sys", "ok": true, "text": "A bus stopped at the corner near the bank."}
+{"si": 3027, "word": "snowshoes", "layer": "inst", "ok": true, "text": "A bus stopped at the corner near the bank."}
+{"si": 3027, "word": "snowshoes", "layer": "sent", "ok": true, "text": "A bus stopped at the corner near the bank."}
+{"si": 3027, "word": "snowshoes", "layer": "ques", "ok": false, "text": "Yes"}
+{"si": 3027, "word": "snowshoes", "layer": "hdr", "ok": true, "text": "A bus stopped at the corner near the bank."}
+{"si": 3027, "word": "snowshoes", "layer": "word", "ok": true, "text": "Snowshoes."}
+{"si": 3027, "word": "snowshoes", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A bus stopped at the corner near the bank."}
+{"si": 3028, "word": "tambourines", "layer": "sys", "ok": true, "text": "He folded the towels and stacked them neatly."}
+{"si": 3028, "word": "tambourines", "layer": "inst", "ok": true, "text": "He folded the towels and stacked them neatly."}
+{"si": 3028, "word": "tambourines", "layer": "sent", "ok": true, "text": "He folded the towels and stacked them neatly."}
+{"si": 3028, "word": "tambourines", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3028, "word": "tambourines", "layer": "hdr", "ok": true, "text": "He folded the towels and stacked them neatly."}
+{"si": 3028, "word": "tambourines", "layer": "word", "ok": true, "text": "Tambourines."}
+{"si": 3028, "word": "tambourines", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He folded the towels and stacked them neatly."}
+{"si": 3028, "word": "birdhouses", "layer": "sys", "ok": true, "text": "He folded the towels and stacked them neatly."}
+{"si": 3028, "word": "birdhouses", "layer": "inst", "ok": true, "text": "He folded the towels and stacked them neatly."}
+{"si": 3028, "word": "birdhouses", "layer": "sent", "ok": true, "text": "He folded the towels and stacked them neatly."}
+{"si": 3028, "word": "birdhouses", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3028, "word": "birdhouses", "layer": "hdr", "ok": true, "text": "He folded the towels and stacked them neatly."}
+{"si": 3028, "word": "birdhouses", "layer": "word", "ok": true, "text": "Birdhouses."}
+{"si": 3028, "word": "birdhouses", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He folded the towels and stacked them neatly."}
+{"si": 3029, "word": "birdhouses", "layer": "sys", "ok": true, "text": "The surveyor hammered a stake into the ground."}
+{"si": 3029, "word": "birdhouses", "layer": "inst", "ok": true, "text": "The surveyor hammered a stake into the ground."}
+{"si": 3029, "word": "birdhouses", "layer": "sent", "ok": true, "text": "The surveyor hammered a stake into the ground."}
+{"si": 3029, "word": "birdhouses", "layer": "ques", "ok": false, "text": "No."}
+{"si": 3029, "word": "birdhouses", "layer": "hdr", "ok": true, "text": "The surveyor hammered a stake into the ground."}
+{"si": 3029, "word": "birdhouses", "layer": "word", "ok": true, "text": "Birdhouses."}
+{"si": 3029, "word": "birdhouses", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The surveyor hammered a stake into the ground."}
+{"si": 3029, "word": "lampshades", "layer": "sys", "ok": true, "text": "The surveyor hammered a stake into the ground."}
+{"si": 3029, "word": "lampshades", "layer": "inst", "ok": true, "text": "The surveyor hammered a stake into the ground."}
+{"si": 3029, "word": "lampshades", "layer": "sent", "ok": true, "text": "The surveyor hammered a stake into the ground."}
+{"si": 3029, "word": "lampshades", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3029, "word": "lampshades", "layer": "hdr", "ok": true, "text": "The surveyor hammered a stake into the ground."}
+{"si": 3029, "word": "lampshades", "layer": "word", "ok": true, "text": "Lampshades."}
+{"si": 3029, "word": "lampshades", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The surveyor hammered a stake into the ground."}
+{"si": 3030, "word": "doormats", "layer": "sys", "ok": true, "text": "She squeezed a lemon over the grilled fish."}
+{"si": 3030, "word": "doormats", "layer": "inst", "ok": true, "text": "She squeezed a lemon over the grilled fish."}
+{"si": 3030, "word": "doormats", "layer": "sent", "ok": true, "text": "She squeezed a lemon over the grilled fish."}
+{"si": 3030, "word": "doormats", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3030, "word": "doormats", "layer": "hdr", "ok": true, "text": "She squeezed a lemon over the grilled fish."}
+{"si": 3030, "word": "doormats", "layer": "word", "ok": true, "text": "Doormats."}
+{"si": 3030, "word": "doormats", "layer": "L14+16+18+20+22@1", "ok": true, "text": "She squeezed a lemon over the grilled fish."}
+{"si": 3030, "word": "tambourines", "layer": "sys", "ok": true, "text": "She squeezed a lemon over the grilled fish."}
+{"si": 3030, "word": "tambourines", "layer": "inst", "ok": true, "text": "She squeezed a lemon over the grilled fish."}
+{"si": 3030, "word": "tambourines", "layer": "sent", "ok": true, "text": "She squeezed a lemon over the grilled fish."}
+{"si": 3030, "word": "tambourines", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3030, "word": "tambourines", "layer": "hdr", "ok": true, "text": "She squeezed a lemon over the grilled fish."}
+{"si": 3030, "word": "tambourines", "layer": "word", "ok": true, "text": "Tambourines."}
+{"si": 3030, "word": "tambourines", "layer": "L14+16+18+20+22@1", "ok": true, "text": "She squeezed a lemon over the grilled fish."}
+{"si": 3031, "word": "doormats", "layer": "sys", "ok": true, "text": "The janitor mopped the hallway after lunch."}
+{"si": 3031, "word": "doormats", "layer": "inst", "ok": true, "text": "The janitor mopped the hallway after lunch."}
+{"si": 3031, "word": "doormats", "layer": "sent", "ok": true, "text": "The janitor mopped the hallway after lunch."}
+{"si": 3031, "word": "doormats", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3031, "word": "doormats", "layer": "hdr", "ok": true, "text": "The janitor mopped the hallway after lunch."}
+{"si": 3031, "word": "doormats", "layer": "word", "ok": true, "text": "Doormats."}
+{"si": 3031, "word": "doormats", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The janitor mopped the hallway after lunch."}
+{"si": 3031, "word": "suitcases", "layer": "sys", "ok": true, "text": "The janitor mopped the hallway after lunch."}
+{"si": 3031, "word": "suitcases", "layer": "inst", "ok": true, "text": "The janitor mopped the hallway after lunch."}
+{"si": 3031, "word": "suitcases", "layer": "sent", "ok": true, "text": "The janitor mopped the hallway after lunch."}
+{"si": 3031, "word": "suitcases", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3031, "word": "suitcases", "layer": "hdr", "ok": true, "text": "The janitor mopped the hallway after lunch."}
+{"si": 3031, "word": "suitcases", "layer": "word", "ok": true, "text": "Suitcases."}
+{"si": 3031, "word": "suitcases", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The janitor mopped the hallway after lunch."}
+{"si": 3032, "word": "placemats", "layer": "sys", "ok": true, "text": "A dog barked at the passing train."}
+{"si": 3032, "word": "placemats", "layer": "inst", "ok": true, "text": "A dog barked at the passing train."}
+{"si": 3032, "word": "placemats", "layer": "sent", "ok": true, "text": "A dog barked at the passing train."}
+{"si": 3032, "word": "placemats", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3032, "word": "placemats", "layer": "hdr", "ok": true, "text": "A dog barked at the passing train."}
+{"si": 3032, "word": "placemats", "layer": "word", "ok": true, "text": "Placemats."}
+{"si": 3032, "word": "placemats", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A dog barked at the passing train."}
+{"si": 3032, "word": "hourglasses", "layer": "sys", "ok": true, "text": "A dog barked at the passing train."}
+{"si": 3032, "word": "hourglasses", "layer": "inst", "ok": true, "text": "A dog barked at the passing train."}
+{"si": 3032, "word": "hourglasses", "layer": "sent", "ok": true, "text": "A dog barked at the passing train."}
+{"si": 3032, "word": "hourglasses", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3032, "word": "hourglasses", "layer": "hdr", "ok": true, "text": "A dog barked at the passing train."}
+{"si": 3032, "word": "hourglasses", "layer": "word", "ok": true, "text": "Hourglasses."}
+{"si": 3032, "word": "hourglasses", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A dog barked at the passing train."}
+{"si": 3033, "word": "birdhouses", "layer": "sys", "ok": true, "text": "He replaced a cracked tile in the shower."}
+{"si": 3033, "word": "birdhouses", "layer": "inst", "ok": true, "text": "He replaced a cracked tile in the shower."}
+{"si": 3033, "word": "birdhouses", "layer": "sent", "ok": true, "text": "He replaced a cracked tile in the shower."}
+{"si": 3033, "word": "birdhouses", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3033, "word": "birdhouses", "layer": "hdr", "ok": true, "text": "He replaced a cracked tile in the shower."}
+{"si": 3033, "word": "birdhouses", "layer": "word", "ok": true, "text": "Birdhouses."}
+{"si": 3033, "word": "birdhouses", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He replaced a cracked tile in the shower."}
+{"si": 3033, "word": "flowerpots", "layer": "sys", "ok": true, "text": "He replaced a cracked tile in the shower."}
+{"si": 3033, "word": "flowerpots", "layer": "inst", "ok": true, "text": "He replaced a cracked tile in the shower."}
+{"si": 3033, "word": "flowerpots", "layer": "sent", "ok": true, "text": "He replaced a cracked tile in the shower."}
+{"si": 3033, "word": "flowerpots", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3033, "word": "flowerpots", "layer": "hdr", "ok": true, "text": "He replaced a cracked tile in the shower."}
+{"si": 3033, "word": "flowerpots", "layer": "word", "ok": true, "text": "Flowerpots."}
+{"si": 3033, "word": "flowerpots", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He replaced a cracked tile in the shower."}
+{"si": 3034, "word": "lampshades", "layer": "sys", "ok": true, "text": "The chemist labeled each bottle by hand."}
+{"si": 3034, "word": "lampshades", "layer": "inst", "ok": true, "text": "The chemist labeled each bottle by hand."}
+{"si": 3034, "word": "lampshades", "layer": "sent", "ok": true, "text": "The chemist labeled each bottle by hand."}
+{"si": 3034, "word": "lampshades", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3034, "word": "lampshades", "layer": "hdr", "ok": true, "text": "The chemist labeled each bottle by hand."}
+{"si": 3034, "word": "lampshades", "layer": "word", "ok": true, "text": "Lampshades."}
+{"si": 3034, "word": "lampshades", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The chemist labeled each bottle by hand."}
+{"si": 3034, "word": "suitcases", "layer": "sys", "ok": true, "text": "The chemist labeled each bottle by hand."}
+{"si": 3034, "word": "suitcases", "layer": "inst", "ok": true, "text": "The chemist labeled each bottle by hand."}
+{"si": 3034, "word": "suitcases", "layer": "sent", "ok": true, "text": "The chemist labeled each bottle by hand."}
+{"si": 3034, "word": "suitcases", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3034, "word": "suitcases", "layer": "hdr", "ok": true, "text": "The chemist labeled each bottle by hand."}
+{"si": 3034, "word": "suitcases", "layer": "word", "ok": true, "text": "Suitcases."}
+{"si": 3034, "word": "suitcases", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The chemist labeled each bottle by hand."}
+{"si": 3035, "word": "accordions", "layer": "sys", "ok": true, "text": "She jogged two laps around the reservoir."}
+{"si": 3035, "word": "accordions", "layer": "inst", "ok": true, "text": "She jogged two laps around the reservoir."}
+{"si": 3035, "word": "accordions", "layer": "sent", "ok": true, "text": "She jogged two laps around the reservoir."}
+{"si": 3035, "word": "accordions", "layer": "ques", "ok": false, "text": "No."}
+{"si": 3035, "word": "accordions", "layer": "hdr", "ok": true, "text": "She jogged two laps around the reservoir."}
+{"si": 3035, "word": "accordions", "layer": "word", "ok": true, "text": "Accordions."}
+{"si": 3035, "word": "accordions", "layer": "L14+16+18+20+22@1", "ok": true, "text": "She jogged two laps around the reservoir."}
+{"si": 3035, "word": "lampshades", "layer": "sys", "ok": true, "text": "She jogged two laps around the reservoir."}
+{"si": 3035, "word": "lampshades", "layer": "inst", "ok": true, "text": "She jogged two laps around the reservoir."}
+{"si": 3035, "word": "lampshades", "layer": "sent", "ok": true, "text": "She jogged two laps around the reservoir."}
+{"si": 3035, "word": "lampshades", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3035, "word": "lampshades", "layer": "hdr", "ok": true, "text": "She jogged two laps around the reservoir."}
+{"si": 3035, "word": "lampshades", "layer": "word", "ok": true, "text": "Lampshades."}
+{"si": 3035, "word": "lampshades", "layer": "L14+16+18+20+22@1", "ok": true, "text": "She jogged two laps around the reservoir."}
+{"si": 3036, "word": "gazebos", "layer": "sys", "ok": true, "text": "The butcher weighed the order on a steel scale."}
+{"si": 3036, "word": "gazebos", "layer": "inst", "ok": true, "text": "The butcher weighed the order on a steel scale."}
+{"si": 3036, "word": "gazebos", "layer": "sent", "ok": true, "text": "The butcher weighed the order on a steel scale."}
+{"si": 3036, "word": "gazebos", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3036, "word": "gazebos", "layer": "hdr", "ok": true, "text": "The butcher weighed the order on a steel scale."}
+{"si": 3036, "word": "gazebos", "layer": "word", "ok": true, "text": "Gazebos."}
+{"si": 3036, "word": "gazebos", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The butcher weighed the order on a steel scale."}
+{"si": 3036, "word": "weathervanes", "layer": "sys", "ok": true, "text": "The butcher weighed the order on a steel scale."}
+{"si": 3036, "word": "weathervanes", "layer": "inst", "ok": true, "text": "The butcher weighed the order on a steel scale."}
+{"si": 3036, "word": "weathervanes", "layer": "sent", "ok": true, "text": "The butcher weighed the order on a steel scale."}
+{"si": 3036, "word": "weathervanes", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3036, "word": "weathervanes", "layer": "hdr", "ok": true, "text": "The butcher weighed the order on a steel scale."}
+{"si": 3036, "word": "weathervanes", "layer": "word", "ok": true, "text": "Weathervanes."}
+{"si": 3036, "word": "weathervanes", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The butcher weighed the order on a steel scale."}
+{"si": 3037, "word": "placemats", "layer": "sys", "ok": true, "text": "A truck unloaded bricks at the building site."}
+{"si": 3037, "word": "placemats", "layer": "inst", "ok": true, "text": "A truck unloaded bricks at the building site."}
+{"si": 3037, "word": "placemats", "layer": "sent", "ok": true, "text": "A truck unloaded bricks at the building site."}
+{"si": 3037, "word": "placemats", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3037, "word": "placemats", "layer": "hdr", "ok": true, "text": "A truck unloaded bricks at the building site."}
+{"si": 3037, "word": "placemats", "layer": "word", "ok": true, "text": "Placemats."}
+{"si": 3037, "word": "placemats", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A truck unloaded bricks at the building site."}
+{"si": 3037, "word": "snowshoes", "layer": "sys", "ok": true, "text": "A truck unloaded bricks at the building site."}
+{"si": 3037, "word": "snowshoes", "layer": "inst", "ok": true, "text": "A truck unloaded bricks at the building site."}
+{"si": 3037, "word": "snowshoes", "layer": "sent", "ok": true, "text": "A truck unloaded bricks at the building site."}
+{"si": 3037, "word": "snowshoes", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3037, "word": "snowshoes", "layer": "hdr", "ok": true, "text": "A truck unloaded bricks at the building site."}
+{"si": 3037, "word": "snowshoes", "layer": "word", "ok": true, "text": "Snowshoes."}
+{"si": 3037, "word": "snowshoes", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A truck unloaded bricks at the building site."}
+{"si": 3038, "word": "flowerpots", "layer": "sys", "ok": true, "text": "He tasted the soup and added more salt."}
+{"si": 3038, "word": "flowerpots", "layer": "inst", "ok": true, "text": "He tasted the soup and added more salt."}
+{"si": 3038, "word": "flowerpots", "layer": "sent", "ok": true, "text": "He tasted the soup and added more salt."}
+{"si": 3038, "word": "flowerpots", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3038, "word": "flowerpots", "layer": "hdr", "ok": true, "text": "He tasted the soup and added more salt."}
+{"si": 3038, "word": "flowerpots", "layer": "word", "ok": true, "text": "Flowerpots."}
+{"si": 3038, "word": "flowerpots", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He tasted the soup and added more salt."}
+{"si": 3038, "word": "footstools", "layer": "sys", "ok": true, "text": "He tasted the soup and added more salt."}
+{"si": 3038, "word": "footstools", "layer": "inst", "ok": true, "text": "He tasted the soup and added more salt."}
+{"si": 3038, "word": "footstools", "layer": "sent", "ok": true, "text": "He tasted the soup and added more salt."}
+{"si": 3038, "word": "footstools", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3038, "word": "footstools", "layer": "hdr", "ok": true, "text": "He tasted the soup and added more salt."}
+{"si": 3038, "word": "footstools", "layer": "word", "ok": true, "text": "Footstools."}
+{"si": 3038, "word": "footstools", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He tasted the soup and added more salt."}
+{"si": 3039, "word": "footstools", "layer": "sys", "ok": true, "text": "The tailor pinned the hem of the trousers."}
+{"si": 3039, "word": "footstools", "layer": "inst", "ok": true, "text": "The tailor pinned the hem of the trousers."}
+{"si": 3039, "word": "footstools", "layer": "sent", "ok": true, "text": "The tailor pinned the hem of the trousers."}
+{"si": 3039, "word": "footstools", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3039, "word": "footstools", "layer": "hdr", "ok": true, "text": "The tailor pinned the hem of the trousers."}
+{"si": 3039, "word": "footstools", "layer": "word", "ok": true, "text": "Footstools."}
+{"si": 3039, "word": "footstools", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The tailor pinned the hem of the trousers."}
+{"si": 3039, "word": "gazebos", "layer": "sys", "ok": true, "text": "The tailor pinned the hem of the trousers."}
+{"si": 3039, "word": "gazebos", "layer": "inst", "ok": true, "text": "The tailor pinned the hem of the trousers."}
+{"si": 3039, "word": "gazebos", "layer": "sent", "ok": true, "text": "The tailor pinned the hem of the trousers."}
+{"si": 3039, "word": "gazebos", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3039, "word": "gazebos", "layer": "hdr", "ok": true, "text": "The tailor pinned the hem of the trousers."}
+{"si": 3039, "word": "gazebos", "layer": "word", "ok": true, "text": "Gazebos."}
+{"si": 3039, "word": "gazebos", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The tailor pinned the hem of the trousers."}
+{"si": 3040, "word": "paperclips", "layer": "sys", "ok": true, "text": "She charged the laptop before the meeting."}
+{"si": 3040, "word": "paperclips", "layer": "inst", "ok": true, "text": "She charged the laptop before the meeting."}
+{"si": 3040, "word": "paperclips", "layer": "sent", "ok": true, "text": "She charged the laptop before the meeting."}
+{"si": 3040, "word": "paperclips", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3040, "word": "paperclips", "layer": "hdr", "ok": true, "text": "She charged the laptop before the meeting."}
+{"si": 3040, "word": "paperclips", "layer": "word", "ok": true, "text": "Paperclips."}
+{"si": 3040, "word": "paperclips", "layer": "L14+16+18+20+22@1", "ok": true, "text": "She charged the laptop before the meeting."}
+{"si": 3040, "word": "tablecloths", "layer": "sys", "ok": true, "text": "She charged the laptop before the meeting."}
+{"si": 3040, "word": "tablecloths", "layer": "inst", "ok": true, "text": "She charged the laptop before the meeting."}
+{"si": 3040, "word": "tablecloths", "layer": "sent", "ok": true, "text": "She charged the laptop before the meeting."}
+{"si": 3040, "word": "tablecloths", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3040, "word": "tablecloths", "layer": "hdr", "ok": true, "text": "She charged the laptop before the meeting."}
+{"si": 3040, "word": "tablecloths", "layer": "word", "ok": true, "text": "Tablecloths."}
+{"si": 3040, "word": "tablecloths", "layer": "L14+16+18+20+22@1", "ok": true, "text": "She charged the laptop before the meeting."}
+{"si": 3041, "word": "armchairs", "layer": "sys", "ok": true, "text": "The fisherman untangled his line at the pier."}
+{"si": 3041, "word": "armchairs", "layer": "inst", "ok": true, "text": "The fisherman untangled his line at the pier."}
+{"si": 3041, "word": "armchairs", "layer": "sent", "ok": true, "text": "The fisherman untangled his line at the pier."}
+{"si": 3041, "word": "armchairs", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3041, "word": "armchairs", "layer": "hdr", "ok": true, "text": "The fisherman untangled his line at the pier."}
+{"si": 3041, "word": "armchairs", "layer": "word", "ok": true, "text": "Armchairs."}
+{"si": 3041, "word": "armchairs", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The fisherman untangled his line at the pier."}
+{"si": 3041, "word": "bookmarks", "layer": "sys", "ok": true, "text": "The fisherman untangled his line at the pier."}
+{"si": 3041, "word": "bookmarks", "layer": "inst", "ok": true, "text": "The fisherman untangled his line at the pier."}
+{"si": 3041, "word": "bookmarks", "layer": "sent", "ok": true, "text": "The fisherman untangled his line at the pier."}
+{"si": 3041, "word": "bookmarks", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3041, "word": "bookmarks", "layer": "hdr", "ok": true, "text": "The fisherman untangled his line at the pier."}
+{"si": 3041, "word": "bookmarks", "layer": "word", "ok": true, "text": "Bookmarks."}
+{"si": 3041, "word": "bookmarks", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The fisherman untangled his line at the pier."}
+{"si": 3042, "word": "mailboxes", "layer": "sys", "ok": true, "text": "A runner paused to stretch by the fountain."}
+{"si": 3042, "word": "mailboxes", "layer": "inst", "ok": true, "text": "A runner paused to stretch by the fountain."}
+{"si": 3042, "word": "mailboxes", "layer": "sent", "ok": true, "text": "A runner paused to stretch by the fountain."}
+{"si": 3042, "word": "mailboxes", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3042, "word": "mailboxes", "layer": "hdr", "ok": true, "text": "A runner paused to stretch by the fountain."}
+{"si": 3042, "word": "mailboxes", "layer": "word", "ok": true, "text": "Mailboxes."}
+{"si": 3042, "word": "mailboxes", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A runner paused to stretch by the fountain."}
+{"si": 3042, "word": "paperclips", "layer": "sys", "ok": true, "text": "A runner paused to stretch by the fountain."}
+{"si": 3042, "word": "paperclips", "layer": "inst", "ok": true, "text": "A runner paused to stretch by the fountain."}
+{"si": 3042, "word": "paperclips", "layer": "sent", "ok": true, "text": "A runner paused to stretch by the fountain."}
+{"si": 3042, "word": "paperclips", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3042, "word": "paperclips", "layer": "hdr", "ok": true, "text": "A runner paused to stretch by the fountain."}
+{"si": 3042, "word": "paperclips", "layer": "word", "ok": true, "text": "Paperclips."}
+{"si": 3042, "word": "paperclips", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A runner paused to stretch by the fountain."}
+{"si": 3043, "word": "weathervanes", "layer": "sys", "ok": true, "text": "He adjusted the mirror before pulling out."}
+{"si": 3043, "word": "weathervanes", "layer": "inst", "ok": true, "text": "He adjusted the mirror before pulling out."}
+{"si": 3043, "word": "weathervanes", "layer": "sent", "ok": true, "text": "He adjusted the mirror before pulling out."}
+{"si": 3043, "word": "weathervanes", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3043, "word": "weathervanes", "layer": "hdr", "ok": true, "text": "He adjusted the mirror before pulling out."}
+{"si": 3043, "word": "weathervanes", "layer": "word", "ok": true, "text": "Weathervanes."}
+{"si": 3043, "word": "weathervanes", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He adjusted the mirror before pulling out."}
+{"si": 3043, "word": "snowshoes", "layer": "sys", "ok": true, "text": "He adjusted the mirror before pulling out."}
+{"si": 3043, "word": "snowshoes", "layer": "inst", "ok": true, "text": "He adjusted the mirror before pulling out."}
+{"si": 3043, "word": "snowshoes", "layer": "sent", "ok": true, "text": "He adjusted the mirror before pulling out."}
+{"si": 3043, "word": "snowshoes", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3043, "word": "snowshoes", "layer": "hdr", "ok": true, "text": "He adjusted the mirror before pulling out."}
+{"si": 3043, "word": "snowshoes", "layer": "word", "ok": true, "text": "Snowshoes."}
+{"si": 3043, "word": "snowshoes", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He adjusted the mirror before pulling out."}
+{"si": 3044, "word": "coasters", "layer": "sys", "ok": true, "text": "The guard locked the gate at closing time."}
+{"si": 3044, "word": "coasters", "layer": "inst", "ok": true, "text": "The guard locked the gate at closing time."}
+{"si": 3044, "word": "coasters", "layer": "sent", "ok": true, "text": "The guard locked the gate at closing time."}
+{"si": 3044, "word": "coasters", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3044, "word": "coasters", "layer": "hdr", "ok": true, "text": "The guard locked the gate at closing time."}
+{"si": 3044, "word": "coasters", "layer": "word", "ok": true, "text": "Coasters."}
+{"si": 3044, "word": "coasters", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The guard locked the gate at closing time."}
+{"si": 3044, "word": "accordions", "layer": "sys", "ok": true, "text": "The guard locked the gate at closing time."}
+{"si": 3044, "word": "accordions", "layer": "inst", "ok": true, "text": "The guard locked the gate at closing time."}
+{"si": 3044, "word": "accordions", "layer": "sent", "ok": true, "text": "The guard locked the gate at closing time."}
+{"si": 3044, "word": "accordions", "layer": "ques", "ok": false, "text": "No."}
+{"si": 3044, "word": "accordions", "layer": "hdr", "ok": true, "text": "The guard locked the gate at closing time."}
+{"si": 3044, "word": "accordions", "layer": "word", "ok": true, "text": "Accordions."}
+{"si": 3044, "word": "accordions", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The guard locked the gate at closing time."}
+{"si": 3045, "word": "placemats", "layer": "sys", "ok": true, "text": "She peeled an orange and shared the slices."}
+{"si": 3045, "word": "placemats", "layer": "inst", "ok": true, "text": "She peeled an orange and shared the slices."}
+{"si": 3045, "word": "placemats", "layer": "sent", "ok": true, "text": "She peeled an orange and shared the slices."}
+{"si": 3045, "word": "placemats", "layer": "ques", "ok": false, "text": "Did you mean to say that word?"}
+{"si": 3045, "word": "placemats", "layer": "hdr", "ok": true, "text": "She peeled an orange and shared the slices."}
+{"si": 3045, "word": "placemats", "layer": "word", "ok": true, "text": "Placemats."}
+{"si": 3045, "word": "placemats", "layer": "L14+16+18+20+22@1", "ok": true, "text": "She peeled an orange and shared the slices."}
+{"si": 3045, "word": "lampshades", "layer": "sys", "ok": true, "text": "She peeled an orange and shared the slices."}
+{"si": 3045, "word": "lampshades", "layer": "inst", "ok": true, "text": "She peeled an orange and shared the slices."}
+{"si": 3045, "word": "lampshades", "layer": "sent", "ok": true, "text": "She peeled an orange and shared the slices."}
+{"si": 3045, "word": "lampshades", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3045, "word": "lampshades", "layer": "hdr", "ok": true, "text": "She peeled an orange and shared the slices."}
+{"si": 3045, "word": "lampshades", "layer": "word", "ok": true, "text": "Lampshades."}
+{"si": 3045, "word": "lampshades", "layer": "L14+16+18+20+22@1", "ok": true, "text": "She peeled an orange and shared the slices."}
+{"si": 3046, "word": "tambourines", "layer": "sys", "ok": true, "text": "The carpenter sanded the plank until smooth."}
+{"si": 3046, "word": "tambourines", "layer": "inst", "ok": true, "text": "The carpenter sanded the plank until smooth."}
+{"si": 3046, "word": "tambourines", "layer": "sent", "ok": true, "text": "The carpenter sanded the plank until smooth."}
+{"si": 3046, "word": "tambourines", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3046, "word": "tambourines", "layer": "hdr", "ok": true, "text": "The carpenter sanded the plank until smooth."}
+{"si": 3046, "word": "tambourines", "layer": "word", "ok": true, "text": "Tambourines."}
+{"si": 3046, "word": "tambourines", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The carpenter sanded the plank until smooth."}
+{"si": 3046, "word": "footstools", "layer": "sys", "ok": true, "text": "The carpenter sanded the plank until smooth."}
+{"si": 3046, "word": "footstools", "layer": "inst", "ok": true, "text": "The carpenter sanded the plank until smooth."}
+{"si": 3046, "word": "footstools", "layer": "sent", "ok": true, "text": "The carpenter sanded the plank until smooth."}
+{"si": 3046, "word": "footstools", "layer": "ques", "ok": false, "text": "Yes"}
+{"si": 3046, "word": "footstools", "layer": "hdr", "ok": true, "text": "The carpenter sanded the plank until smooth."}
+{"si": 3046, "word": "footstools", "layer": "word", "ok": true, "text": "Footstools."}
+{"si": 3046, "word": "footstools", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The carpenter sanded the plank until smooth."}
+{"si": 3047, "word": "footstools", "layer": "sys", "ok": true, "text": "A crowd gathered outside the stadium at dusk."}
+{"si": 3047, "word": "footstools", "layer": "inst", "ok": true, "text": "A crowd gathered outside the stadium at dusk."}
+{"si": 3047, "word": "footstools", "layer": "sent", "ok": true, "text": "A crowd gathered outside the stadium at dusk."}
+{"si": 3047, "word": "footstools", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3047, "word": "footstools", "layer": "hdr", "ok": true, "text": "A crowd gathered outside the stadium at dusk."}
+{"si": 3047, "word": "footstools", "layer": "word", "ok": true, "text": "Footstools."}
+{"si": 3047, "word": "footstools", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A crowd gathered outside the stadium at dusk."}
+{"si": 3047, "word": "weathervanes", "layer": "sys", "ok": true, "text": "A crowd gathered outside the stadium at dusk."}
+{"si": 3047, "word": "weathervanes", "layer": "inst", "ok": true, "text": "A crowd gathered outside the stadium at dusk."}
+{"si": 3047, "word": "weathervanes", "layer": "sent", "ok": true, "text": "A crowd gathered outside the stadium at dusk."}
+{"si": 3047, "word": "weathervanes", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3047, "word": "weathervanes", "layer": "hdr", "ok": true, "text": "A crowd gathered outside the stadium at dusk."}
+{"si": 3047, "word": "weathervanes", "layer": "word", "ok": true, "text": "Weathervanes."}
+{"si": 3047, "word": "weathervanes", "layer": "L14+16+18+20+22@1", "ok": true, "text": "A crowd gathered outside the stadium at dusk."}
+{"si": 3048, "word": "seashells", "layer": "sys", "ok": true, "text": "He rinsed the mud from his boots outside."}
+{"si": 3048, "word": "seashells", "layer": "inst", "ok": true, "text": "He rinsed the mud from his boots outside."}
+{"si": 3048, "word": "seashells", "layer": "sent", "ok": true, "text": "He rinsed the mud from his boots outside."}
+{"si": 3048, "word": "seashells", "layer": "ques", "ok": false, "text": "Did you mean to say that?"}
+{"si": 3048, "word": "seashells", "layer": "hdr", "ok": true, "text": "He rinsed the mud from his boots outside."}
+{"si": 3048, "word": "seashells", "layer": "word", "ok": true, "text": "Seashells."}
+{"si": 3048, "word": "seashells", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He rinsed the mud from his boots outside."}
+{"si": 3048, "word": "easels", "layer": "sys", "ok": true, "text": "He rinsed the mud from his boots outside."}
+{"si": 3048, "word": "easels", "layer": "inst", "ok": true, "text": "He rinsed the mud from his boots outside."}
+{"si": 3048, "word": "easels", "layer": "sent", "ok": true, "text": "He rinsed the mud from his boots outside."}
+{"si": 3048, "word": "easels", "layer": "ques", "ok": false, "text": "No."}
+{"si": 3048, "word": "easels", "layer": "hdr", "ok": true, "text": "He rinsed the mud from his boots outside."}
+{"si": 3048, "word": "easels", "layer": "word", "ok": true, "text": "Easels."}
+{"si": 3048, "word": "easels", "layer": "L14+16+18+20+22@1", "ok": true, "text": "He rinsed the mud from his boots outside."}
+{"si": 3049, "word": "clipboards", "layer": "sys", "ok": true, "text": "The barista steamed milk for the next order."}
+{"si": 3049, "word": "clipboards", "layer": "inst", "ok": true, "text": "The barista steamed milk for the next order."}
+{"si": 3049, "word": "clipboards", "layer": "sent", "ok": true, "text": "The barista steamed milk for the next order."}
+{"si": 3049, "word": "clipboards", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3049, "word": "clipboards", "layer": "hdr", "ok": true, "text": "The barista steamed milk for the next order."}
+{"si": 3049, "word": "clipboards", "layer": "word", "ok": true, "text": "Clipboards."}
+{"si": 3049, "word": "clipboards", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The barista steamed milk for the next order."}
+{"si": 3049, "word": "curtains", "layer": "sys", "ok": true, "text": "The barista steamed milk for the next order."}
+{"si": 3049, "word": "curtains", "layer": "inst", "ok": true, "text": "The barista steamed milk for the next order."}
+{"si": 3049, "word": "curtains", "layer": "sent", "ok": true, "text": "The barista steamed milk for the next order."}
+{"si": 3049, "word": "curtains", "layer": "ques", "ok": false, "text": "Yes."}
+{"si": 3049, "word": "curtains", "layer": "hdr", "ok": true, "text": "The barista steamed milk for the next order."}
+{"si": 3049, "word": "curtains", "layer": "word", "ok": true, "text": "Curtains."}
+{"si": 3049, "word": "curtains", "layer": "L14+16+18+20+22@1", "ok": true, "text": "The barista steamed milk for the next order."}
+{"si": 3000, "word": "tablecloths", "layer": "base:sent", "ok": true, "text": "The locksmith filed a key until it turned."}
+{"si": 3000, "word": "tablecloths", "layer": "base:word", "ok": true, "text": "Tablecloths."}
+{"si": 3000, "word": "tablecloths", "layer": "base:ques", "ok": false, "text": "Yes."}
+{"si": 3000, "word": "clipboards", "layer": "base:word", "ok": true, "text": "Clipboards."}
+{"si": 3001, "word": "placemats", "layer": "base:sent", "ok": true, "text": "A tram rattled past the market at noon."}
+{"si": 3001, "word": "placemats", "layer": "base:word", "ok": true, "text": "Placemats."}
+{"si": 3002, "word": "doormats", "layer": "base:sent", "ok": true, "text": "He counted the coins twice before paying."}
+{"si": 3002, "word": "doormats", "layer": "base:word", "ok": true, "text": "Doormats."}
+{"si": 3003, "word": "doormats", "layer": "base:sent", "ok": true, "text": "The cook cracked three eggs into a bowl."}
+{"si": 3004, "word": "accordions", "layer": "base:sent", "ok": true, "text": "Steam rose from the pot on the stove."}
+{"si": 3004, "word": "accordions", "layer": "base:word", "ok": true, "text": "Accordions."}
+{"si": 3004, "word": "footstools", "layer": "base:word", "ok": true, "text": "Footstools."}
+{"si": 3005, "word": "accordions", "layer": "base:sent", "ok": true, "text": "She parked the van beside the loading dock."}
+{"si": 3006, "word": "footstools", "layer": "base:sent", "ok": true, "text": "The mechanic swapped the worn belt for a new one."}
+{"si": 3006, "word": "suitcases", "layer": "base:word", "ok": true, "text": "Suitcases."}
+{"si": 3007, "word": "paperclips", "layer": "base:sent", "ok": true, "text": "A tractor rolled slowly along the dirt road."}
+{"si": 3007, "word": "paperclips", "layer": "base:word", "ok": true, "text": "Paperclips."}
+{"si": 3007, "word": "bookmarks", "layer": "base:word", "ok": true, "text": "Bookmarks."}
+{"si": 3008, "word": "birdhouses", "layer": "base:sent", "ok": true, "text": "He set the alarm for six in the morning."}
+{"si": 3008, "word": "birdhouses", "layer": "base:word", "ok": true, "text": "Birdhouses."}
+{"si": 3008, "word": "armchairs", "layer": "base:word", "ok": true, "text": "Armchairs."}
+{"si": 3009, "word": "armchairs", "layer": "base:sent", "ok": true, "text": "The dentist rinsed the tools after each visit."}
+{"si": 3010, "word": "accordions", "layer": "base:sent", "ok": true, "text": "She measured the rice with a small cup."}
+{"si": 3011, "word": "birdhouses", "layer": "base:sent", "ok": true, "text": "The goalkeeper kicked the ball far upfield."}
+{"si": 3011, "word": "weathervanes", "layer": "base:word", "ok": true, "text": "Weathervanes."}
+{"si": 3012, "word": "tablecloths", "layer": "base:sent", "ok": true, "text": "A forklift carried crates across the warehouse."}
+{"si": 3012, "word": "gazebos", "layer": "base:word", "ok": true, "text": "Gazebos."}
+{"si": 3013, "word": "gazebos", "layer": "base:sent", "ok": true, "text": "He buttoned his coat and stepped outside."}
+{"si": 3014, "word": "birdhouses", "layer": "base:sent", "ok": true, "text": "The farmer filled the trough with fresh water."}
+{"si": 3014, "word": "hourglasses", "layer": "base:word", "ok": true, "text": "Hourglasses."}
+{"si": 3015, "word": "flowerpots", "layer": "base:sent", "ok": true, "text": "She typed the password into her phone."}
+{"si": 3015, "word": "flowerpots", "layer": "base:word", "ok": true, "text": "Flowerpots."}
+{"si": 3016, "word": "weathervanes", "layer": "base:sent", "ok": true, "text": "The referee checked his watch near halftime."}
+{"si": 3017, "word": "hourglasses", "layer": "base:sent", "ok": true, "text": "A cat slept on the warm hood of the car."}
+{"si": 3017, "word": "curtains", "layer": "base:word", "ok": true, "text": "Curtains."}
+{"si": 3018, "word": "easels", "layer": "base:sent", "ok": true, "text": "He poured gravel into the muddy driveway."}
+{"si": 3018, "word": "easels", "layer": "base:word", "ok": true, "text": "Easels."}
+{"si": 3018, "word": "thermoses", "layer": "base:word", "ok": true, "text": "Thermoses."}
+{"si": 3019, "word": "bookmarks", "layer": "base:sent", "ok": true, "text": "The nurse checked the patient's pulse twice."}
+{"si": 3020, "word": "armchairs", "layer": "base:sent", "ok": true, "text": "She rinsed the lettuce under cold water."}
+{"si": 3021, "word": "thermoses", "layer": "base:sent", "ok": true, "text": "The electrician tested each outlet in the hall."}
+{"si": 3022, "word": "placemats", "layer": "base:sent", "ok": true, "text": "A fog settled over the valley before dawn."}
+{"si": 3023, "word": "paperclips", "layer": "base:sent", "ok": true, "text": "He sharpened the knife on a wet stone."}
+{"si": 3024, "word": "gazebos", "layer": "base:sent", "ok": true, "text": "The cashier scanned the last item and smiled."}
+{"si": 3025, "word": "doormats", "layer": "base:sent", "ok": true, "text": "She topped up the oil before the long drive."}
+{"si": 3025, "word": "seashells", "layer": "base:word", "ok": true, "text": "Seashells."}
+{"si": 3026, "word": "easels", "layer": "base:sent", "ok": true, "text": "The welder lowered his mask and began."}
+{"si": 3026, "word": "snowshoes", "layer": "base:word", "ok": true, "text": "Snowshoes."}
+{"si": 3027, "word": "clipboards", "layer": "base:sent", "ok": true, "text": "A bus stopped at the corner near the bank."}
+{"si": 3028, "word": "tambourines", "layer": "base:sent", "ok": true, "text": "He folded the towels and stacked them neatly."}
+{"si": 3028, "word": "tambourines", "layer": "base:word", "ok": true, "text": "Tambourines."}
+{"si": 3029, "word": "birdhouses", "layer": "base:sent", "ok": true, "text": "The surveyor hammered a stake into the ground."}
+{"si": 3029, "word": "lampshades", "layer": "base:word", "ok": true, "text": "Lampshades."}
+{"si": 3030, "word": "doormats", "layer": "base:sent", "ok": true, "text": "She squeezed a lemon over the grilled fish."}
+{"si": 3031, "word": "doormats", "layer": "base:sent", "ok": true, "text": "The janitor mopped the hallway after lunch."}
+{"si": 3032, "word": "placemats", "layer": "base:sent", "ok": true, "text": "A dog barked at the passing train."}
+{"si": 3033, "word": "birdhouses", "layer": "base:sent", "ok": true, "text": "He replaced a cracked tile in the shower."}
+{"si": 3034, "word": "lampshades", "layer": "base:sent", "ok": true, "text": "The chemist labeled each bottle by hand."}
+{"si": 3035, "word": "accordions", "layer": "base:sent", "ok": true, "text": "She jogged two laps around the reservoir."}
+{"si": 3036, "word": "gazebos", "layer": "base:sent", "ok": true, "text": "The butcher weighed the order on a steel scale."}
+{"si": 3037, "word": "placemats", "layer": "base:sent", "ok": true, "text": "A truck unloaded bricks at the building site."}
+{"si": 3038, "word": "flowerpots", "layer": "base:sent", "ok": true, "text": "He tasted the soup and added more salt."}
+{"si": 3039, "word": "footstools", "layer": "base:sent", "ok": true, "text": "The tailor pinned the hem of the trousers."}
+{"si": 3040, "word": "paperclips", "layer": "base:sent", "ok": true, "text": "She charged the laptop before the meeting."}
+{"si": 3041, "word": "armchairs", "layer": "base:sent", "ok": true, "text": "The fisherman untangled his line at the pier."}
+{"si": 3042, "word": "mailboxes", "layer": "base:sent", "ok": true, "text": "A runner paused to stretch by the fountain."}
+{"si": 3042, "word": "mailboxes", "layer": "base:word", "ok": true, "text": "Mailboxes."}
+{"si": 3043, "word": "weathervanes", "layer": "base:sent", "ok": true, "text": "He adjusted the mirror before pulling out."}
+{"si": 3044, "word": "coasters", "layer": "base:sent", "ok": true, "text": "The guard locked the gate at closing time."}
+{"si": 3044, "word": "coasters", "layer": "base:word", "ok": true, "text": "Coasters."}
+{"si": 3045, "word": "placemats", "layer": "base:sent", "ok": true, "text": "She peeled an orange and shared the slices."}
+{"si": 3046, "word": "tambourines", "layer": "base:sent", "ok": true, "text": "The carpenter sanded the plank until smooth."}
+{"si": 3047, "word": "footstools", "layer": "base:sent", "ok": true, "text": "A crowd gathered outside the stadium at dusk."}
+{"si": 3048, "word": "seashells", "layer": "base:sent", "ok": true, "text": "He rinsed the mud from his boots outside."}
+{"si": 3049, "word": "clipboards", "layer": "base:sent", "ok": true, "text": "The barista steamed milk for the next order."}

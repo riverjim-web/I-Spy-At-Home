@@ -1,0 +1,32 @@
+PREREG8 sha256 5ddfc1ee5a1a8f51be11be4160fdce4ef618b66d2b6305f87203a0095fb8fc0f
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+12:22:48 loaded llama layers 32 fmt plain yes 6 no 7
+12:32:01 vectors done; max abs difference of early vectors from stored: {'rival': 0.0, 'control': 0.0}
+12:33:20 rival pairs done 20 of 98
+12:34:40 rival pairs done 40 of 98
+12:36:01 rival pairs done 60 of 98
+12:37:20 rival pairs done 80 of 98
+12:39:53 control pairs done 20 of 96
+12:41:13 control pairs done 40 of 96
+12:42:34 control pairs done 60 of 96
+12:43:55 control pairs done 80 of 96
+12:44:59 phase run secs 1333
+PREREG8 sha256 5ddfc1ee5a1a8f51be11be4160fdce4ef618b66d2b6305f87203a0095fb8fc0f
+SET rival: regression 2.22e-16 | late repeat checks 1.00 (97 of 98 exact)
+  B n=98: early c 0.90 (0.67 to 1.12) | late c -0.00 (-0.01 to 0.00) NULL | late vs none 0.00 (-0.00 to 0.01) | sayability early 11.10 (8.89 to 13.46) late 9.74 (7.96 to 11.41) diff -1.36 (-3.15 to 0.55) MATCHED | early minus late 0.90 (0.67 to 1.13) DISSOCIATION
+  A n=98: early c 1.80 (1.43 to 2.16) | late c -0.02 (-0.03 to -0.01) NULL | late vs none -0.00 (-0.01 to 0.01) | sayability early 11.10 (8.89 to 13.46) late 9.74 (7.96 to 11.41) diff -1.36 (-3.15 to 0.55) MATCHED | early minus late 1.81 (1.44 to 2.17) DISSOCIATION
+SET control: regression 2.22e-16 | late repeat checks 1.00 (96 of 96 exact)
+  B n=96: early c 0.87 (0.59 to 1.19) | late c -0.01 (-0.01 to -0.00) NULL | late vs none -0.01 (-0.01 to 0.00) | sayability early 13.04 (10.35 to 15.29) late 10.98 (8.94 to 12.86) diff -2.05 (-3.68 to -0.61) UNDER-MATCHED | early minus late 0.88 (0.60 to 1.20) DISSOCIATION (UNDER-MATCHED)
+  A n=96: early c 1.98 (1.47 to 2.53) | late c -0.02 (-0.04 to -0.00) NULL | late vs none -0.01 (-0.03 to -0.00) | sayability early 13.04 (10.35 to 15.29) late 10.98 (8.94 to 12.86) diff -2.05 (-3.68 to -0.61) UNDER-MATCHED | early minus late 2.00 (1.48 to 2.56) DISSOCIATION (UNDER-MATCHED)
+OVERALL DOES NOT HOLD | vector check {'rival': 0.0, 'control': 0.0}
+  layer 2: token length 2.35 | injected 0.28 | ratio 0.117 | cosine 0.008
+  layer 4: token length 3.98 | injected 0.74 | ratio 0.189 | cosine 0.018
+  layer 6: token length 5.47 | injected 1.25 | ratio 0.232 | cosine 0.037
+  layer 8: token length 6.62 | injected 1.45 | ratio 0.233 | cosine 0.043
+  layer 10: token length 7.28 | injected 2.22 | ratio 0.316 | cosine 0.045
+  layer 14: token length 9.88 | injected 1.75 | ratio 0.186 | cosine 0.026
+  layer 16: token length 12.44 | injected 2.54 | ratio 0.213 | cosine 0.033
+  layer 18: token length 14.75 | injected 3.68 | ratio 0.260 | cosine 0.051
+  layer 20: token length 17.44 | injected 4.50 | ratio 0.272 | cosine 0.072
+  layer 22: token length 21.79 | injected 6.89 | ratio 0.318 | cosine 0.079
+== 2026-11-24 12:45:00 job 032 done ==

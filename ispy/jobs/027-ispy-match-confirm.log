@@ -1,0 +1,23 @@
+PREREG5 sha256 1c35468b4ef66ec4102dcec21d2d92a7b731c7d971317d4b708ce127671711d4
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+10:29:31 loaded llama layers 32 fmt plain yes 6 no 7
+10:32:05 conf pairs done 10 of 100
+10:33:33 conf pairs done 20 of 100
+10:35:03 conf pairs done 30 of 100
+10:36:34 conf pairs done 40 of 100
+10:38:06 conf pairs done 50 of 100
+10:39:34 conf pairs done 60 of 100
+10:41:03 conf pairs done 70 of 100
+10:42:32 conf pairs done 80 of 100
+10:44:02 conf pairs done 90 of 100
+10:45:33 conf pairs done 100 of 100
+10:45:33 phase confirm secs 962
+PREREG5 sha256 1c35468b4ef66ec4102dcec21d2d92a7b731c7d971317d4b708ce127671711d4
+WORDING A: forced gate True full gate False | forced<0 0.99 own>0 0.72 auc 0.9962 | match-none 1.52 (1.16 to 1.96) match-far 1.57 (1.21 to 2.02) | late match-far -0.01 (-0.02 to 0.01) | early-late 1.58 (1.22 to 2.02) | dlp early 8.75 (6.89 to 10.67) late 8.97 (7.35 to 10.59) | yes 0.98 (0.67 to 1.35) | mass 1.00 flips 0
+WORDING B: forced gate True full gate True | forced<0 0.91 own>0 0.96 auc 0.9942 | match-none 0.70 (0.41 to 1.04) match-far 0.72 (0.45 to 1.05) | late match-far -0.00 (-0.01 to 0.00) | early-late 0.72 (0.45 to 1.06) | dlp early 8.75 (6.89 to 10.67) late 8.97 (7.35 to 10.59) | yes 0.13 (-0.16 to 0.41) | mass 1.00 flips 15
+WORDING C: forced gate True full gate False | forced<0 1.0 own>0 0.26 auc 0.9708 | match-none 0.71 (0.49 to 0.95) match-far 0.69 (0.48 to 0.93) | late match-far -0.00 (-0.01 to 0.00) | early-late 0.69 (0.48 to 0.93) | dlp early 8.75 (6.89 to 10.67) late 8.97 (7.35 to 10.59) | yes 1.14 (0.77 to 1.55) | mass 1.00 flips 2
+CHECKS {'match': 0.98, 'near': 0.99, 'a50': 0.94, 'late': 1.0}
+R1 {"call": "REPLICATES", "gap": 4.974926434216592, "share_of_gap": 0.3045602394540337, "label": "no label: full gate failed"} | R2 {"matched": true, "call": "DISSOCIATION"} | W {"usable": ["B", "C"], "sentence_effect_holds": ["B", "C"], "dissociation_holds": ["B", "C"], "call": "ROBUST"}
+M2 DOSE-RESPONSE saturating slope 1.66 (1.28 to 2.15) curve 0.17 (0.07 to 0.28) | O minus none by alpha: {'mismatch': -0.05, 'a25': 0.33, 'a50': 0.9, 'a75': 1.34, 'match': 1.52} | dlp by alpha: {'mismatch': 2.02, 'a25': 3.29, 'a50': 5.85, 'a75': 8.1, 'match': 8.75}
+M1 GRADED near effect 1.11 (0.75 to 1.46) identity advantage 0.46 (0.21 to 0.77) | cosine near 0.55 far 0.18 | dlp near 7.17 (5.37 to 9.02)
+== 2026-11-16 10:45:35 job 027 done ==

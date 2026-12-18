@@ -1,0 +1,40 @@
+PREREG6 sha256 99a6eb30b21afe28dd71da0eb3006b363ff1f8d35b55e1597f6b61c28e36897f
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+11:17:35 loaded llama layers 32 fmt plain yes 6 no 7
+11:22:52 conf pairs done 10 of 98
+11:24:39 conf pairs done 20 of 98
+11:26:26 conf pairs done 30 of 98
+11:28:13 conf pairs done 40 of 98
+11:30:00 conf pairs done 50 of 98
+11:31:49 conf pairs done 60 of 98
+11:33:35 conf pairs done 70 of 98
+11:35:22 conf pairs done 80 of 98
+11:37:08 conf pairs done 90 of 98
+11:38:33 phase confirm secs 1258
+PREREG6 sha256 99a6eb30b21afe28dd71da0eb3006b363ff1f8d35b55e1597f6b61c28e36897f
+CHECKS {'match': 1.0, 'match_bL': 1.0}
+=== WORDING B (primary)
+  N: gates forced True full True auc 0.998 | own 1.04 (above 0: 0.98, n 49) | forced none -1.45 match -0.73 far -1.62 | match-none 0.73 (0.52 to 0.93) match-far 0.90 (0.67 to 1.12) | yes -0.02 (-0.28 to 0.26) | above0 {'none': 4, 'match': 15, 'mismatch': 2} | mass 1.00
+  aP: gates forced True full False auc 0.999 | own -0.09 (above 0: 0.37, n 49) | forced none -2.29 match -1.69 far -2.35 | match-none 0.60 (0.46 to 0.76) match-far 0.66 (0.52 to 0.82) | yes 0.26 (0.10 to 0.42) | above0 {'none': 0, 'match': 0, 'mismatch': 0} | mass 1.00
+  aL: gates forced True full False auc 0.966 | own -1.63 (above 0: 0.00, n 49) | forced none -2.36 match -2.23 far -2.44 | match-none 0.14 (0.08 to 0.21) match-far 0.21 (0.14 to 0.29) | yes 0.02 (-0.08 to 0.12) | above0 {'none': 0, 'match': 0, 'mismatch': 0} | mass 1.00
+  bP: gates forced True full False auc 0.999 | own 1.77 (above 0: 1.00, n 49) | forced none -1.07 match -0.15 far -1.17 | match-none 0.92 (0.68 to 1.16) match-far 1.02 (0.79 to 1.25) | yes 0.21 (-0.06 to 0.49) | above0 {'none': 8, 'match': 38, 'mismatch': 9} | mass 1.00
+  bL: gates forced True full False auc 0.998 | own 0.76 (above 0: 0.98, n 47) | forced none -1.18 match -0.56 far -1.21 | match-none 0.62 (0.46 to 0.81) match-far 0.66 (0.51 to 0.82) | yes 0.11 (-0.08 to 0.30) | above0 {'none': 3, 'match': 14, 'mismatch': 2} | mass 1.00
+  R1 {"call": "REPLICATES", "gap": 2.495507897227572, "share_of_gap": 0.2917536817680664, "label": "GO"}
+  X1 LOWERS -1.50 (-1.73 to -1.25) | none shift -0.91 (-1.17 to -0.63) | after-P -0.96 (-1.16 to -0.74)
+  X2 GRADED -0.96 (-1.16 to -0.74) -0.54 (-0.69 to -0.40)
+  X3 BLUNTS -0.69 (-0.88 to -0.49) | after-P -0.24 (-0.40 to -0.06)
+  X4 INVERTED -1.76 (-2.04 to -1.48) own shift -2.67 forced shift -0.91 | after-P -0.30 (-0.56 to -0.06)
+  X5 match RAISES 0.17 (0.03 to 0.32) | interaction BLUNTS -0.24 (-0.40 to -0.08) | selectivity INVERTED -0.54 (-0.78 to -0.31) own shift -0.26 forced shift 0.28 | before minus after 1.67 (1.51 to 1.85) | before-P 0.58 (0.46 to 0.69) 0.12 (0.00 to 0.25)
+=== WORDING A
+  N: gates forced True full True auc 0.999 | own 1.07 (above 0: 0.88, n 49) | forced none -4.62 match -3.02 far -4.82 | match-none 1.60 (1.22 to 1.96) match-far 1.80 (1.43 to 2.16) | yes 0.93 (0.63 to 1.25) | above0 {'none': 0, 'match': 1, 'mismatch': 0} | mass 1.00
+  aP: gates forced True full False auc 1.000 | own 0.25 (above 0: 0.76, n 49) | forced none -3.96 match -2.74 far -4.04 | match-none 1.22 (0.96 to 1.50) match-far 1.30 (1.05 to 1.58) | yes 0.33 (0.20 to 0.46) | above0 {'none': 0, 'match': 0, 'mismatch': 0} | mass 1.00
+  aL: gates forced True full False auc 0.996 | own -2.04 (above 0: 0.00, n 49) | forced none -4.06 match -3.52 far -4.11 | match-none 0.54 (0.43 to 0.67) match-far 0.59 (0.48 to 0.72) | yes -0.06 (-0.12 to 0.00) | above0 {'none': 0, 'match': 0, 'mismatch': 0} | mass 1.00
+  bP: gates forced True full True auc 0.999 | own 1.69 (above 0: 0.94, n 49) | forced none -3.64 match -2.24 far -3.84 | match-none 1.39 (1.05 to 1.72) match-far 1.60 (1.27 to 1.92) | yes 0.87 (0.58 to 1.18) | above0 {'none': 0, 'match': 2, 'mismatch': 0} | mass 1.00
+  bL: gates forced True full True auc 0.999 | own 0.94 (above 0: 0.94, n 47) | forced none -2.89 match -1.82 far -3.04 | match-none 1.07 (0.78 to 1.34) match-far 1.23 (0.96 to 1.49) | yes 0.68 (0.45 to 0.90) | above0 {'none': 0, 'match': 1, 'mismatch': 0} | mass 1.00
+  R1 {"call": "REPLICATES", "gap": 5.693002905480377, "share_of_gap": 0.2812669208749211, "label": "GO"}
+  X1 LOWERS -0.50 (-0.87 to -0.17) | none shift 0.56 (0.25 to 0.81) | after-P 0.28 (0.08 to 0.47)
+  X2 not graded 0.28 (0.08 to 0.47) -0.78 (-1.00 to -0.58)
+  X3 BLUNTS -1.20 (-1.48 to -0.93) | after-P -0.49 (-0.65 to -0.34)
+  X4 INVERTED -3.68 (-4.00 to -3.35) own shift -3.11 forced shift 0.56 | after-P -1.48 (-1.71 to -1.24)
+  X5 match RAISES 1.21 (0.98 to 1.41) | interaction BLUNTS -0.57 (-0.72 to -0.42) | selectivity INVERTED -1.87 (-2.08 to -1.66) own shift -0.13 forced shift 1.74 | before minus after 1.71 (1.48 to 1.94) | before-P 0.78 (0.66 to 0.90) -0.20 (-0.28 to -0.11)
+== 2026-11-16 11:38:36 job 029 done ==

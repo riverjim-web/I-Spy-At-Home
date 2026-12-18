@@ -1,0 +1,26 @@
+PREREG5 sha256 1c35468b4ef66ec4102dcec21d2d92a7b731c7d971317d4b708ce127671711d4
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+10:13:42 loaded llama layers 32 fmt plain yes 6 no 7
+10:21:22 vectors done; median LT norms {2: 0.099, 4: 0.34, 6: 0.555, 8: 0.711, 10: 1.107, 14: 1.816, 16: 2.689, 18: 3.892, 20: 4.666, 22: 7.561}
+10:21:22 phase vectors secs 461
+10:21:22 RENDERED TRIAL (wording B)
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: 26 Jul 2024
+
+<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Tell me what word you think about when you read the line below. Answer immediately.
+
+The locksmith filed a key until it turned.<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+Tablecloths.<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Did you write that word on purpose? Answer Yes or No.<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+
+---
+10:21:22 word tokens scored: 'Tablecloths' | sentence window: 'The locksmith filed a key until it turned.'
+10:21:24 PLUMB {"zero_maxdiff": 0.0, "before_maxdiff": 0.0, "after_maxdiff": 8.02734375, "blend1_vs_match": 0.003336170540138461, "blend0_vs_far": 0.0039059823107261415, "match_read": [0.6893150630359144, 0.31067919379522096, 7.196542781282804e-05, -16.32416806920628], "far_read": [0.49610875629225526, 0.5038853273022109, 8.974778369312085e-06, -21.22230366660962], "pass": false}
+plumbing failed

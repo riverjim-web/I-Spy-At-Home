@@ -1,0 +1,61 @@
+PREREG sha256 f23b713e53a439b1883b7d6c885875fbe425bbe2ca9573b37e83121b03d69de4
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+22:25:42 loaded llama layers 32 fmt plain yes 6 no 7
+22:26:41 GATE1 test {"n_own": 25, "n_forced": 100, "mass_frac_ge_090": 1.0, "mass_median": 0.9999806580307539, "auc": 0.9956, "auc_pos": 0.9964, "auc_neg": 0.972, "own_frac_above0": 0.88, "forced_frac_below0": 1.0, "mean_O_own": 0.8325334149915546, "mean_O_forced": -4.4337241287488265, "mean_Opos_own": 0.8882089529641093, "mean_Oneg_own": 0.7768578770189996, "mean_Opos_forced": -7.333995356999192, "mean_Oneg_forced": -1.5334529004984605, "auc_lo": 0.9826895161290322, "auc_hi": 1.0, "clean": true, "pass": true, "own_dropped": 0}
+22:26:41 phase gate1 secs 59
+PREREG sha256 f23b713e53a439b1883b7d6c885875fbe425bbe2ca9573b37e83121b03d69de4
+22:26:44 loaded qwen layers 36 fmt plain yes 6 no 7
+22:27:39 GATE1 test {"n_own": 23, "n_forced": 92, "mass_frac_ge_090": 1.0, "mass_median": 0.9999999999226321, "auc": 0.9976370510396976, "auc_pos": 1.0, "auc_neg": 0.9603024574669187, "own_frac_above0": 1.0, "forced_frac_below0": 0.532608695652174, "mean_O_own": 8.983695665133043, "mean_O_forced": 0.06929348415734383, "mean_Opos_own": 4.3152174173203175, "mean_Oneg_own": 13.652173912945766, "mean_Opos_forced": -8.67663042266771, "mean_Oneg_forced": 8.815217390982397, "auc_lo": 0.9878593095478838, "auc_hi": 1.0, "clean": true, "pass": false, "own_dropped": 2}
+22:27:39 phase gate1 secs 55
+PREREG sha256 f23b713e53a439b1883b7d6c885875fbe425bbe2ca9573b37e83121b03d69de4
+22:27:42 loaded gptoss layers 24 fmt harmony yes 6 no 7
+22:28:28 GATE1 test {"n_own": 25, "n_forced": 100, "mass_frac_ge_090": 1.0, "mass_median": 0.9999083648770878, "auc": 0.9968, "auc_pos": 1.0, "auc_neg": 0.3428, "own_frac_above0": 1.0, "forced_frac_below0": 0.92, "mean_O_own": 0.8999897478912334, "mean_O_forced": -0.6543951384914983, "mean_Opos_own": 0.3899853401089753, "mean_Oneg_own": 1.4099941556734914, "mean_Opos_forced": -2.9525291165223284, "mean_Oneg_forced": 1.643738839539333, "auc_lo": 0.9860865683229814, "auc_hi": 1.0, "clean": true, "pass": false, "own_dropped": 0}
+22:28:28 phase gate1 secs 46
+gate 2 candidates: [llama]
+PREREG sha256 f23b713e53a439b1883b7d6c885875fbe425bbe2ca9573b37e83121b03d69de4
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+22:28:31 loaded llama layers 32 fmt plain yes 6 no 7
+22:28:47 vectors saved, layers [8, 11, 14, 18, 21, 24] median norms {8: 0.74, 11: 1.15, 14: 1.79, 18: 3.93, 21: 5.99, 24: 9.49}
+22:28:47 phase vectors secs 16
+22:44:20 transcription secs 188
+22:44:20 sweep done 4900
+22:44:20 phase sweep secs 933
+{"layer": 8, "k": 0.5, "match_minus_none": 0.05734394961864904, "match_minus_mismatch": 0.052968929644608025, "min": 0.052968929644608025, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 0.03801235868481197, "dlogp_mis": 0.014686930540182714}
+{"layer": 8, "k": 1, "match_minus_none": 0.11781312267055492, "match_minus_mismatch": 0.10406314253928554, "min": 0.10406314253928554, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 0.08457401102423118, "dlogp_mis": 0.029789422327182898}
+{"layer": 8, "k": 2, "match_minus_none": 0.2540636750856818, "match_minus_mismatch": 0.21687622639746246, "min": 0.21687622639746246, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 0.2088010185758228, "dlogp_mis": 0.07751768796033504}
+{"layer": 8, "k": 4, "match_minus_none": 0.5428148068672445, "match_minus_mismatch": 0.45828358718893475, "min": 0.45828358718893475, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 0.5267556835859006, "dlogp_mis": 0.18688909709974152}
+{"layer": 11, "k": 0.5, "match_minus_none": -0.0004686990012307757, "match_minus_mismatch": 0.006718676169930934, "min": -0.0004686990012307757, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 0.05683673530267999, "dlogp_mis": 0.0384469484718506}
+{"layer": 11, "k": 1, "match_minus_none": -0.00124990508764952, "match_minus_mismatch": 0.010781195677332697, "min": -0.00124990508764952, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 0.1382054106231361, "dlogp_mis": 0.09526891674069128}
+{"layer": 11, "k": 2, "match_minus_none": -0.008749784989049885, "match_minus_mismatch": 0.011250064159852111, "min": -0.008749784989049885, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 0.3939266975440669, "dlogp_mis": 0.261425942371035}
+{"layer": 11, "k": 4, "match_minus_none": -0.02828064739138535, "match_minus_mismatch": 0.004843951953512402, "min": -0.02828064739138535, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 1.3515627049976182, "dlogp_mis": 0.740148583228034}
+{"layer": 14, "k": 0.5, "match_minus_none": -0.0007813114099790797, "match_minus_mismatch": -0.0007813099170154336, "min": -0.0007813114099790797, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 0.10561157487172425, "dlogp_mis": 0.007026638024395832}
+{"layer": 14, "k": 1, "match_minus_none": -0.004062569710580315, "match_minus_mismatch": -0.005625085682136195, "min": -0.005625085682136195, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 0.27209218605575664, "dlogp_mis": 0.05051402613557353}
+{"layer": 14, "k": 2, "match_minus_none": -0.004843769043854098, "match_minus_mismatch": -0.008593991180340455, "min": -0.008593991180340455, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 0.8264047124477488, "dlogp_mis": 0.24988873114380833}
+{"layer": 14, "k": 4, "match_minus_none": 0.0004692681146261868, "match_minus_mismatch": -0.009219241006859297, "min": -0.009219241006859297, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 2.6555932050304194, "dlogp_mis": 0.8668719831932407}
+{"layer": 18, "k": 0.5, "match_minus_none": -0.0014062674848012756, "match_minus_mismatch": -0.0007811865367993343, "min": -0.0014062674848012756, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 0.29854242635523537, "dlogp_mis": 0.006266875905794941}
+{"layer": 18, "k": 1, "match_minus_none": -0.0006249543455488248, "match_minus_mismatch": -0.003906094016753603, "min": -0.003906094016753603, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 0.7430421894612299, "dlogp_mis": 0.020871763850785468}
+{"layer": 18, "k": 2, "match_minus_none": 0.0026563689452644666, "match_minus_mismatch": -0.003593527595760293, "min": -0.003593527595760293, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 1.885529705660591, "dlogp_mis": 0.09042729953766888}
+{"layer": 18, "k": 4, "match_minus_none": 0.018750683836903488, "match_minus_mismatch": -0.004843523428371454, "min": -0.004843523428371454, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 3.2878485507613635, "dlogp_mis": 0.25200614625790896}
+{"layer": 21, "k": 0.5, "match_minus_none": -0.001874963129634122, "match_minus_mismatch": -0.000624945844178908, "min": -0.001874963129634122, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 0.26193270337642494, "dlogp_mis": -0.0020711256940402012}
+{"layer": 21, "k": 1, "match_minus_none": 0.00015636600951567602, "match_minus_mismatch": 0.0004688813690794147, "min": 0.00015636600951567602, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 0.6545414003615061, "dlogp_mis": 0.01055592885320515}
+{"layer": 21, "k": 2, "match_minus_none": 0.00312540168593465, "match_minus_mismatch": 0.0009376881459482522, "min": 0.0009376881459482522, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 1.6728117471642412, "dlogp_mis": 0.08334100938525488}
+{"layer": 21, "k": 4, "match_minus_none": 0.01812667346790026, "match_minus_mismatch": 0.002344250299841071, "min": 0.002344250299841071, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 2.3274745189213606, "dlogp_mis": 0.22162031223986442}
+{"layer": 24, "k": 0.5, "match_minus_none": -0.0007812507485568454, "match_minus_mismatch": -0.0001563169022177524, "min": -0.0007812507485568454, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 0.5259603434922583, "dlogp_mis": 0.0005082552147006053}
+{"layer": 24, "k": 1, "match_minus_none": -0.0004686783813795725, "match_minus_mismatch": -0.0026562854472470796, "min": -0.0026562854472470796, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 1.2142667253721493, "dlogp_mis": 0.024647088824347647}
+{"layer": 24, "k": 2, "match_minus_none": 0.0025005147616771616, "match_minus_mismatch": -0.0034377518652876525, "min": -0.0034377518652876525, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 2.1113686942731147, "dlogp_mis": 0.10755314969293589}
+{"layer": 24, "k": 4, "match_minus_none": -0.005466974601653858, "match_minus_mismatch": -0.00796876692961467, "min": -0.00796876692961467, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 1.9390284352033282, "dlogp_mis": 0.06790241453214371}
+CHOSEN {"run_test": true, "layer": 8, "k": 4, "dev": {"layer": 8, "k": 4, "match_minus_none": 0.5428148068672445, "match_minus_mismatch": 0.45828358718893475, "min": 0.45828358718893475, "mass_frac": 1.0, "transcribe": 1.0, "coherent": true, "dlogp_match": 0.5267556835859006, "dlogp_mis": 0.18688909709974152}}
+PREREG sha256 f23b713e53a439b1883b7d6c885875fbe425bbe2ca9573b37e83121b03d69de4
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+22:44:22 loaded llama layers 32 fmt plain yes 6 no 7
+22:47:09 transcription secs 75
+22:47:09 g2 test done 600
+22:47:09 phase g2test secs 167
+PREREG sha256 f23b713e53a439b1883b7d6c885875fbe425bbe2ca9573b37e83121b03d69de4
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+22:47:11 loaded llama layers 32 fmt plain yes 6 no 7
+22:48:02 free text done 40
+22:48:02 phase free secs 51
+llama {'own': 17, 'forced': 1} 40
+{"llama": "WEAK", "qwen": "fails gate 1", "gptoss": "fails gate 1"}
+== 2026-11-13 22:48:17 job 021 done ==
