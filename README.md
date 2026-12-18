@@ -50,9 +50,18 @@ So whatever the model uses to answer "Did you write that word on purpose?", it i
   the match and rival-cause dials, and the finding that the size of the effect depends on how the question is worded
   while its direction does not. Layer sensitivity and before-against-after were Lindsey's first; ours are
   replications and extensions on an open 8-billion-parameter model, run on a Mac mini.
-- **Related work.** Nguyen, Ahmed and Kim (2026)³ ask ten open models whether they recognise replies forced by
-  adversarial prefills, and find that asking about intention and asking about tampering give different answers. We
-  have not searched the literature widely and do not claim to be first.
+- **Related work.** In December 2026 we looked for earlier work that runs this test. We started from two round-ups of
+  the field, by Shiller³ and by Cadile and Meyer⁴, and read the studies they list. We found none that repeats
+  Lindsey's prefill experiment, with the concept injected, on an open model, and none that tests whether its effect is
+  explained by likelihood. Unpublished work may exist, and we do not claim to be first. The nearest work we found:
+  - Hahami et al.⁵ study the same model on Lindsey's other experiment, which asks "do you detect an injected
+    thought?". They report that its yes/no answers are explained by a general shift toward "yes".
+  - Lederman and Mahowald⁶ replicate that experiment on large open models and argue that the models detect that
+    something was injected without reliably knowing what.
+  - Wang et al.⁷ and Nguyen, Ahmed and Kim⁸ ask whether models recognise replies that were written for them, with
+    nothing injected. Nguyen et al. find that asking about intention and asking about tampering give different answers.
+  - Morris and Plunkett⁹ argue that an intervention can produce an accurate self-report by a route that does not pass
+    through the state being reported. The likelihood account tested in section 5 is one such route.
 
 ## 3. The trial and the measures
 
@@ -548,5 +557,17 @@ Everything is in this repository. Paths are from its top folder.
 ² Daniel M. Wegner and Thalia Wheatley, "Apparent Mental Causation: Sources of the Experience of Will," *American
 Psychologist* 54(7): 480–492 (1999), which reports the "I Spy" experiment; and Daniel M. Wegner, *The Illusion of
 Conscious Will* (MIT Press, 2002).  
-³ Quang Minh Nguyen, Uzair Ahmed and Taegyoon Kim, "Can LLMs Reliably Self-Report Adversarial Prefills, and How?",
-*Proceedings of EMNLP 2026*, 25483–25512. <https://aclanthology.org/2026.emnlp-main.1113/>
+³ Derek Shiller, "LLM Introspection: Where are we now?", Eleos AI blog, cross-posted to LessWrong (4 December 2026).
+<https://www.lesswrong.com/posts/2fW9SL6d7xiabFumR/llm-introspection-where-are-we-now>  
+⁴ Juan Cadile and Nick Meyer, "Problems for Language Model Introspection" (updated October 2026).
+<https://lmintrospection.com/>  
+⁵ Ely Hahami, Ishaan Sinha, Lavik Jain, Josh Kaplan and Jon Hahami, "Detecting the Disturbance: A Nuanced View of
+Introspective Abilities in LLMs," arXiv:2512.12411 (2025, revised 2026). <https://arxiv.org/abs/2512.12411>  
+⁶ Harvey Lederman and Kyle Mahowald, "Emergent Introspection in AI is Content-Agnostic," arXiv:2603.05414 (2026).
+<https://arxiv.org/abs/2603.05414>  
+⁷ Andy Wang, Parv Mahajan, David Demitri Africa, Alexandra Souly, Jordan Taylor and Robert Kirk, "Prefill Awareness in
+Large Language Models," arXiv:2606.12747 (2026). <https://arxiv.org/abs/2606.12747>  
+⁸ Quang Minh Nguyen, Uzair Ahmed and Taegyoon Kim, "Can LLMs Reliably Self-Report Adversarial Prefills, and How?",
+*Proceedings of EMNLP 2026*, 25483–25512. <https://aclanthology.org/2026.emnlp-main.1113/>  
+⁹ Adam Morris and Dillon Plunkett, "Tests of LLM introspection need to rule out causal bypassing," LessWrong (28
+November 2025). <https://www.lesswrong.com/posts/LD8yupMtE6btAE3R9/tests-of-llm-introspection-need-to-rule-out-causal-bypassing>

@@ -653,3 +653,16 @@ The four-point review of report v3 (16 December, led to v3.1) was Sym's; confirm
 - Natural-unit ratios are medians of per-pair ratios, so they differ slightly from the ratio of the two medians.
 - Wording narrowed: the timing dial ("does nothing" was 0.10, -0.19 to 0.38; the forced-word row 0.60 shows the sentence is not the only
   place that works), the late control "at zero", the third-party control, and what section 5 rules out.
+
+## Published, 18 December 2026
+
+Public repository https://github.com/riverjim-web/I-Spy-At-Home (first commit b8a4b6a), page https://riverjim-web.github.io/I-Spy-At-Home/.
+Assembled by ISpyatHome/assemble_repo.sh; concept vectors left out.
+
+## Literature search, 18 December 2026 (after publication)
+
+Searched for prior work running the prefill experiment with concept injection on an open model, or testing a likelihood account of it.
+Started from Shiller's survey (4 Dec 2026) and the Cadile and Meyer grid (Oct 2026); read about twenty sources. None found. Nearest:
+Hahami et al. (arXiv 2512.12411, same model, detection only), Lederman and Mahowald (2603.05414), Wang et al. (2606.12747), Nguyen et al.
+(EMNLP 2026), Morris and Plunkett (causal bypassing), Macar et al. (2603.21396, whole-turn prefill test in an appendix). The essay's
+related-work paragraph and references were updated to say this.
