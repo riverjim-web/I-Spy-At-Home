@@ -17,9 +17,14 @@ HERE = Path(__file__).resolve().parent
 REPO = "riverjim-web/I-Spy-At-Home"
 TITLE = "I-Spy at Home"
 SUBTITLE = "Does making a word more likely make a language model more willing to claim it?"
-DESCRIPTION = ("We forced a word into a small model's reply and asked whether it wrote that word on purpose. Planting the "
-               "word's concept in early layers made the model claim it more; planting it in later layers made the word "
-               "about as likely and barely changed the answer.")
+PAGE_TITLE = "I-Spy at Home: is the prefill introspection effect just likelihood? Concept injection in Llama-3.1-8B"
+DESCRIPTION = ("An open-model test of the prefill experiment in Lindsey's 'Emergent Introspective Awareness' (2025). "
+               "Injecting a word's concept vector into early layers of Llama-3.1-8B makes the model more willing to say "
+               "it wrote a prefilled word on purpose. Injecting it into later layers also makes the word thousands of "
+               "times likelier, yet barely changes the answer. Pre-registered, with code and data.")
+KEYWORDS = ("prefill, concept injection, activation steering, LLM introspection, self-attribution, self-report, "
+            "Lindsey 2025, Emergent Introspective Awareness, Llama-3.1-8B, likelihood control, pre-registered, "
+            "apparent mental causation")
 DATE = "2026-12-18"
 EYEBROW = "Pre-registered study · Llama-3.1-8B on a Mac mini · 18 December 2026"
 
@@ -112,9 +117,13 @@ page = f"""<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(TITLE)}</title>
+<title>{e(PAGE_TITLE)}</title>
 <meta name="description" content="{e(DESCRIPTION)}">
 <meta name="author" content="RiverJim">
+<meta name="keywords" content="{e(KEYWORDS)}">
+<meta name="citation_title" content="{e(TITLE)}: {e(SUBTITLE)}">
+<meta name="citation_author" content="RiverJim">
+<meta name="citation_publication_date" content="{DATE.replace("-", "/")}">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{e(TITLE)}: {e(SUBTITLE)}">
 <meta property="og:description" content="{e(DESCRIPTION)}">

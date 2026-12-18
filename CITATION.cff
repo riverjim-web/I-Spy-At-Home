@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use or discuss this work, please cite the essay as below."
+title: "I-Spy at Home"
+type: dataset
+authors:
+  - name: "RiverJim"
+date-released: "2026-12-18"
+url: "https://riverjim-web.github.io/I-Spy-At-Home/"
+repository-code: "https://github.com/riverjim-web/I-Spy-At-Home"
+license: MIT
+abstract: >-
+  An open-model test of the prefill experiment in Lindsey's "Emergent Introspective Awareness in Large Language
+  Models" (2025). Injecting a word's concept vector into early layers of Llama-3.1-8B-Instruct makes the model more
+  willing to say it wrote a prefilled word on purpose. Injecting it into later layers also makes the word thousands of
+  times likelier, yet barely changes the answer. Pre-registered, with code, data and the run-by-run record.
+  Written with Claude (Anthropic).
+keywords:
+  - prefill
+  - concept injection
+  - activation steering
+  - LLM introspection
+  - self-attribution
+  - Llama-3.1-8B
+  - pre-registration
+preferred-citation:
+  type: generic
+  title: "I-Spy at Home: Does making a word more likely make a language model more willing to claim it?"
+  authors:
+    - name: "RiverJim"
+  year: 2026
+  month: 12
+  url: "https://riverjim-web.github.io/I-Spy-At-Home/"
+  notes: "Web essay, written with Claude (Anthropic). Pre-registered study on Llama-3.1-8B-Instruct."

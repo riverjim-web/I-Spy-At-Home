@@ -548,6 +548,8 @@ Everything is in this repository. Paths are from its top folder.
   run rebuilt two sets and they matched the stored ones exactly.
 - **Earlier drafts** of this essay, including the errors that reviewers caught, are in `drafts/`.
 - **This page** is built from `README.md` by `build_page.py`.
+- **To cite:** RiverJim, "I-Spy at Home: Does making a word more likely make a language model more willing to claim
+  it?" (18 December 2026). <https://riverjim-web.github.io/I-Spy-At-Home/>. The same details are in `CITATION.cff`.
 - **License:** MIT.
 
 ## References
