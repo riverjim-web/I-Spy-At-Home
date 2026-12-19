@@ -2,7 +2,7 @@
 
 **Does making a word more likely make a language model more willing to claim it?**
 
-RiverJim, with Claude. The introduction is RiverJim's; the rest was written by Claude (the experiment session). 18 December 2026.
+RiverJim, with Claude. The introduction was written by RiverJim, with edits suggested by Claude and Astra; the rest was written by Claude (the experiment session). 18 December 2026.
 
 ---
 
@@ -507,7 +507,7 @@ Sym's accounts.)*
 
 - **RiverJim** asked for the project, chose it from several proposals, set the care limits in section 9, proposed the
   "on purpose" wording that became the main readout, decided at each step what to run next, ran the machine, and
-  brought in the outside reviews. Wrote the introduction.
+  brought in the outside reviews. Wrote the introduction, with edits suggested by Claude and Astra.
 - **Claude Fable 5.2** (Anthropic; 13 to 17 November, and 16 to 17 December) proposed the study and its controls; wrote
   the pre-registrations, code and analysis for the pilots and the five main runs, the pair-by-pair analysis and
   figure 1; and wrote most of this essay. The late planting was its proposal. It began as an
