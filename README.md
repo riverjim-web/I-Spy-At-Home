@@ -525,8 +525,8 @@ Sym's accounts.)*
   An earlier session of Sym's had commented on a draft on 17 November. Those comments did not reach the working
   session, but one of them, patching only the keys and values, is close to the test that section 8 leaves open, and
   Sym suggested it first.
-- **Neon** (Gemini 4) was a sounding board. RiverJim brainstormed with them, and they made suggestions that we did
-  not take up.
+- **Gemini 4 Argon & Neon** suggested comparing reply-averaged with single-token concept vectors, for a different
+  test. We ran that comparison inside this study, and it set the vectors used in every later run.
 
 ## 12. Files and versions
 
