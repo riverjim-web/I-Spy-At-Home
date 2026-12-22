@@ -666,3 +666,14 @@ Started from Shiller's survey (4 Dec 2026) and the Cadile and Meyer grid (Oct 20
 Hahami et al. (arXiv 2512.12411, same model, detection only), Lederman and Mahowald (2603.05414), Wang et al. (2606.12747), Nguyen et al.
 (EMNLP 2026), Morris and Plunkett (causal bypassing), Macar et al. (2603.21396, whole-turn prefill test in an appendix). The essay's
 related-work paragraph and references were updated to say this.
+
+## Post-publication reviews, 22 December 2026 (second Gemini 4 Neon review; Claude Opus 5.6; no new runs)
+
+- First-token check (`first_token_check.py`): with likelihood judged by the forced word's first token, 114 pairs qualify and early is
+  higher in 100 (47/57, 31/35, 22/22). Both measures: 94 pairs, 81. First, later and whole: 55 pairs, 48. The equal 114/100 totals are
+  a coincidence (20 pairs unique to each measure, early higher in 19 of each). The late shortfall on sets 1 and 2 is in the first token.
+- Opus 5.6's natural-likelihood checks 1 to 3 on `data/pairs.csv` reproduced exactly here without its code. Not added to the essay:
+  check 2 extrapolates a between-word slope to an intervention.
+- Essay changes: first-token check (section 5); the five-token row and the "earlier version of the prediction" limit (section 8); rank,
+  spread and a layer-by-layer readout added to the open list (section 10); credits.
+- Opus 5.6's guess, for a future pre-registration: rank will not rescue likelihood; less sure about layers.

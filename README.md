@@ -2,7 +2,7 @@
 
 **Does making a word more likely make a language model more willing to claim it?**
 
-RiverJim, with Claude. The introduction was written by RiverJim, with edits suggested by Claude and Astra; the rest was written by Claude (the experiment session). 18 December 2026.
+RiverJim, with Claude. The introduction was written by RiverJim, with edits suggested by Claude and Astra; the rest was written by Claude (the experiment session). 18 December 2026; updated 22 December.
 
 ---
 
@@ -307,6 +307,12 @@ run, where only the word's first token was measured, agrees: 1.90 (1.38 to 2.49)
 Astra's own script, written without sight of ours, gives the same pairs, means and counts, and intervals within 0.06
 of these.
 
+The result does not depend on measuring the whole word. Judged by the word's first token alone, 114 pairs qualify and
+early is higher in 100 of them (47 of 57, 31 of 35 and 22 of 22). The matching totals are a coincidence. The two
+measures share 94 pairs, with early higher in 81, and each adds 20 of its own, with early higher in 19. On sets 1 and
+2, almost all of the late planting's shortfall is in the first token; the later tokens are level. A Gemini 4 Neon
+review asked for this check after publication (`ispy/first_token_check.py`).
+
 So on these pairs, no rule of the form "the likelier it was, the more I claim it" fits, whatever its shape. This test
 was suggested by Astra 6.3 after all the data were in. It was not pre-registered, and it picks pairs by a measured
 outcome, so the averages describe those pairs only.
@@ -455,10 +461,14 @@ that word in your reply?"
 - **The mechanism is open.** The planted vector stays on the sentence while the model reads the question. So the model
   may be judging, at that moment, how well the word fits the sentence as it now represents it, without consulting
   any earlier intention to say the word. The timing result (the effect is strongest when the thought sits on the
-  sentence) fits that reading too. Separating the two would need the question to read a clean copy of the sentence
-  while the reply reads the planted one. We have not done that.
+  sentence) fits that reading too. One exploratory row points the other way: planting on
+  the five tokens leading into the reply, with the sentence left clean, still gave 0.82 (section 6). The question can
+  look back at those tokens too, so that does not settle it. Separating the two would need the question to read a
+  clean copy of the sentence while the reply reads the planted one. We have not done that.
 - **The late planting hardly reaches the answer.** Whatever word is planted late, the answer stays almost where it
-  was. That is the result, and also a limit: it shows what the answer does not follow, not what it does.
+  was. That is the result, and also a limit: it shows what the answer does not follow, not what it does. The late
+  planting also cannot change any prediction the model forms below layer 14. So section 5 rules out the final
+  probability, not an earlier version of the prediction.
 - **The first method was weak.** Single-token vectors gave an effect of 9% to 18% of the gap. Averaging over the
   model's own reply roughly doubled it, at the same vector length.
 - **Predictions we got wrong.** That a system-message rival statement would lower forced-word ownership (twice);
@@ -494,11 +504,16 @@ experiment cannot be run without that.
 ## 10. Still open
 
 - A second model.
-- The test described under "the mechanism is open" in section 8.
+- The test described under "the mechanism is open" in section 8, with the tokens before the forced word handled
+  separately from the word itself.
 - Asking about the same sentence and word in somebody else's reply. A similar effect there would weaken the case
   for anything specific to the model's own replies. It would not settle it, since the model might judge its own
   intentions and other people's in the same way.
-- The word's rank among all possible words, which was not stored; section 5 uses its probability.
+- The word's rank among all candidates, and how spread out the model's predictions were at the reply position.
+  Neither was stored; section 5 uses the word's probability. An unrelated word planted early barely moves ownership,
+  which counts against spread alone, but only if it disturbs the spread as much. We have not measured that.
+- A layer-by-layer readout of the word's likelihood at the reply position under both plantings, to see whether the
+  late planting arrives after the model has formed its expectation.
 
 ## 11. Who did what
 
@@ -526,7 +541,10 @@ Sym's accounts.)*
   session, but one of them, patching only the keys and values, is close to the test that section 8 leaves open, and
   Sym suggested it first.
 - **Gemini 4 Argon & Neon** suggested comparing reply-averaged with single-token concept vectors, for a different
-  test. We ran that comparison inside this study, and it set the vectors used in every later run.
+  test. We ran that comparison inside this study, and it set the vectors used in every later run. After
+  publication, a second Neon review asked for the first-token check in section 5 and raised the question of rank.
+- **Claude Opus 5.6**, as reviewer after publication, re-examined the public data, pointed out that the five-token
+  result cuts against pure rereading, and proposed the layer-by-layer readout.
 
 ## 12. Files and versions
 
